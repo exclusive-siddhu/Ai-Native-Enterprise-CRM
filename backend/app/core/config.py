@@ -1,0 +1,62 @@
+import os
+from typing import List
+from pydantic_settings import BaseSettings, SettingsConfigDict
+
+
+class Settings(BaseSettings):
+    PROJECT_NAME: str = "AI-Native CRM"
+    ENVIRONMENT: str = "development"
+    DEBUG: bool = True
+
+    # Database
+    DATABASE_URL: str = os.getenv(
+        "DATABASE_URL",
+        "postgresql+psycopg://crm_user:crm_password_dev_secure@localhost:5432/crm_db"
+    )
+    # SQLite fallback for offline unit tests
+    TEST_DATABASE_URL: str = "sqlite:///./test_crm.db"
+
+    # Security & JWT
+    JWT_SECRET: str = "super_secret_jwt_key_replace_in_production_min_32_chars"
+    JWT_ALGORITHM: str = "HS256"
+    JWT_EXPIRE_MINUTES: int = 120
+    COOKIE_NAME: str = "ai_crm_token"
+    COOKIE_SECURE: bool = False
+    COOKIE_SAMESITE: str = "lax"
+
+    # Google Gemini & ADK
+    GOOGLE_API_KEY: str = ""
+    GEMINI_MODEL: str = "gemini-2.5-flash"
+    EMBEDDING_MODEL: str = "gemini-embedding-001"
+    EMBEDDING_DIM: int = 768
+
+    # Mock Mode for Deterministic CI & Offline Testing
+    MOCK_LLM: bool = False
+
+    # Model Context Protocol
+    MCP_SERVER_URL: str = "http://localhost:8001"
+    MCP_SERVICE_TOKEN: str = "crm-internal-service-token-dev-secret"
+
+    # Observability (Arize Phoenix)
+    PHOENIX_COLLECTOR_ENDPOINT: str = "http://localhost:6006/v1/traces"
+    ENABLE_TRACING: bool = False
+
+    # File Uploads
+    UPLOADS_DIR: str = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../../uploads"))
+    MAX_UPLOAD_SIZE_MB: int = 10
+
+    # CORS
+    CORS_ORIGINS: List[str] = [
+        "http://localhost:3000",
+        "http://127.0.0.1:3000",
+        "http://localhost:8000"
+    ]
+
+    model_config = SettingsConfigDict(
+        env_file=".env",
+        env_file_encoding="utf-8",
+        extra="ignore"
+    )
+
+
+settings = Settings()

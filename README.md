@@ -87,8 +87,46 @@ Detailed project architecture, guides, and daily reports are located in `docs/`:
 | [docs/architecture.md](docs/architecture.md) | System components, agent hierarchy, data flow diagrams |
 | [docs/workflow-diagram.md](docs/workflow-diagram.md) | Human-in-the-loop approval workflows and state machines |
 | [docs/database-schema.md](docs/database-schema.md) | Database ERD, table definitions, and index strategies |
+| [docs/api.md](docs/api.md) | Comprehensive REST API endpoint reference and schemas |
+| [docs/agents.md](docs/agents.md) | Multi-agent ADK architecture, tool schemas, and permissions |
 | [docs/ml-notes.md](docs/ml-notes.md) | ML methodology, synthetic data noise, and SHAP explainability |
-| [docs/daily-reports/](docs/daily-reports/) | Daily progress reports matching required internship criteria |
+| [docs/evaluation-report.md](docs/evaluation-report.md) | RAG grounding, citation accuracy, and security benchmarks |
+| [docs/testing-report.md](docs/testing-report.md) | Automated test suite breakdown (24/24 unit tests passing) |
+| [docs/security-checklist.md](docs/security-checklist.md) | Authentication, RBAC, anti-injection, and approval row-locking |
+| [docs/deployment.md](docs/deployment.md) | Single-command Docker Compose deployment guide |
+| [docs/known-limitations.md](docs/known-limitations.md) | Constraints, synthetic data boundaries, and production roadmap |
+| [docs/daily-reports/](docs/daily-reports/) | Complete 20 working day progress reports (Day 01 to Day 20) |
+
+---
+
+## 🧪 Testing & Verification
+
+Run the automated backend test suite (24 passing unit tests covering Auth, Leads, Customers, Pipeline Kanban, Interactions, Churn SHAP, Agent Tools, Coordinator, and RAG):
+```bash
+make test
+# Or: cd backend && python -m pytest tests -v
+```
+
+Run the golden benchmark dataset evaluations (100% RAG accuracy, 5/5 security permissions):
+```bash
+make evals
+# Or: python scripts/run_agent_evals.py
+```
+
+Build the Next.js production frontend (16/16 routes compiled):
+```bash
+cd frontend && npm run build
+```
+
+---
+
+## 🔑 Pre-Seeded Demo Credentials
+
+| Role | Corporate Email | Password | Access Privileges |
+|---|---|---|---|
+| **Admin** | `admin@crm.internal` | `password123` | Full system control, user provisioning, approval execution |
+| **Sales Manager** | `manager@crm.internal` | `password123` | Pipeline overview, team assignment, approval execution |
+| **Sales Rep** | `rep@crm.internal` | `password123` | Scoped deals/leads, task submission (no approval authority) |
 
 ---
 

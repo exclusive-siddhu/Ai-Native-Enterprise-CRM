@@ -1,0 +1,501 @@
+name,email,company,industry,days_since_last_interaction,interaction_count,overdue_followups_count,total_won_value,churned
+Rachael Brown,edwardskenneth@lester.com,"Sandoval, Davis and Hahn",technology,18,7,0,1224.67,1
+Brenda Rodriguez,boydmaria@king.com,Murphy-Silva,saas,17,7,0,948.23,1
+Paul Young,grobinson@lewis.info,King-Lawrence,retail,20,6,0,2057.87,0
+James Fry MD,pwells@suarez-giles.com,Baldwin-Underwood,retail,7,7,0,1836.7,0
+Walter Obrien,vazquezkristina@king.com,"Mullen, Cox and Burnett",retail,22,5,1,6148.2,0
+Sean Mathews,zsmith@turner-mayer.com,Clark-Zamora,technology,0,10,0,19228.34,0
+Lynn Suarez,rmccormick@morrow.info,"Gutierrez, Randall and Love",technology,5,7,0,8302.92,0
+Samantha Holloway,william56@daniel.com,Davidson and Sons,technology,39,2,0,2356.87,1
+Rachel Taylor,tgonzalez@johnston-rodriguez.com,"Reeves, Saunders and Banks",technology,18,6,1,26309.91,0
+Kirk Jenkins,shannon24@mcdaniel.com,Miller LLC,finance,23,5,0,2825.42,0
+Shawn Duffy,andrewjohnson@holland.info,Green and Sons,technology,1,5,0,6209.19,0
+Luke Burke,christopherrichardson@wilson.info,"Snyder, Walker and Harris",saas,42,10,0,1037.02,1
+Robin Adams,breyes@greene.com,White-Sparks,healthcare,63,4,0,2355.41,0
+William Young,xsolomon@sutton.com,Mccann-Sanders,healthcare,21,9,0,16917.32,0
+James Henderson,charles80@cook.info,Barajas-Crosby,technology,1,5,0,2239.51,0
+Linda Goodman,smithwilliam@turner-foster.com,Donaldson PLC,technology,1,11,1,1298.24,1
+Christopher Jackson,dconrad@davis.net,Thomas-Wilson,saas,34,7,0,1743.11,0
+Carl Savage,julie64@austin-juarez.com,"Edwards, Stafford and Stewart",healthcare,74,8,0,18270.97,1
+Pamela Hernandez DVM,jbrown@hall.info,Martin-Mcdonald,technology,10,3,0,5201.23,0
+Steven Simpson,tkelly@washington.com,Bailey and Sons,healthcare,67,5,0,8347.29,0
+Catherine Jackson,anna93@bolton.com,Knapp-Sanchez,healthcare,19,4,0,2797.14,0
+Mr. Gary Mitchell DVM,longbrittany@hood.com,Stevens Ltd,finance,2,3,0,3258.65,0
+Jordan Moses,riverabradley@tapia.org,Lewis Inc,finance,114,8,0,1525.21,1
+Diane Yates,paynecarrie@ross.com,Davis-Phelps,technology,35,4,0,810.8,0
+Richard Mitchell,davidhenry@fitzgerald-dorsey.org,Howard Inc,technology,6,4,0,4840.1,1
+Kayla Burns,kalvarez@henderson.org,Hamilton Group,saas,2,5,0,8771.75,0
+Jose Mcpherson,deborahreeves@rose-holland.com,Mcdonald-Miller,technology,26,10,0,4499.21,0
+Elizabeth Joyce,mckenzie86@carroll-arnold.com,"Rodriguez, Coleman and Davis",saas,20,6,1,12349.24,1
+Laura King,brenda80@yang.com,Cameron Inc,finance,22,3,0,2202.85,1
+Shawn Evans,ctodd@morton.com,Lopez Ltd,finance,7,5,0,18012.32,0
+Mrs. Megan Hamilton,smithdarryl@rios.biz,"Church, Guzman and Tucker",healthcare,28,2,1,9019.38,0
+Valerie Ward,fballard@taylor.com,Horton and Sons,retail,9,6,2,18236.11,0
+Christine Wong,ryangarrett@lee.info,Johnson-Martin,saas,78,8,0,864.6,1
+Michael Maynard,csmith@sanchez.biz,Cook Inc,saas,18,6,2,700.73,1
+Michelle Petty,mmclaughlin@spencer.info,"Garza, Carr and Gregory",healthcare,50,10,0,4472.17,1
+Katherine Klein,hendersonleslie@adams.biz,Wilson-Dean,saas,25,9,1,4510.24,0
+Joan Graham,keithlee@kim-romero.org,"Morgan, Guzman and Kirby",healthcare,20,3,0,3987.73,0
+Bonnie Carter,rmoyer@navarro.com,"Clark, Vazquez and Miller",finance,32,7,0,2099.55,0
+Mr. Christopher Vasquez,fhahn@young-hawkins.com,Ibarra-Kelly,technology,28,4,0,3120.69,0
+Ronald Kline,romanmatthew@williamson.net,Tucker LLC,saas,41,9,0,2163.88,0
+Patricia Carrillo,paula89@garcia.info,Villegas PLC,healthcare,8,5,0,31612.74,0
+Shannon Garcia,romerogary@pitts.com,"Carter, Alexander and Hunter",healthcare,18,6,0,32422.72,0
+Annette Holland,lori13@montes-hammond.com,Davenport Group,technology,30,7,0,22324.72,0
+Jonathan Miller,jennifer65@ortega.biz,Taylor Group,retail,128,8,0,9235.52,1
+Jason Ellis,sherry72@robbins.com,Morgan Group,healthcare,17,3,0,2899.3,0
+Mrs. Amy Malone,rachelbrown@whitney.com,Morales-Becker,healthcare,14,8,0,10630.04,1
+Elizabeth Newton,alan48@knapp.com,"Weber, Montgomery and Ramos",healthcare,2,6,0,7297.66,0
+Robert Wong,nicolemiller@cook.com,"Braun, Campbell and Davis",technology,21,3,0,2769.89,0
+Kelly Sherman,andrewzamora@vargas.biz,"Rodriguez, Brown and Watson",retail,5,6,0,435.18,0
+Heather Williams,westashley@chavez.org,"Espinoza, Pineda and Wade",saas,8,6,0,11897.05,0
+Cynthia Evans,jenniferstone@garcia.org,Carson LLC,technology,6,9,0,3207.49,1
+Charles Simmons,dmiller@beasley-alvarez.info,Wood PLC,finance,5,6,1,2858.82,0
+Justin Maxwell,breanna67@galvan.com,Wagner Group,healthcare,1,8,0,5018.04,0
+Beverly Bush,bensonstanley@francis.com,Guzman Group,technology,32,4,0,2373.21,0
+Jacob Roberts,davidtorres@turner-tucker.com,Bowers Group,technology,8,10,0,11885.92,0
+Steven Small,isaacsingh@martinez.com,Butler PLC,saas,15,7,0,4546.73,1
+Jesse Morgan,ualvarez@anderson.info,"Cole, Cline and Nguyen",healthcare,6,10,2,2845.5,1
+Mary Ortiz,rachelmorgan@rubio.com,"Davis, Martin and Johnson",technology,44,4,2,2934.47,1
+Patricia Parker,schneiderchristopher@weaver.net,Christensen PLC,saas,68,7,0,16113.07,0
+Barbara Mayer,suzannehill@sanchez.org,Miller-Ferguson,saas,25,8,0,65484.17,0
+Kevin Henry,morganhenry@heath.biz,Davis-Petty,finance,34,7,0,2792.56,0
+Dominique White,moorestephanie@jackson.com,"Brown, Price and Flores",finance,8,9,1,3259.38,1
+Frederick Bennett,williamsjohn@willis.biz,Adams LLC,finance,23,3,1,19455.13,0
+Jason Washington,bschultz@spencer-willis.com,Hines Ltd,retail,14,2,0,13528.39,1
+Elizabeth Russell,mathisvincent@brooks.com,"Cisneros, Ali and Peters",saas,21,10,0,5658.02,0
+Robert Woodward,denise20@mahoney.com,"King, Frazier and Kidd",retail,9,3,2,14773.61,1
+Christy Pittman,brandon89@turner.com,Hardy LLC,retail,39,6,0,2875.66,0
+Christine Wagner,nicole54@chavez.com,Stevens PLC,healthcare,41,4,0,11026.51,0
+Thomas Anderson,lynchadam@chambers.net,"Warner, Farmer and Medina",healthcare,12,5,2,12118.27,0
+Mariah Jones,staffordlisa@chambers-gomez.biz,"Howard, Thompson and Tate",saas,4,3,0,6090.29,1
+Alejandra Ford,seanwalker@chang.com,Davis PLC,retail,107,5,0,6407.06,1
+Rhonda Walker,ccoffey@vasquez-padilla.org,Smith Ltd,healthcare,35,10,0,9338.78,0
+Sergio Carroll,mjackson@rodgers.com,Chapman Ltd,retail,17,5,0,5559.17,0
+David Hudson,nicoledaniel@lee-gregory.net,"King, Castro and Gibson",finance,27,4,0,8531.2,1
+Margaret Hahn,nashmarcus@hill-frazier.info,Ward-Blake,finance,0,5,0,2009.55,0
+Courtney Ramirez,upatel@myers.com,"Aguirre, Mooney and Perez",technology,14,1,0,2516.41,0
+Tina Stark,frankcollins@garrett.com,"Robles, Mcconnell and Pittman",retail,0,6,0,6082.66,0
+John Benjamin,underwoodapril@harding.org,Duran-Garrett,healthcare,2,7,0,2317.0,0
+Angela Brown,bennettpamela@brown.info,Turner Ltd,finance,10,8,0,5680.92,0
+Brian Brown,phillipspatrick@williamson.com,"Cobb, Hanson and Chavez",healthcare,23,4,0,2657.73,1
+Jeffrey Oliver,morgansharon@gibson.org,Rodriguez Inc,healthcare,27,2,1,1651.77,0
+Andrea Clarke,rebeccamartinez@scott.info,Sanchez Inc,retail,18,5,0,20149.45,0
+Eric Graham,larry82@harrison.com,Wood-Smith,saas,46,3,0,4321.95,0
+Meghan Brown,hendersonjames@davidson.com,Lopez-Alvarez,technology,17,3,1,748.56,0
+Julie Schwartz,christina65@garcia.info,Mora Ltd,finance,37,11,0,783.95,1
+David Hanson,timothytate@aguirre-bennett.biz,Mckenzie Inc,healthcare,18,5,1,15855.09,0
+Benjamin Johnson,thomasscott@willis.com,Gonzalez and Sons,finance,3,4,0,14917.68,0
+Dennis Thompson,gregorysmith@lozano-smith.com,Pena-Dyer,healthcare,18,6,0,1505.07,1
+Daniel Bryant,lisa28@keith.com,Norton and Sons,finance,14,3,0,3794.11,0
+Melissa Stewart,prowland@hines.com,"Phillips, Hernandez and Wright",healthcare,6,10,0,24310.1,0
+Diana Martinez,fclark@gibbs-mendez.com,"Hughes, Khan and Potter",saas,8,7,0,1392.07,0
+Joseph White,alicia77@adams-morales.org,"Johnson, Robinson and Harris",healthcare,67,6,0,2069.29,1
+Jennifer Torres,xduncan@pierce-taylor.com,Wallace-Bell,saas,101,6,0,1070.07,0
+Julie Oliver,bhayes@richardson-jimenez.com,Johnson-Alexander,healthcare,66,8,2,6253.68,1
+Bill Valenzuela,megan88@miller.com,Ward PLC,retail,12,8,0,74305.97,0
+Craig Murphy,julie43@munoz.net,Smith-Evans,retail,40,9,2,3752.89,0
+Rachel Powell,wunderwood@smith.com,Perez-Cummings,healthcare,42,5,1,2269.06,1
+David Matthews,dsharp@conner-edwards.com,Carrillo-Wolfe,retail,7,5,2,7383.86,0
+Jerry Hansen,don24@smith.com,Barnes Ltd,retail,6,4,1,16137.7,1
+Pamela Vaughn,mark09@weeks.com,"Soto, Morrison and Franklin",retail,37,3,0,9979.66,0
+Veronica Harris,ybrown@wells.org,Fowler-Torres,saas,10,3,1,5065.41,0
+Michael Thompson,mjohnson@pruitt.com,Hall Ltd,finance,7,4,0,9032.71,0
+Jordan Wood,jacksonmichele@myers-mayo.com,"Barnes, Paul and Price",technology,10,7,0,9278.16,0
+Christine Harrell,ryan72@andrews.info,Harris-Ritter,healthcare,77,7,0,1423.31,0
+Roger Jacobs,aliciakent@stevens-johnston.com,Lucas-Ellison,finance,1,9,0,2453.54,0
+Ryan Sparks,zaustin@perry.org,"Reynolds, Cruz and Hopkins",technology,19,3,0,3264.03,1
+Anna Hale,allenmonica@khan-medina.com,"Barber, Barrera and Kerr",saas,0,4,0,2082.97,0
+Philip Martinez,charles18@ortiz-martin.com,"Williams, Johnson and Fowler",saas,2,10,1,15147.45,0
+Julia Cooper,zfoley@smith.com,Santiago-Marshall,retail,9,2,0,12905.35,0
+Bradley Sandoval,rtaylor@jackson.org,Thompson Inc,retail,67,7,0,16917.95,0
+Jeanne Jones,byrderic@thompson-klein.net,Ramos Inc,finance,62,6,1,6814.07,0
+Robin Davidson,myerskyle@george.biz,Mcfarland LLC,technology,4,7,0,6637.39,0
+Christina Smith,haysmatthew@frazier.com,Robles Ltd,technology,26,7,0,5120.05,0
+Christopher Perry,ochoamarcus@lopez.biz,Hall Inc,saas,6,3,0,1804.09,1
+Christopher Morales,alexander37@jones.org,Williams-Mcclure,technology,2,5,0,5026.43,0
+Randall Porter,marquezkylie@jackson.biz,"Middleton, Wise and Anderson",saas,22,6,1,8494.03,0
+Philip Watts,bjones@barr.com,"Matthews, Mcneil and Hall",finance,2,2,1,1423.53,0
+Stephanie Parker,ntodd@brown.info,Harris-Bennett,technology,0,7,0,1132.83,0
+Cynthia Swanson,vstevenson@ramirez.com,"Conner, Perry and Hess",finance,10,3,0,4122.21,0
+Crystal Quinn,john80@mcneil.com,"Salas, Boyd and White",retail,1,8,0,25886.33,0
+Amy Vasquez,brettbraun@martinez.org,"Guerra, Frederick and Young",finance,3,8,0,3889.28,0
+Neil Collins,johnthompson@turner.info,"Harris, Huffman and Olson",retail,12,4,0,7835.02,0
+Heather Gray,galexander@moss.info,Gill Group,healthcare,11,6,0,4103.55,0
+Olivia Dorsey,angelathompson@ford-chavez.biz,"Obrien, Jones and Taylor",retail,15,3,0,19396.51,1
+Christopher Lopez,hensleyjessica@henry-frost.biz,"Brooks, Burns and Davidson",finance,1,13,0,5941.44,0
+Jennifer Williams,cruzariel@hines.com,"Fletcher, Reid and Richardson",technology,79,11,0,2535.17,1
+James Coleman,johnjohnson@mccoy-rhodes.com,Jacobs-Blackburn,saas,21,4,0,9122.4,0
+David Lane,alexanderwise@dawson.com,"Kent, Liu and Martin",healthcare,5,6,0,3993.9,0
+Michael Mason,uwillis@goodwin-glass.com,Fields LLC,finance,13,6,1,20324.92,0
+Debra Clark,ahale@velasquez.com,Ayala Group,finance,50,8,0,2696.14,0
+Mary Quinn,gregorylopez@gonzalez.net,Hayes and Sons,saas,50,3,0,6086.96,1
+Anthony White,jordanbarrera@alexander-durham.com,"Martin, Carter and Gray",retail,6,11,1,4066.7,0
+Gordon Richards,wwashington@smith.com,"Aguilar, Huerta and Davis",technology,13,5,0,363.5,0
+Adrienne Morrison,sarah75@jordan.com,Everett Ltd,retail,33,8,0,5996.6,0
+Leslie Hester,linda07@morales.com,"Martinez, Schmidt and Tapia",finance,0,2,0,2500.61,0
+Danielle Hayes,qrobertson@smith.com,Schultz Inc,retail,72,4,2,5085.52,1
+Nancy Gregory,catherineross@bauer.info,"Vincent, Stein and Navarro",saas,21,8,3,21157.12,0
+Cory Thomas,andersonlaura@collier-davies.info,Mosley Inc,healthcare,21,5,1,879.98,0
+Mr. David Jackson,garciavictoria@martin.biz,Robinson-Scott,technology,6,7,2,3566.47,0
+Steven Martinez,sandraschultz@davis-holt.com,"Miranda, Burke and Schneider",retail,50,7,2,29590.58,0
+Mitchell Fitzgerald,yvaldez@burch.com,Carter Inc,technology,25,8,1,1077.21,0
+Patrick Pineda,berrydavid@finley-ray.com,Brown-Nichols,finance,24,7,1,3439.12,0
+Veronica Flores,lauren28@guzman.net,Stewart-Cabrera,finance,10,4,1,2567.3,0
+Daniel Frazier,carolynthomas@sweeney.com,Shaw-Barker,saas,19,5,0,10637.01,0
+Ryan Berry,troypadilla@brown-patrick.com,"Clark, Oconnor and Cochran",finance,6,6,1,30132.03,0
+Amy Grimes,melissaluna@joyce-hopkins.com,Kelley LLC,technology,8,6,0,2546.74,0
+John Bailey,hmyers@campbell.net,Davis-Morris,retail,27,5,0,3903.38,0
+Sharon Brown,stephen29@ramos.com,Clark Ltd,saas,26,5,0,1950.36,1
+Matthew Cox,gregoryvanessa@bennett.com,Davis Group,retail,6,5,1,5986.89,0
+Anthony Baird,brittney26@johnson.biz,Turner-Carlson,technology,19,4,1,2180.42,1
+Patrick Parsons,stricklandmichelle@reyes.com,Wilson Inc,retail,18,6,2,7264.07,0
+Michael Hicks Jr.,vhill@bauer.biz,Cooke-Park,technology,24,4,0,1304.44,0
+Calvin Nguyen,richardhaynes@hawkins-herrera.net,Brown-Hood,technology,63,6,0,6156.77,0
+Sabrina Pearson,tammymerritt@atkins.com,Peters LLC,healthcare,49,4,0,3396.41,0
+Carl Harris,christopherscott@miller.net,Cox-Stephens,saas,19,4,1,2444.01,0
+Tony Smith,brandon84@ferguson.com,"Bartlett, Shea and Obrien",finance,5,5,2,2057.99,0
+Melissa Bates,youngjacob@chase-lewis.com,"Arnold, Vargas and Ramirez",retail,34,7,0,5732.07,0
+Jennifer Pierce,patrick26@miller-king.biz,"Thomas, Harris and Soto",saas,15,8,0,10577.32,0
+Mark Brewer,anne89@barnes.com,Gray-Maynard,finance,11,6,0,2464.18,1
+Devin Schmidt,ojones@cox.com,Melton and Sons,healthcare,13,6,0,4934.93,1
+Brent Petty,nicholasgarcia@thompson.com,"Nicholson, Burns and Rice",healthcare,1,6,0,5429.52,0
+Sharon Arnold,mosleygeorge@white-shaffer.net,"Wheeler, Atkinson and Woods",technology,15,9,2,934.72,0
+Adam Palmer,dianethomas@moss.com,"Waters, Gregory and Barnes",healthcare,9,10,1,1742.34,0
+Jeffrey Gomez,rshaw@meyer-higgins.com,Reid-Miller,healthcare,2,1,1,10340.42,0
+Randy Bruce,jonesjohn@martin.com,"Mitchell, Noble and Stokes",technology,14,2,0,3710.72,1
+Travis Rhodes,timothyrobertson@barron.org,Bartlett Ltd,saas,8,4,0,7517.33,0
+Jeffery Ferguson,john89@lawson.net,Thompson LLC,healthcare,9,7,1,4916.96,0
+Kayla Farley,ksimpson@booker-morgan.com,"Rosales, Hodge and Roberts",finance,10,5,0,1343.23,0
+Mr. Aaron Welch,trobinson@robertson.org,Brown-Smith,saas,3,6,0,67561.47,0
+Edwin Rodriguez,pamela26@smith-jordan.com,Rice and Sons,retail,19,2,1,1616.52,1
+Thomas Smith,jeremy65@diaz-mcclain.net,Rodriguez-Gonzales,finance,36,10,0,3730.5,0
+Candice Gomez,tsmith@rodriguez.com,Foster Ltd,saas,15,4,1,12590.48,0
+Andre Wade,rmoyer@fisher.info,"Klein, Nguyen and Duran",finance,117,5,0,28615.07,1
+Kathryn Mclean,ganderson@martinez.net,Saunders and Sons,retail,21,2,0,3703.94,0
+Ronald Jordan,hamiltonkeith@miller-patterson.org,Daniel and Sons,technology,13,3,0,7764.21,0
+Randall Lin,elizabethpatterson@mccarthy-patrick.net,"White, Riddle and Garza",saas,30,7,0,21074.57,0
+Crystal Anderson,hilljames@simmons.com,Lin Group,retail,44,11,0,1653.03,0
+Eric Schultz,jeffreysimmons@hicks.com,Rodriguez-Cox,healthcare,4,5,0,2242.26,0
+Michelle Wright,whiteaaron@garner.org,Jordan LLC,healthcare,34,8,0,1784.13,0
+Heidi Torres,caldwellfelicia@rivera.com,"Maxwell, Rice and Watson",retail,18,6,1,9908.88,0
+Christine Cruz,andersonjulia@williams.com,Bush Inc,finance,11,2,1,2869.7,0
+Joshua Cooper,mmayo@le.net,"King, Wiley and Castaneda",healthcare,21,10,0,5254.9,0
+Vanessa Jacobson,hsoto@jones-barnes.net,Jackson LLC,technology,136,6,0,16560.85,1
+Betty Williams,bauerheather@olsen.net,Martin PLC,finance,16,3,1,2703.85,1
+Richard Morales,jamie02@robinson.net,Gordon-Le,healthcare,28,7,2,2168.02,0
+Samuel Phillips,andrea23@ferguson.com,"Hernandez, Stephenson and Ho",healthcare,5,12,0,22751.08,0
+Richard Day,veronicaclark@smith.org,Nguyen-Potts,healthcare,22,8,0,16829.26,0
+Deborah Anderson,mark00@robinson-sanford.com,Bonilla-Medina,healthcare,3,5,1,26503.03,0
+Paula Deleon,sharphailey@scott.com,Walker-Adams,saas,24,8,1,863.45,1
+Rhonda Mullins,seanblair@richardson-barrera.com,White-Lopez,healthcare,1,2,0,14956.57,0
+Chelsea Henry,deborahsmith@mcclure.org,Jones Inc,healthcare,42,10,1,4752.32,0
+Jesse Brewer,hgarcia@acosta.org,Gray Inc,technology,37,2,3,7744.52,1
+Adam Rivas,andersonkayla@thomas-burton.com,Rosario Inc,healthcare,1,3,0,3007.45,0
+Sabrina Farrell,harristimothy@stafford.info,Sanchez PLC,healthcare,3,8,0,3696.44,0
+Lori Martinez,garciakenneth@tanner.com,Perez Group,finance,2,4,1,11863.04,0
+Matthew Perez,tmcdaniel@vasquez.com,Huber LLC,retail,3,5,0,3360.21,0
+Luis Wilson,huangcassandra@patterson.org,Shelton and Sons,finance,14,4,0,12275.86,0
+Melissa Weber,michael14@stanley-cantu.com,Hensley and Sons,healthcare,1,12,0,2836.88,0
+Bridget Hernandez,ygriffith@briggs-wilson.biz,"Ramirez, Davis and Cooley",saas,13,9,0,6386.56,0
+James Flores,aolson@leon.com,Barnes-Crawford,retail,17,6,0,1400.93,0
+Kim Underwood,tmiller@rose-frank.com,"Miller, Ward and Harris",finance,4,5,1,3463.32,0
+Heidi Wells,samanthabrown@ward-atkinson.com,Stevens-Conley,saas,31,5,1,1815.2,0
+Tara Fisher,mariabrown@wilson.com,Quinn-Horton,retail,4,3,2,2598.51,0
+Anthony Rodriguez,woodsbrittney@johnson.com,Sanchez Inc,retail,12,4,0,7772.81,1
+Robin Hernandez,terrytaylor@hale.com,Harrington-Dominguez,finance,4,7,0,15861.69,0
+Christopher Ibarra,munozglenn@smith.info,"Dawson, Scott and Armstrong",retail,3,2,0,3410.67,0
+Darren Huynh,teresa86@paul.org,Robinson and Sons,healthcare,19,4,0,16311.7,0
+Vanessa Jacobs,velasqueztaylor@delgado-sullivan.biz,Brown LLC,finance,3,3,1,3949.51,0
+Chloe Rodriguez,coxkimberly@johnson-campbell.net,Jones PLC,healthcare,18,6,1,9754.73,0
+Theodore Lopez,daniellejohnson@miller-hudson.com,"Downs, Webb and Williams",saas,52,2,1,31213.59,0
+Eric Hooper,susan83@walton-swanson.com,"Leonard, Rivera and Mosley",retail,29,2,1,4375.48,0
+Kathryn Hampton,matthewspatrick@melton.info,Mcclure Inc,saas,18,9,1,6091.89,0
+Crystal Lewis,kaylamartin@black.com,Floyd-Morgan,saas,19,5,0,3076.56,0
+Scott Jordan,nallen@jones.info,Ballard and Sons,finance,52,2,0,1548.91,1
+Emily Dillon,portershawn@villa.com,Ray-Gomez,saas,3,12,0,9278.42,0
+Michael Murray,wgood@santos-taylor.com,"Freeman, Cox and Mitchell",saas,10,8,0,1607.74,0
+Manuel Becker,nrichardson@brooks-fleming.net,Baker-Hutchinson,finance,11,6,0,1466.99,0
+Lisa Schneider,hollycastro@farrell.biz,Hudson Inc,finance,2,12,1,3872.52,1
+Shane Caldwell,steven87@miller.com,Tate-Gonzalez,saas,2,5,0,7505.13,0
+Evan Davies,vlewis@wilson-gibson.net,Fry and Sons,finance,2,8,0,39370.26,0
+Erica Johnson,zbrown@clarke-irwin.com,Lewis Inc,technology,1,4,0,760.86,0
+Melinda Nelson,christopherjones@miller-russo.info,Warren-Caldwell,saas,34,7,0,13748.08,0
+Ronald Davis,wpeterson@martin-bailey.biz,Alvarez-Barker,saas,13,8,0,5945.7,1
+Michael Gomez,jmorrow@gonzalez.com,Beck-Colon,healthcare,15,3,0,7701.87,0
+Samantha Quinn,hernandezstephen@porter.com,"Russell, Meyer and Smith",retail,70,4,0,5883.05,1
+Ronnie Martinez,lfowler@johnson.com,Horton-Schroeder,finance,1,8,0,8001.74,0
+Cindy Clark,teresaray@wood.com,Mosley-Shaw,healthcare,10,4,0,1480.51,0
+Melissa Banks,wgutierrez@clayton-simmons.com,House Group,retail,42,11,1,3669.26,0
+Christopher Larson,qjames@frazier.com,Shaffer Inc,technology,22,8,1,4644.37,0
+Alan Randolph,crawfordkaren@garcia.com,"Roberts, Fisher and Walker",retail,14,3,0,16630.12,0
+James Gonzalez,wsampson@gutierrez-hoover.biz,Ayers and Sons,finance,0,12,0,17718.48,0
+Debra Hopkins,mary63@mccullough.com,Johnson LLC,healthcare,2,6,0,14584.87,0
+Kelly Figueroa,matthew96@peters.com,"Newman, Poole and Solis",saas,3,5,0,14026.55,1
+Betty Fields,richardflores@kim.com,"Wilson, Ray and Myers",finance,3,4,0,25729.85,1
+Sydney Hood,stacyharris@johnson.org,Johnson Ltd,retail,40,3,0,3433.15,0
+Valerie Armstrong,newtondavid@walters-strickland.com,Delgado and Sons,technology,17,3,0,4530.0,0
+Joseph Sanchez,qtownsend@hill.com,"Mercer, Camacho and Rodriguez",retail,10,8,0,7572.38,0
+Barbara Thomas,patricia11@kirk-durham.com,Garcia-Pope,technology,5,6,0,7863.95,0
+John Garrett,gracebrooks@schultz-hayes.com,Evans and Sons,technology,4,5,0,6324.38,0
+Lynn Bond,daughertyvictoria@cooley-greene.com,Boyd LLC,saas,32,4,0,1501.07,0
+Cheryl Johnson,holmeskathleen@camacho.com,Murphy and Sons,saas,22,1,0,1908.85,0
+Michael Martinez,timothy15@arnold.info,Hunt-Ross,technology,20,6,1,9029.45,0
+Christopher Mcdaniel,suzanne19@collins.info,Andrade-Henderson,retail,22,6,0,9002.19,0
+Rose Dean,kpatterson@brooks-chen.com,Jackson-Johnson,finance,17,7,1,14994.42,0
+Laurie Carter,raymond12@jordan-lopez.com,Lewis LLC,retail,54,6,2,9541.9,1
+Richard Martinez,haley53@bradley-morris.com,"Jones, Campbell and Lewis",technology,5,6,1,2382.14,0
+Justin Moran,berrydebbie@avila.com,Lang Group,retail,18,7,0,2190.27,0
+Donald Wilson,ujackson@reyes.org,Buck LLC,retail,1,4,0,9995.89,0
+Walter Johnson,rogersallen@davis-lang.com,Stewart-Reed,saas,13,3,0,1684.37,1
+Raymond Snyder,longheather@snyder-davidson.com,Pace-Garcia,saas,15,4,1,33237.0,0
+Roger Taylor,michelle63@miller.com,"Mayo, Villa and Parrish",saas,16,3,0,4134.82,1
+Richard Rodriguez,charles59@nelson-jackson.com,"Murray, Martinez and Atkins",technology,3,10,0,10635.15,0
+Stacy Church,qwalsh@boyd.org,Stanley-Bray,saas,4,5,0,685.4,1
+Nicholas Perez,katie15@houston.com,"Miller, Bonilla and Brown",retail,2,5,1,9983.8,0
+Daniel Cardenas,tonypeterson@gill.com,"Gibson, Moore and Wagner",healthcare,2,1,1,15838.5,0
+Colleen Cox,gparrish@deleon.com,Henderson-Parks,healthcare,63,6,0,5621.18,0
+Laura Garcia,vwalter@allen.com,Johnson-Stanley,finance,1,4,0,17623.09,0
+Derek Mcintosh,gomezjason@shaw-romero.com,Nelson-Davis,healthcare,7,5,0,6891.36,0
+Monique Henderson,jaime29@moreno-snyder.biz,Maldonado Ltd,technology,2,9,0,39578.73,0
+Brian Wilson,johnstonjohn@garcia.biz,Long-Robinson,technology,37,4,0,1781.55,0
+Melissa Simpson,kristibailey@mccarthy-roberts.com,Lopez Ltd,finance,15,2,0,1044.23,0
+Nancy Phelps,georgemaldonado@lopez.com,Wade Group,retail,20,5,0,6361.22,0
+Christopher Baker,jacksonkathleen@wheeler.org,Freeman and Sons,healthcare,45,9,1,3380.64,0
+Andrew Smith,mary88@fischer.com,Lara-Rogers,saas,29,8,0,4206.7,0
+Gregory Gardner DDS,michael05@mckinney-vance.org,Rodriguez-Jennings,saas,17,5,0,1551.02,0
+Alicia Irwin,donnathomas@johnson-lane.biz,Clark-Davis,saas,2,6,2,909.28,0
+Jamie Rodriguez,natalie87@thompson.com,Lawrence-Landry,technology,61,6,0,8151.57,1
+Connor Riley,mary16@knight-sparks.com,Rodriguez-Smith,finance,4,7,0,2372.57,0
+Bridget Becker,cindy24@roberts-marsh.com,Williams-Campbell,saas,16,4,0,2306.94,0
+Amy Torres,abell@king.com,"Ortega, Mack and Moore",finance,56,8,1,5840.37,0
+Devin Ferrell,ryanhull@robinson-kennedy.com,Cain Ltd,retail,41,4,0,9721.25,1
+James Strong,samantha94@elliott.com,"Taylor, Saunders and Wright",finance,22,5,1,5575.73,0
+Curtis Torres,ashley78@bennett.com,Rose Ltd,saas,2,6,0,2677.52,1
+Timothy Marquez,dgomez@ali-murray.net,Bernard Group,healthcare,34,12,0,4549.53,1
+Charles Meadows,bettywatson@daniels.biz,Powell Inc,retail,19,5,0,2717.56,0
+Phillip Holmes,millerjoseph@rodriguez.org,Vaughn-Lin,retail,11,3,0,6216.6,0
+Kevin Dixon,mileszachary@yang.com,Fuller-Ball,healthcare,10,6,0,26788.36,0
+Renee Hanson,dannysmith@hobbs.com,Johnson-Wagner,retail,42,4,0,32770.65,1
+Timothy Evans,pmcgrath@green.org,Reynolds Ltd,finance,15,5,0,955.65,0
+Charles Garner,georgeharmon@gonzalez.com,"Vasquez, Contreras and Myers",saas,8,6,0,5539.17,0
+Ashley Butler,shernandez@wilson-price.org,Johnson-Santos,retail,22,4,0,5488.39,0
+Jill Odonnell,sydney77@smith-moore.net,"Clark, Orr and Warren",finance,26,4,1,8163.44,0
+Carrie Hernandez,stephen24@turner.info,Estes-Obrien,saas,15,5,1,5142.13,1
+Michael Hunter,david59@bailey.com,Christian and Sons,saas,5,7,0,5172.95,0
+Maurice Porter,omorris@flynn.biz,Nielsen-Brown,healthcare,35,5,0,8125.36,0
+Andrew Brady,mhines@pittman.info,Anderson-Walsh,saas,113,4,4,406.15,1
+Christina Henry,jeremiah26@stokes.com,Johnson and Sons,saas,8,7,0,1215.69,0
+Heather Russell,petersonfaith@may.org,Mason-Kelly,technology,27,4,1,6896.01,0
+Sarah Solis,ypatterson@carroll.net,Garcia-Jimenez,technology,31,6,0,780.49,0
+Joshua Johnson,sandra46@howard.com,Ferguson and Sons,technology,26,3,0,4758.65,0
+Tara Porter,imontgomery@snow.com,"Johnson, Morgan and Green",retail,1,6,1,6150.81,0
+Phillip Taylor,sandra03@jones-gould.org,"Conley, Aguirre and Reed",retail,33,6,0,12137.04,0
+Jason Stevenson,claytimothy@nelson.com,Crawford and Sons,retail,7,5,0,1108.6,0
+Jessica Turner,andrewbrown@ferguson.com,"Olson, Hughes and Bennett",saas,6,4,2,5399.84,0
+Michael Dunn,kimpenny@bell-cooper.com,Hall PLC,technology,3,10,0,3727.02,0
+Jason Goodwin,ritteralexis@wright.info,Campbell LLC,healthcare,4,7,0,7714.77,0
+Matthew Sanchez,david67@martinez.net,Simpson Ltd,saas,4,10,1,5025.12,0
+Stephanie Trevino,xmarquez@carter.com,Wolfe-Gordon,saas,7,6,2,1140.33,1
+Steven Thornton,nramirez@skinner.com,Harmon-Clark,finance,27,6,0,3670.16,1
+Robert Thomas,hollysantos@benton-smith.com,Ramirez-Cruz,healthcare,7,11,0,3121.18,0
+Angela Ramirez,ysimpson@wallace-walker.biz,Keller PLC,technology,14,6,0,10212.63,1
+Eric Weaver,sharon95@patrick-garza.com,Swanson-Howell,finance,58,8,0,8869.93,0
+Rachel Mcfarland,aguirreangela@randolph.net,Coleman-Ball,saas,25,6,1,2079.34,0
+Debbie Horne,preese@velez.com,Lutz PLC,finance,35,9,0,48765.02,0
+Kenneth Johnson,michael49@martinez.com,Abbott-Wallace,finance,43,5,1,2908.62,0
+Adam Johnson,timothy83@brown-mcmillan.com,"Arnold, Ashley and Alexander",healthcare,2,3,0,19000.16,0
+Richard Green,omartinez@thomas.com,Wilson Inc,retail,8,7,0,13300.83,0
+Jonathon Alexander,bobby30@braun.com,"Higgins, Burke and Bailey",saas,10,7,1,26988.67,0
+Jeremy Dixon,jameshudson@perry.com,Nguyen LLC,finance,7,6,0,2405.03,1
+Jason Pearson,sdunlap@johnson.com,"Johnson, Lynch and Morton",technology,2,4,0,8277.36,0
+Priscilla Romero,shelby69@sandoval.biz,"Miller, Jones and Walls",retail,8,4,1,4418.31,0
+Jonathan Andrews,hryan@yates.net,Stewart-Lee,finance,32,6,1,3121.93,0
+Susan Murphy,jerry51@allen.com,Bell PLC,finance,89,9,0,1186.6,1
+Jack Washington,shanebarnes@carey.com,Craig-Wade,retail,34,2,0,2930.31,0
+Rebecca Peterson,millerrobert@johnston.com,Walter Inc,saas,5,3,0,787.49,0
+Jason Cannon,inewton@bass.com,Anderson PLC,finance,41,5,0,1438.79,1
+Sue Gomez,pterry@carter.com,"Franklin, Rodriguez and Bowen",healthcare,7,5,0,5890.3,1
+Thomas Dodson,vmccoy@roberts-woods.com,"White, Cannon and Hendricks",saas,1,5,0,18092.96,0
+Angela Huang,emily76@gonzales-romero.org,Duffy-Davis,retail,29,8,0,8007.27,0
+Glenn Elliott,ymitchell@todd-mckay.com,"Khan, Simon and Jordan",healthcare,3,7,0,2063.04,0
+Shawn Edwards,justin14@tucker-walker.com,Crosby-Green,finance,10,5,0,8580.99,0
+Ashley Hall,donald38@fischer.net,"Lloyd, Smith and Wall",healthcare,3,7,0,4297.78,0
+Dale Mcmahon,hdennis@guerra.com,"Mccarthy, Kirk and Wallace",finance,55,7,0,6618.37,0
+Dennis Lin,jessica15@garner.com,Moore-Rogers,finance,33,3,0,1661.75,0
+Nicolas Powers,mannleroy@hamilton.net,Lee-Grant,healthcare,20,7,0,3540.62,0
+Lori Avery,sanchezbrenda@nunez.info,Washington and Sons,retail,23,3,0,10949.85,0
+Diane Gonzalez,tapiamercedes@lewis.org,Mckinney Inc,saas,5,3,0,1700.55,0
+Dennis James,danawashington@best.com,"Washington, Robles and Myers",retail,7,9,0,4696.32,0
+John Davis,mccartypenny@barnes-west.com,"Coleman, Thompson and Huber",technology,49,8,0,1061.35,1
+Hannah Sanders,kimwebb@burke-mcdaniel.com,Adams-Lewis,finance,27,11,0,4038.87,1
+Jennifer Hart,jose56@lamb-coleman.com,Adams Ltd,healthcare,37,8,0,2823.3,0
+Mark Williams,kortiz@herrera.com,"Bishop, Anderson and Fernandez",healthcare,27,6,1,34200.26,1
+Alisha Gray,rhonda81@williams.com,"Foster, Robbins and Roberts",technology,4,10,0,12839.8,0
+James Gutierrez,shelbyjohnson@fischer.com,"Sanders, Washington and Moore",retail,15,9,1,7804.72,1
+David Barton,arthurbrady@rios-anderson.com,Jones PLC,technology,7,7,1,3714.53,0
+Pamela Perry,newtonamber@davis.biz,Decker LLC,retail,3,5,0,1367.81,0
+Jessica Paul,joshua31@costa-johnston.biz,Jordan-Walker,retail,16,8,1,6708.36,0
+Donald Mitchell,patrickkaiser@long.com,Walker-Hester,healthcare,16,9,0,742.74,1
+David Wood,daymartin@daugherty.info,"Wright, Thomas and Jensen",saas,19,7,0,33639.15,0
+Nathan Knight,briansnyder@collins-morgan.com,Morris PLC,healthcare,11,8,0,2265.12,1
+Shelby Adams,karinorton@porter.info,"Webb, Peters and Singh",healthcare,8,4,0,5004.12,0
+Tammy Simmons,bennettkatherine@meyer.com,Kim Inc,saas,19,4,1,7884.31,0
+Jeff Jackson,jtaylor@ross-phillips.biz,Cortez-Beard,healthcare,4,4,0,15955.27,0
+Frank Preston,donaldmills@lang.com,"Munoz, Kennedy and Clark",retail,6,5,0,3973.57,0
+Paul Ferrell,frankespinoza@smith-butler.com,Jones-Rowland,finance,2,9,0,24859.02,0
+Cody Benson,drivera@harrison.net,Cooper Inc,technology,6,6,0,4389.28,0
+Denise Hoover,tsilva@weber-powell.com,"Weaver, Hopkins and Jones",retail,8,4,1,2349.46,1
+Nicholas Ramirez,anne28@newman.org,"Ramirez, Aguirre and Savage",healthcare,22,10,0,5891.41,1
+Kara Jackson,veronicadavis@thomas.com,Huang Inc,retail,4,7,0,4478.38,1
+Robert Coleman,gmurphy@allen.biz,Mccarthy-Kelly,saas,12,4,1,3843.43,0
+Emily Miller,stephaniedougherty@dawson-larsen.net,Henry-Mccormick,finance,16,1,0,5321.47,0
+Kristin Graham,gregory57@reed.com,Brooks-Fitzpatrick,retail,1,11,0,5246.68,0
+Christina Ward MD,mark54@dorsey.com,"Mendoza, Williams and Dominguez",retail,24,6,0,18978.71,1
+Mario Maddox,roysara@chen.net,Johnson Inc,healthcare,75,7,1,11922.6,0
+Michelle Thornton,monicaanderson@flowers-wilson.info,"Page, Edwards and Hodge",retail,18,4,0,3118.81,0
+Samuel Rios,cookemily@hurst-jackson.org,"Blackburn, Black and Shepard",saas,10,5,0,1737.48,0
+Ryan Caldwell,leekathleen@daniel.com,Williams-Franklin,healthcare,24,2,1,4399.24,0
+Jennifer Reid,collinsann@peterson.com,"Conrad, Davis and Hardin",healthcare,77,12,1,3333.43,1
+Brandon Stewart,wangkristina@little.com,"Harding, Parker and Becker",retail,1,6,1,3756.92,0
+Sharon Burgess,lancegray@thompson-taylor.com,Perez-Lopez,technology,39,3,1,783.4,0
+Cassandra Phillips,fbaker@lane-bailey.net,Gallegos-Mcdaniel,finance,5,6,1,1859.1,0
+Travis Richards,amandaclark@hamilton.com,Peterson PLC,retail,4,1,1,13125.6,1
+Natalie Adams,jonathanmcdonald@weeks.com,Taylor-Willis,healthcare,12,4,2,890.59,0
+James Chapman,morrisdaniel@booth-smith.biz,Cook-Wong,technology,9,10,0,68713.08,0
+Thomas Torres,wpayne@gonzales.info,"Johnston, Graham and Ross",healthcare,6,5,0,8055.13,1
+Dawn Brooks,timothy64@arellano.net,Fisher LLC,healthcare,5,6,1,282.98,0
+Jennifer Johnson,sandratanner@bender.com,Alvarado Inc,saas,33,5,0,31465.51,0
+Ellen Cannon,stephen27@hopkins.com,Parker-Lopez,finance,26,8,0,3035.81,1
+Jessica Ramsey,gailsingleton@smith-moore.com,Pierce-Long,technology,5,8,0,20642.09,0
+John Bennett,wmccarthy@hughes.com,Mejia-Villanueva,retail,13,7,0,3472.73,0
+Monica Coleman,wferguson@santiago-cordova.com,Blackwell and Sons,finance,20,10,0,512.2,0
+Jackie Morgan,bishopkaren@brewer.info,Williams LLC,saas,40,8,0,1993.82,0
+Gerald Valdez,thernandez@leonard-castillo.com,White-Sanders,saas,23,3,0,1263.23,0
+Ashley Drake,gina16@martin.org,"Cruz, Gibson and Tucker",finance,13,6,1,1669.47,1
+Jennifer Wise,ronald19@shaw-norman.com,"Bonilla, Rodriguez and White",technology,22,4,0,2155.37,1
+Peter Berg,hernandezmatthew@lawrence.info,Williams-Campbell,healthcare,36,4,1,9732.83,0
+John Richardson,johnny54@daniels.com,Butler-Griffin,finance,4,5,0,25585.57,0
+Andrew Rodriguez,schmidtrandy@miller.com,"Thomas, Snyder and Orozco",saas,4,6,0,2395.91,0
+Jimmy Williamson,uwilliams@johnson-lynch.com,Hunt-Swanson,technology,6,7,1,879.03,1
+Mark Turner,vjohnson@griffith-newton.com,Sanford-Leon,technology,23,9,0,1966.2,0
+Whitney Gilbert,heatherwilliams@kennedy.com,Mason-Williams,retail,49,6,1,6797.15,1
+Christopher Mitchell,russellandrew@sandoval-hill.info,"Tyler, Reid and Davis",healthcare,1,5,0,47965.78,1
+Michael Walker,jessica97@fisher.info,"Smith, Peterson and Reed",healthcare,12,8,0,6480.81,0
+Joel Newton,amandajackson@scott-johnson.org,Welch PLC,saas,20,4,0,16244.03,0
+Mrs. Nicole Moreno,kelly57@mcdonald.org,Cunningham-Perry,technology,6,5,0,5317.6,0
+Nicole Campbell,yfritz@anderson.com,Robinson-Gay,finance,12,5,0,14099.87,0
+Cassandra Moore,wpierce@barnes.com,Townsend-Mccoy,retail,1,5,1,6797.7,0
+Melissa Schultz,wayne86@trevino.info,Mckenzie-Cole,healthcare,6,6,1,2884.98,0
+Cassandra Roberts,kathryn21@carpenter-barnes.biz,Lopez-Johnson,healthcare,36,7,2,4379.88,1
+Leonard Gordon,greenejessica@nguyen.com,"Garrett, Cohen and Crane",retail,35,6,0,3344.45,1
+Kyle Clarke,marnold@ellis.com,Kennedy Ltd,retail,14,6,1,2295.19,0
+Erica Carter,clarksteven@sutton.com,Kaufman PLC,technology,21,6,1,3379.45,0
+Regina Massey,johnbowen@smith.biz,"Cowan, Atkins and Jones",healthcare,5,6,2,708.57,1
+David Baldwin,baldwincatherine@espinoza.com,Cain-Clayton,retail,15,4,0,2295.36,0
+Amanda Ross,hpatterson@thomas.org,Bowen LLC,retail,1,3,0,2868.48,0
+Gerald Durham,gclark@may-jones.info,Sherman LLC,finance,8,4,0,13265.6,0
+Jeremy Cobb,ashley90@hernandez.com,Beard PLC,technology,27,4,1,5472.25,0
+Eddie Duffy,ashleytorres@gonzales.com,Lawson Group,retail,4,7,1,7239.96,0
+Darren Rosales,eddie04@griffith-mcgee.net,Woods-Yoder,healthcare,6,5,1,4750.83,0
+Maria Matthews,alexandra67@jackson.biz,Barnett Inc,finance,49,5,0,997.49,0
+Eric Walker,charlotte13@porter-hudson.com,"Singleton, Logan and Warren",healthcare,5,8,0,11713.65,0
+Dale Beck,vsims@jones.net,Waller Inc,finance,5,6,1,695.27,0
+Joseph Sanchez,hannahcurtis@perez.info,Williams PLC,finance,58,4,0,4113.72,1
+Donald Paul,escobardavid@brown-perez.org,"Woods, Garcia and Keith",retail,31,3,0,1972.76,0
+Richard Jones,fwilson@gonzalez-daniels.com,"Freeman, Hudson and Perkins",finance,3,9,0,5813.95,0
+Ashley Tanner,briannareid@gay-king.biz,"Nelson, Welch and Murphy",healthcare,35,9,2,12647.46,0
+Mr. Matthew Baker,matthewbyrd@parker.com,Smith-Barry,healthcare,19,9,0,7409.74,0
+Kathleen White,gchambers@peterson-mcdaniel.com,Maxwell and Sons,saas,20,4,0,3900.77,0
+Jonathan Flores,tgarcia@clark.com,Floyd-Phelps,healthcare,3,6,1,2474.18,0
+Brooke Frye,yvaldez@chan-adams.com,Michael-Davenport,healthcare,21,8,0,2114.55,0
+Eric Acosta,shannon69@farmer-smith.biz,Schmitt LLC,technology,6,6,0,3502.79,0
+Brenda Bryant,andrew33@moran.com,Gibbs-Nguyen,healthcare,1,8,0,4137.54,1
+Christina Lewis,ggates@sanchez.info,"Watkins, Crane and Arroyo",retail,20,6,1,3960.16,0
+Jeanette Moyer,mwright@brooks.com,"Wood, Mclean and Rodriguez",technology,18,4,1,12550.02,0
+Paul Nguyen,jholloway@evans.com,Armstrong-Farmer,retail,4,9,0,5197.14,0
+Joseph Carter,taylorkayla@dawson.info,"Wilkerson, Lopez and Mcdonald",retail,12,2,1,3605.99,0
+Gary Byrd,jonathan02@may.biz,Yates-Decker,technology,26,7,0,7232.81,0
+William Brooks,gforbes@tyler-vasquez.org,Walters-Navarro,retail,11,9,0,11358.98,0
+Valerie Norman,laurenmathis@berry.org,"Kaiser, Walton and Wang",healthcare,25,6,1,9931.24,0
+Donald Hayes,debrajones@johnston.biz,Morales LLC,retail,2,5,0,42401.06,0
+Ronald Smith,marcushernandez@silva.net,Valdez-Gonzalez,saas,10,7,0,7944.7,1
+Tammy Barry,jacobhernandez@white-johnson.org,Chan PLC,healthcare,5,7,1,1711.1,0
+Benjamin Harrell,dominiqueharris@coleman.com,Barton Inc,retail,26,5,0,1378.28,0
+Steven Gonzales,vjohnson@clark.com,Wise PLC,finance,0,6,0,1411.92,0
+Anna Thompson,martinjason@yang-howard.com,Lee-Galloway,retail,7,10,2,8658.58,0
+Heather Scott,duffyallen@lara-ross.com,Ward-Collins,saas,37,3,0,2821.11,1
+Tracy Pearson,yvonnemiller@patrick.com,"Holland, Morris and Taylor",saas,17,3,0,5103.22,0
+Justin Anderson,donaldharrison@brown.com,Williamson-Morrow,finance,53,4,0,3738.72,1
+Christopher Stone,judypatrick@diaz.com,Jimenez LLC,healthcare,1,6,1,2228.58,0
+Jake Skinner,anthony05@oneal.com,Williams-Bennett,technology,19,8,0,5084.79,1
+Kelly Moore,baileyjeffrey@mcneil-rodriguez.info,Lucero-Chase,technology,1,5,1,2879.13,0
+Brandy Morrison,collinsterrance@anderson-douglas.com,"Barnett, Davis and Vasquez",healthcare,19,7,1,6600.97,0
+Laura Martinez,lindathomas@miller.org,Wright LLC,retail,2,5,2,5168.68,0
+Matthew Murphy,hbarnett@ray.com,Henderson-Stanley,saas,10,10,1,9279.2,0
+Taylor Johnson,ywelch@petty.com,"Johnson, Norton and Martin",technology,8,4,0,7991.91,0
+Kenneth Webb,jacob96@haney-chavez.com,"Gonzales, Mcgee and Rios",finance,16,6,1,699.68,0
+Gail Barajas,jonathanroman@ingram-bryant.com,"Chase, Hines and Baker",healthcare,24,3,0,9503.84,0
+Jessica Johnson,codyhester@martinez.com,Marks LLC,retail,1,7,0,2199.65,1
+Juan Ayers,raymondpugh@lee.com,Quinn LLC,saas,13,7,1,3366.56,1
+Penny Hart,mcbridemichael@steele.com,Moore-Becker,healthcare,2,3,0,5683.47,0
+Shannon Perez,amberfriedman@garrison-ramirez.biz,Price-Boyd,healthcare,7,5,0,4029.98,0
+John Morris,aaron48@collins.com,Fischer and Sons,finance,54,7,0,2034.7,0
+Rodney Duran,petermoore@myers-lee.com,Perez LLC,technology,13,5,0,2496.91,0
+James Barber,jamiethomas@hodges-smith.com,"Collins, Garcia and Fuller",finance,36,4,0,7446.88,0
+Matthew Evans,weaverchelsea@jones.com,Herring-Williams,saas,10,3,0,106602.3,1
+Dawn Sims,trichards@glenn.net,Davis Ltd,retail,16,4,0,19151.11,1
+Linda Cox,bcopeland@brown-garcia.com,"Oconnor, Conway and Bowman",retail,70,4,0,13276.92,1
+Michael King,christopher17@willis.org,Wade-Garcia,technology,30,6,1,19417.2,0
+Michelle Castro,qobrien@williams-rodriguez.com,"Davis, Levy and Allen",retail,50,5,0,1695.58,0
+Michelle Munoz,chiggins@holland-alexander.info,"Boyer, Johnson and Ross",retail,10,6,1,4866.62,0
+Natasha Reynolds,robinsonhenry@bautista.com,"Bryant, Macdonald and Howard",healthcare,4,5,0,11238.67,0
+Heather Sheppard,sean05@lyons-walters.com,Hansen PLC,retail,16,8,0,5755.86,0
+Natalie Mullins,megangates@bell-medina.com,Poole-Garcia,finance,26,6,0,14713.89,0
+Margaret Edwards,wfowler@harris-chase.info,Rogers-Kim,finance,19,5,2,549.36,0
+Christopher Jackson,rodriguezbonnie@graves.net,Sanders Ltd,finance,79,5,0,28229.9,0
+Brandon Dawson,jphelps@peterson.biz,Kirk Ltd,finance,5,8,1,13905.81,0
+Stacy Carter,nguyenjeffrey@sanchez.com,Simpson Ltd,saas,67,7,0,1920.88,1
+Mrs. Courtney Wong,dustinphillips@mathews.info,Hawkins-Murillo,saas,30,7,1,15051.68,1
+Cody Stone,yburton@green.com,Wood-Mccullough,finance,14,7,0,100178.78,0
+Erica Kelly,marccarey@wright.net,"Alvarez, Edwards and Aguirre",saas,8,5,0,9196.65,0
+Michelle Robbins,stevenandrews@stevens.info,"Graham, Benton and Jackson",finance,25,5,0,1842.53,0
+Kristin Brown,thomas21@gomez.com,"Johnson, Harper and Jordan",technology,20,7,0,2142.44,0
+Brandi Foster,scollins@torres.net,Thomas-Ryan,technology,14,8,0,4080.91,0
+Emily Smith,josephmichael@hampton.org,Moreno Ltd,retail,12,9,0,992.88,1
+Cory Petty,maryjohnson@chandler-rivera.com,Berry-Rush,saas,27,6,0,12290.33,0
+Jason Horton,melaniewhite@kelly-mann.com,Davis-Green,technology,27,7,0,38456.07,0
+Gregory Holland,morgankaren@scott.net,Fleming Inc,saas,7,6,1,5594.07,0
+Victor Rice,murphykevin@elliott.com,"Oliver, White and Robinson",retail,56,4,0,674.75,0
+Shane Gaines,audrey72@hernandez.com,"Beasley, Leon and Martinez",retail,9,6,0,2270.11,1
+Taylor Rodriguez,brittanyjackson@jimenez.com,"Mora, Pace and Mcfarland",saas,17,8,0,11962.61,0
+Jasmine West,barnettcameron@diaz.info,Bauer Inc,technology,6,2,0,8037.84,0
+Thomas Morse,abbottchristopher@flores.net,"Long, Payne and Harris",saas,13,7,0,5121.1,1
+Jerome Gonzalez,ypowell@henry.com,Hoffman-Lynch,technology,10,4,0,2282.75,1
+Willie Townsend,rosebobby@parker.org,"Thompson, Edwards and Williams",technology,54,10,0,5260.98,1
+Walter Cruz,tamara06@romero.com,Garcia and Sons,healthcare,13,2,0,4297.63,1
+Michelle Jones,tylerduncan@smith.com,Smith-Allen,saas,11,6,0,8261.48,0
+Sandra Joyce,xserrano@williams-thomas.com,"Barnett, Macias and Henderson",retail,0,4,0,5707.85,0
+Sharon Sims,shelbyvaldez@ortiz-smith.biz,Ramirez-Santana,healthcare,38,6,1,5419.87,0
+Katherine Greene,xwilliams@anderson-norris.com,"Wilson, Moore and Moody",finance,79,4,0,3213.45,0
+Joshua Jackson,stephanie64@mitchell.com,Carson-Henson,saas,36,4,0,14157.82,0
+Kristen Jimenez,apriljohnson@rodriguez-perez.biz,Miller Ltd,saas,22,8,0,1528.97,0
+Dana Gilbert,crodgers@hammond.com,Hardy Inc,healthcare,11,3,1,4959.9,0
+Tiffany Peterson,sandra57@valenzuela.biz,Hernandez-Carter,finance,9,5,0,3246.63,0
+Clinton Lee,cjohnson@bridges.net,Hawkins-Thomas,finance,23,4,0,1816.79,0
+Amy Cohen,bholmes@le.com,Valenzuela Ltd,finance,42,7,1,1962.6,1
+James Hart,hmack@gill.org,"Jones, Banks and Bartlett",healthcare,12,4,0,27754.95,0
+Maria Campbell,vcole@vega.com,Baird-Fields,technology,38,6,0,15675.28,0
+Steven Gibson,jeffrey42@kidd-macias.com,"Smith, Trujillo and Thomas",technology,14,4,1,2963.23,0
+Michael Weaver,vanessamartinez@gomez.biz,Quinn-Wallace,saas,5,3,0,29283.37,0
+Jack Nguyen,handerson@sanchez.com,"Lee, Russo and Hopkins",technology,2,9,0,4981.32,0
+Stephanie Kelley,tbrooks@long.com,"Pearson, Evans and Wall",retail,21,6,1,12991.58,1
+Loretta Williams,matthewwu@cruz.info,Benson Group,saas,6,8,0,4849.81,0
+Carrie Terrell,danielleandrews@hernandez.info,Parrish and Sons,retail,10,4,0,17197.87,0
+Katelyn Bishop,lowekristin@smith.com,Edwards LLC,finance,44,5,1,2255.17,0
+Chris Lewis,coxregina@conway.com,Turner-Lang,finance,1,7,1,1129.48,0
+Spencer Martin,patelchristine@hoffman.info,"Lucero, Vaughn and Mckee",retail,15,7,0,1390.24,1
+Mary Thomas,cdavis@beard.biz,Jackson-Smith,retail,33,9,1,10556.3,0
+Sabrina Galvan,sethsmith@potts-knight.com,Tanner Inc,retail,34,5,1,1843.7,1
+Marcus Byrd,danieldonovan@gonzalez.com,Morrison-Lloyd,finance,35,4,2,1836.37,0
+Steven Butler,michaelking@ramirez.info,Bullock-Williams,technology,16,2,1,3129.82,0

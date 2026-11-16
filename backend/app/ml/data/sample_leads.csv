@@ -1,0 +1,601 @@
+first_name,last_name,email,company,industry,source,interaction_count,converted
+Christopher,Henderson,johnsonjoshua@taylor.net,Davis and Sons,manufacturing,referral,3,1
+Amy,Robinson,hoffmanjennifer@hotmail.com,"Ramirez, Booth and Blake",manufacturing,referral,0,1
+Christopher,Davis,helenpeterson@lewis.com,Munoz-Roman,saas,referral,0,1
+Nicole,Ward,yherrera@arnold.org,Bush Inc,technology,outbound,0,0
+Shawn,Flowers,kendragalloway@delacruz.com,Wood and Sons,finance,event,3,1
+Joseph,Schaefer,jacqueline19@jackson.biz,"Hawkins, Cohen and Cameron",finance,event,2,1
+Nancy,Edwards,perezantonio@morales-jones.org,"Porter, Wilkerson and Day",healthcare,referral,0,1
+Amber,Burgess,josephwright@hotmail.com,Hurst-Ross,retail,partner,0,0
+Eric,Moore,wendytaylor@davis-williams.com,"Henderson, Brown and James",saas,referral,1,0
+Karen,Mack,jrice@frazier.net,Rodriguez-Graham,healthcare,outbound,1,1
+Jose,Mason,usmith@hotmail.com,Romero Inc,healthcare,referral,1,0
+Stephanie,Nielsen,meagan89@hernandez.net,George Group,saas,partner,1,1
+Stacey,Miller,rodriguezmichael@allen-allen.org,Cabrera-Spence,manufacturing,referral,2,1
+Sarah,Campos,davidalvarez@martin.com,"Harris, Collins and Carney",finance,event,2,0
+John,Brown,samuel87@gmail.com,Chapman and Sons,retail,website,1,0
+Jeremy,Whitehead,adrianzimmerman@gmail.com,Jones-Young,finance,referral,0,1
+Lindsey,Lee,ilewis@walls.info,Hopkins LLC,retail,partner,4,1
+Bruce,Chandler,ujenkins@nunez.com,Wright and Sons,manufacturing,event,2,1
+Steven,Baxter,ltaylor@yahoo.com,Ramos PLC,retail,partner,1,0
+Tanya,House,williamsyvette@gmail.com,Martin Group,healthcare,website,2,1
+Joseph,Bowers,zlewis@martin.biz,Mitchell-Horton,technology,referral,1,1
+Bruce,Edwards,smoore@novak.net,Silva PLC,retail,referral,1,0
+Casey,Jones,brianromero@gmail.com,Powell PLC,healthcare,outbound,6,1
+Robert,Silva,bethwilliams@gmail.com,"Stewart, Green and Santiago",manufacturing,outbound,0,0
+Albert,Howell,john62@brewer.com,"Ferrell, Jones and Lewis",healthcare,event,0,1
+Mike,Moore,david51@gmail.com,"Warner, Carr and Archer",manufacturing,partner,1,0
+Dale,Humphrey,contrerasangela@hotmail.com,Wilson-Rodriguez,technology,partner,2,1
+Tracy,Whitehead,josephjacobs@cooper.net,Davis Group,healthcare,website,1,0
+Ann,Rodriguez,bradley52@whitney.biz,"Mckee, Gardner and Davenport",technology,outbound,0,1
+Rachel,Clark,russellwilliams@nolan-flynn.com,Estrada LLC,healthcare,website,1,0
+Sara,Young,vdickson@gmail.com,Cherry and Sons,technology,event,2,0
+Kimberly,Jenkins,vjohnson@yahoo.com,"Shields, Cochran and Adams",finance,website,0,0
+Michael,Hoover,reyesbenjamin@walker-velasquez.info,Walker Ltd,retail,outbound,4,1
+Tammy,Ramirez,raymondramirez@gmail.com,"Hicks, Frazier and Anthony",manufacturing,website,1,0
+Beverly,Terrell,sheila14@gmail.com,Rodriguez Group,healthcare,event,2,0
+Jonathan,Fletcher,jessica56@joyce.com,Meyer PLC,technology,partner,0,0
+Samantha,Hanson,michaeljones@hotmail.com,"Charles, Cortez and Evans",technology,referral,1,0
+Erica,Orr,elizabeth56@phillips.biz,"Carroll, Sullivan and Bass",technology,partner,3,1
+William,Leon,justin69@pena.com,"Jackson, Miller and Robertson",finance,outbound,0,0
+Lindsay,Hernandez,clarence34@gmail.com,Sanchez Group,saas,website,4,0
+Dylan,Watts,gibsonolivia@lee.com,Osborne and Sons,technology,event,2,1
+Stephen,Solis,lindadominguez@williams-wright.com,"Schmidt, Hansen and Stewart",technology,referral,0,0
+Julia,Wells,usalazar@simmons.com,Walton-Larsen,technology,website,0,1
+Joseph,Flores,katie87@allen.com,"Miller, Hernandez and Reyes",finance,partner,1,1
+Jamie,Fisher,jasminebrown@rivera-owens.com,"Shah, Smith and Gilmore",retail,referral,2,0
+Amanda,Navarro,wwoods@molina-castaneda.biz,"Hurst, Freeman and Nelson",technology,website,2,0
+Samantha,Hooper,vjohnson@shelton.info,"Johnson, Long and Elliott",saas,referral,0,1
+Jason,Murphy,millerroy@white-green.com,Ramirez-Bean,saas,partner,1,0
+Jeffrey,Jones,fking@smith-ryan.com,"Williams, Johnson and Wright",retail,event,5,1
+Steven,Scott,howelljohn@caldwell-elliott.com,Jackson-Lawson,retail,outbound,4,0
+Daniel,Johnson,stricklandfrank@yahoo.com,Johnston-Odonnell,saas,outbound,0,1
+Charles,Vaughn,tsanders@gmail.com,"Sanchez, Terry and Turner",retail,referral,1,0
+Casey,Holland,hoganashlee@reed.com,Atkinson Group,finance,event,2,0
+Tammy,Nelson,hamiltonmichael@zimmerman-graham.net,"Hampton, Marshall and Petersen",retail,referral,1,1
+Nicole,Sanchez,marcus31@yahoo.com,Hudson-Barnett,retail,partner,0,1
+Joshua,Carlson,anthony52@lewis-salinas.com,Peters-Black,finance,partner,0,0
+Debbie,Henry,christophercortez@peters-allen.info,Davis and Sons,healthcare,referral,2,0
+Wendy,Pierce,tholt@perkins.biz,Warner-Nelson,technology,referral,2,0
+Julia,Tapia,jerry35@gmail.com,"Lopez, Robinson and Washington",healthcare,referral,3,1
+Jean,Martinez,tina34@ward.com,Mccann PLC,retail,partner,1,0
+Taylor,Alexander,heidi27@salas.com,Sheppard LLC,technology,outbound,0,0
+Edward,Shepherd,ewilson@vasquez-ray.com,Miller-Wright,finance,partner,2,1
+Kenneth,Chapman,yobrien@perez.info,Torres-Oliver,healthcare,partner,2,0
+John,Arnold,mezajared@baker.com,Smith Group,manufacturing,partner,0,1
+Charles,Hall,ocarter@mann-warner.info,French-Weber,technology,referral,2,1
+Gabriel,Parker,ronaldstephens@hernandez.com,"Holloway, Morse and Gonzales",healthcare,website,2,1
+Samuel,George,sbarker@bender-mason.info,Navarro-Munoz,retail,event,2,1
+Barbara,Hines,davissuzanne@matthews.com,Ruiz Ltd,manufacturing,website,2,0
+Michael,Cook,lmoon@graham.info,"Garcia, Martin and Jenkins",finance,event,2,1
+Tara,Powell,zroberts@johnson.com,"Bryan, Smith and Booth",technology,partner,0,0
+Michael,Avila,mgutierrez@hotmail.com,"Ramos, Williams and Adams",retail,event,2,0
+Todd,Johnson,sarakim@hotmail.com,"Lynch, Allen and Moore",finance,website,1,0
+Steven,Wilson,tranchristopher@gmail.com,Jimenez Ltd,technology,website,1,0
+Duane,Lee,william46@baird-sanchez.net,"Romero, Suarez and Shields",manufacturing,website,3,1
+Bethany,Keller,kendra65@adams.org,Griffin Group,technology,event,1,0
+Ashley,Hall,martin86@cantu-kane.com,Williams-Garner,healthcare,website,2,0
+Tina,Simpson,qhughes@hotmail.com,Martinez PLC,healthcare,referral,3,1
+Charles,Harrington,molly71@lozano.com,Morgan-Schwartz,saas,outbound,1,1
+Monique,Johnson,christianmelissa@james.info,Young Ltd,healthcare,website,3,1
+Scott,Benson,wendy16@hodges.com,Williams Inc,retail,event,3,0
+George,Miller,michael62@schmidt.com,Harvey-Allen,retail,referral,2,0
+Rachel,Byrd,jesselittle@scott-smith.info,Jones LLC,manufacturing,event,0,0
+Melissa,Rodriguez,danielle64@bruce-gonzalez.biz,Armstrong-Andrews,manufacturing,website,2,1
+Renee,Mcgee,andrew64@knight.com,Parsons-Hall,healthcare,outbound,0,0
+Courtney,Berger,jeffery39@byrd-le.com,"Williams, Kramer and Johnson",healthcare,outbound,1,0
+Kristin,Walter,jessica14@burgess-thompson.com,Schmidt-Mcintyre,healthcare,outbound,0,0
+Linda,Mcdonald,jonathansummers@coffey-phillips.com,Taylor and Sons,manufacturing,website,3,1
+David,Richardson,zcoffey@diaz.net,"Chambers, Richards and Carson",technology,partner,1,1
+Rose,Walker,daniel37@harvey.com,Reid Group,manufacturing,partner,2,1
+Sophia,Torres,debra12@gmail.com,Wilson-Young,saas,website,3,1
+Nicole,Pena,paulwatson@horton.com,Gilbert-Crosby,retail,partner,1,0
+Sean,Young,antonio53@yahoo.com,Garcia-Jennings,healthcare,website,2,0
+Stacy,Holloway,bruce43@gmail.com,Bates Ltd,saas,outbound,4,1
+Maria,Spencer,williamsmatthew@buchanan.com,"Robinson, Kane and Murphy",manufacturing,outbound,1,0
+Michele,Thomas,kristinacarlson@yahoo.com,Fernandez and Sons,finance,website,1,1
+Mario,Thompson,guerreroanthony@howard.org,Martinez Group,technology,event,0,0
+Jeffrey,Gilbert,reesethomas@palmer-rodriguez.net,"Logan, Camacho and Boyd",saas,referral,1,1
+Yolanda,Boone,bschneider@gmail.com,Parks-Henry,finance,event,4,0
+Charlene,Jones,fjones@yahoo.com,Weber-Richards,saas,outbound,5,0
+Shawn,Jacobs,oscar98@yahoo.com,Mcguire Inc,retail,event,2,0
+Matthew,Chavez,russellbeasley@yahoo.com,Blair-Edwards,healthcare,website,0,0
+Ryan,Garner,elizabeth52@leblanc.com,Cain-Hawkins,saas,website,3,1
+Tanya,Burke,elizabeth65@pugh.com,Garcia-Romero,healthcare,partner,0,1
+Michael,Hawkins,dianewalker@gmail.com,Farmer PLC,finance,event,2,1
+Anthony,Nelson,lindsaybruce@austin.com,Dorsey-Bell,saas,partner,4,1
+Chad,Figueroa,mollyknight@yahoo.com,Davis PLC,saas,event,1,0
+Kimberly,Bradley,nicholaschavez@wood.com,Ware and Sons,retail,event,5,0
+Todd,Ramos,karenwilliams@nelson.biz,Lewis-Hunt,saas,event,5,0
+Randall,Greene,russell49@rose-parker.com,Harris and Sons,finance,event,1,1
+Adrian,Burgess,kathrynroberts@gmail.com,Anderson PLC,healthcare,event,1,0
+Ryan,Stevens,vincentwhitaker@jones-hensley.com,Atkins PLC,retail,outbound,2,0
+George,Meza,tberry@butler.com,Collier-Gillespie,technology,referral,1,1
+Monica,Reese,kimdaniel@chapman-warren.biz,Cook and Sons,technology,partner,0,1
+James,Parsons,dixondaniel@hotmail.com,Luna-Fuentes,saas,partner,2,0
+Gregory,Mejia,joelthomas@thompson.com,Marshall-Elliott,technology,event,2,0
+Cynthia,Weber,kmaldonado@hotmail.com,"Stewart, Gonzales and Harrison",healthcare,website,1,0
+Benjamin,Wood,laura90@romero-collins.info,Jones-Lin,technology,website,0,1
+Betty,Best,gilbertwilliam@yahoo.com,"Huang, Cole and Pacheco",finance,event,2,0
+Susan,Hayes,marcalvarez@gmail.com,Haas-Miller,manufacturing,partner,3,1
+Alexandria,Bishop,benjaminzimmerman@yahoo.com,Watson-Campbell,manufacturing,referral,1,1
+Brian,Mccoy,rschroeder@hotmail.com,Jones-Davis,retail,referral,1,0
+Tamara,Morrison,umitchell@hotmail.com,Cook PLC,saas,event,0,0
+Kyle,Bennett,sabrinacollins@hale.com,Li-Santiago,manufacturing,website,4,0
+Andrew,Parker,lucasrodney@yahoo.com,Peterson Group,retail,referral,0,1
+Kenneth,French,jeremytaylor@gmail.com,"Wise, Conley and Stephenson",retail,event,1,1
+David,Bennett,stanleynancy@hotmail.com,White Ltd,technology,event,2,1
+Erica,Young,jenniferwilliams@yahoo.com,Bishop-Goodwin,manufacturing,event,4,0
+Micheal,Valentine,pyoung@sheppard-mueller.com,Murray-Campbell,manufacturing,partner,1,0
+Lisa,Solis,ashaw@gmail.com,Salas Inc,saas,event,1,0
+Justin,Hines,jsawyer@dawson.com,Cole-Palmer,finance,referral,0,1
+Nicole,Arias,odavis@yahoo.com,Brown-Shaw,retail,outbound,0,0
+Lacey,Taylor,paulmiller@johnson.com,Lowery-Kennedy,healthcare,website,0,0
+Adam,Miller,katherineharrison@hotmail.com,Lewis-Hernandez,healthcare,outbound,3,0
+Robert,Bauer,srodriguez@turner.com,Brown-Copeland,finance,referral,2,1
+Aaron,Gomez,bcarlson@robertson.biz,"Butler, Beck and Miller",finance,event,1,0
+Bradley,Hughes,carlos88@hartman.info,King-Smith,technology,partner,2,0
+Bradley,Payne,cooperjessica@garcia.com,"Thompson, Maxwell and Marshall",retail,partner,2,1
+Kelly,Williams,zwelch@brown.com,Blackwell LLC,manufacturing,outbound,2,0
+Michael,Norman,zachary87@johnson-lucas.com,"Rivera, Martinez and Richardson",healthcare,website,0,0
+Michael,Salinas,ypaul@beltran-crawford.info,Owen-Acosta,retail,website,1,0
+Christopher,Guerrero,jordanwanda@gardner.com,Griffin-Robbins,retail,outbound,3,0
+Whitney,Hill,hannahbell@acosta.org,Jones Ltd,healthcare,website,2,1
+Erika,Kim,zcox@shelton.org,Jones Ltd,finance,partner,4,1
+Kathryn,Berry,michael90@hernandez.info,"Richardson, Edwards and Ramirez",finance,event,0,1
+Jane,Lewis,johnsonjacob@hughes.com,"Mitchell, Hendricks and Henry",saas,event,0,0
+Rachel,Wallace,taylorcharles@gmail.com,Cochran LLC,saas,referral,0,1
+Laura,Hicks,jenna88@vance-york.com,Galloway and Sons,manufacturing,referral,0,0
+Cheryl,Miller,kristyjohnson@armstrong.com,Sanders-Love,technology,website,1,0
+Madeline,Jones,xfox@yahoo.com,Day-Cole,retail,website,2,0
+Katrina,Anderson,david89@gmail.com,"Bartlett, Brown and Martinez",healthcare,outbound,2,0
+Jeremiah,Meza,kevinmartin@hotmail.com,"Jacobson, Singleton and King",retail,referral,5,1
+Eric,Hopkins,david49@davis.org,"Winters, Morgan and Bradshaw",manufacturing,referral,0,0
+Debra,Wang,bryananthony@fry.com,Montgomery-Johnson,technology,event,4,0
+Linda,Cohen,dawn47@gmail.com,Chavez-Barker,finance,partner,3,0
+Matthew,Thomas,scottwashington@gmail.com,"Flores, Travis and Reed",manufacturing,website,3,0
+Shannon,Thomas,xanderson@hoffman.com,Roberts Group,manufacturing,website,3,0
+Kathryn,Jimenez,kwright@peck-griffith.com,"Owens, Koch and Jimenez",healthcare,website,2,1
+Jason,Gomez,landrywilliam@gmail.com,Campbell PLC,manufacturing,outbound,1,0
+Ryan,Khan,amitchell@gmail.com,"Diaz, Powell and Williams",healthcare,event,3,0
+Joshua,Hays,hudsonjames@roberts.net,"Carr, Anderson and Davis",technology,outbound,2,1
+Richard,Williams,laura58@fischer-gonzalez.net,Taylor LLC,healthcare,referral,1,0
+Patricia,Taylor,jstone@hotmail.com,"Flores, Long and Jensen",retail,outbound,3,0
+Micheal,Nunez,brittney88@burns.com,Silva-Robles,healthcare,outbound,1,0
+Krista,Parsons,carlsonjoseph@hotmail.com,"Perez, Williams and Castillo",manufacturing,event,2,1
+Anthony,Vaughan,rhernandez@gmail.com,Lee Group,manufacturing,event,1,0
+Warren,Carr,robert63@yahoo.com,Salas-Fitzgerald,healthcare,referral,0,0
+Mark,Bates,thorntonapril@hotmail.com,"Bennett, Frye and Stevens",healthcare,event,2,0
+Kenneth,David,amy49@lee-wright.net,Wise-Bush,healthcare,partner,0,0
+Sarah,Pope,wstewart@hotmail.com,Roberts-Berry,retail,referral,1,0
+Bobby,Moses,zhuang@blevins-ballard.com,Reed Group,finance,outbound,2,0
+Christina,Matthews,julie33@nelson.com,Williams PLC,technology,website,0,1
+Adam,Pierce,danawilliams@rivera-kennedy.com,Russell Group,manufacturing,event,2,0
+Denise,Hall,wsantos@morris-brewer.com,"Sharp, Zuniga and Gentry",finance,website,4,1
+Jacob,Curry,robertmonroe@osborn.info,Mcdowell-Smith,finance,referral,0,1
+Pamela,Anderson,hebertmatthew@hays-daniels.info,"Mcdonald, Lee and Rodriguez",saas,partner,2,1
+Emily,Lee,jessicawong@lopez.org,"Chase, Prince and Wilcox",saas,website,1,1
+Thomas,Boyle,christopher12@gmail.com,Green and Sons,retail,outbound,1,1
+Brandi,Berry,vmolina@yahoo.com,Valdez-Schwartz,saas,partner,1,0
+Richard,Shaw,contrerassteven@gmail.com,"Carrillo, Vaughn and Fowler",healthcare,partner,0,0
+Nathaniel,Miles,michael33@mendoza.org,Todd-Pham,finance,event,0,0
+Christian,Elliott,kathleenbecker@marks.com,Poole PLC,retail,event,4,1
+Jennifer,Burns,ashleyhernandez@bond-ramos.com,"Griffin, Brown and Anderson",manufacturing,website,2,1
+Steven,Roman,dbryant@hotmail.com,"Johnson, Scott and Smith",technology,partner,1,0
+Sarah,Jones,bethwilliams@graves-weaver.com,Johnson-Ortiz,saas,website,1,1
+Tamara,Brooks,katiegood@hotmail.com,West-Stark,retail,partner,3,0
+Gregory,Medina,rbennett@baxter.com,"Anderson, Irwin and Davenport",retail,event,3,1
+Steven,Moore,goodsteven@stephens.com,Pineda Ltd,finance,referral,2,0
+Carlos,Wheeler,johnsondonna@miranda.com,Harper-Warner,manufacturing,event,2,0
+Jimmy,Robinson,sanchezbradley@yahoo.com,Taylor LLC,retail,event,3,0
+Joel,Walter,lisadennis@ray-barton.com,"Boyd, Gutierrez and Hill",saas,outbound,1,1
+Brandon,Cooper,conniesimmons@yahoo.com,"Powers, Floyd and Flores",healthcare,website,0,1
+Melissa,Turner,trussell@white-medina.com,"Thomas, Ford and Brown",manufacturing,referral,1,0
+Dennis,Sanchez,jfaulkner@hotmail.com,Rivera Inc,technology,partner,1,1
+Carrie,Russo,fboone@hardy.org,Ballard PLC,finance,website,4,0
+Sharon,Hayden,timothybooth@turner-stout.com,Burgess Group,finance,website,2,0
+Rose,Arnold,heatherpadilla@yahoo.com,James-Ferguson,finance,event,5,1
+Kathleen,Flores,kyle58@owens-lang.info,Wood Group,healthcare,event,2,1
+Beth,Butler,hartjeffrey@smith.org,Gonzalez and Sons,healthcare,outbound,0,0
+Jonathan,Underwood,phudson@pierce-harding.com,"May, Henry and Jackson",retail,partner,3,1
+Sabrina,Weaver,gary87@gmail.com,"Bernard, Warren and Combs",healthcare,website,2,1
+Carlos,Hernandez,landryelizabeth@gutierrez.com,Wagner LLC,saas,outbound,3,1
+Andrea,Smith,williamsonelizabeth@durham.net,"Bowen, Nichols and Mitchell",technology,event,1,0
+Samantha,Warren,ldrake@gmail.com,Lee PLC,manufacturing,referral,8,0
+Annette,Branch,lisa46@watson.info,Evans Inc,healthcare,website,1,0
+Thomas,Walsh,davisnicholas@hotmail.com,"Jackson, Porter and Hamilton",retail,partner,2,0
+Jerry,Valenzuela,ariel18@gmail.com,"Clay, Alvarez and Williams",finance,referral,2,0
+Alexis,Clark,cohenjuan@elliott.com,Goodwin Ltd,saas,referral,0,1
+Anne,Knight,thickman@gmail.com,Rhodes-Fernandez,healthcare,partner,3,0
+Connor,Hall,icampos@ramsey.com,Peterson PLC,retail,partner,4,0
+Cynthia,Bowers,unovak@gmail.com,Henry-Kelly,healthcare,event,0,0
+Donna,Miller,rreynolds@hotmail.com,"Phillips, Wright and Jones",technology,event,0,1
+Michael,Davis,eric26@yahoo.com,Wallace-Juarez,manufacturing,event,3,0
+Anthony,Gomez,andersonjacob@hawkins-hunt.com,Carlson LLC,saas,referral,0,1
+Rebecca,Spence,asmith@maxwell-hardy.net,"Meyer, Jennings and Jackson",manufacturing,partner,0,0
+Kevin,Patton,kevin72@jackson.biz,King-Wright,technology,website,1,0
+Martin,Oliver,mwheeler@rodriguez-torres.biz,Alexander-Jordan,healthcare,outbound,1,1
+Kelly,Neal,kevinmorrison@harris.com,Faulkner-Casey,manufacturing,partner,2,0
+Sarah,Gonzalez,nicholas65@gmail.com,"White, Saunders and Johnson",technology,partner,2,1
+Lori,Flynn,nhahn@salinas-guerra.com,Chambers-Taylor,retail,website,2,0
+Brandi,Ferguson,john26@jones-ewing.info,"Barnes, Johnson and Schmitt",manufacturing,outbound,2,0
+Michael,Holland,rodriguezjohn@hotmail.com,Hart Ltd,saas,referral,2,0
+Daniel,Garcia,vrasmussen@yahoo.com,Dixon PLC,healthcare,referral,1,1
+Timothy,Phillips,seanmyers@chapman.com,Wilson Ltd,finance,partner,1,0
+Connor,Bowen,michaelcooper@boyd.info,Flores-Evans,manufacturing,partner,0,1
+Erica,Martin,johnsonmatthew@gmail.com,"Sanchez, Thompson and Moore",saas,referral,0,0
+Crystal,Lopez,omullen@yahoo.com,"Reynolds, Johnson and Mendez",technology,referral,0,0
+Karen,Stokes,shannonjordan@bush.com,Ray PLC,retail,website,0,0
+Tammy,Edwards,michaelgonzalez@baker.net,Carr-Matthews,finance,website,1,1
+Lisa,Mccarthy,michael79@gmail.com,Sellers-Lawrence,technology,partner,2,0
+William,Barnes,lawrenceallen@white.com,Andrews Group,healthcare,website,1,1
+Donald,Edwards,tommymedina@arias.com,Harvey-Glenn,healthcare,website,0,1
+Robert,Vasquez,washingtonjames@maynard-wagner.info,"Larsen, Burns and Miller",finance,event,0,0
+Gary,Ellis,flynnjeffrey@hill.com,"Barton, Simpson and Dixon",healthcare,outbound,0,0
+Amber,Sherman,adamsamy@yahoo.com,"Alexander, Robinson and Coleman",retail,referral,1,0
+Scott,Mcknight,kennethkidd@baker-atkins.com,Clark Ltd,healthcare,event,0,1
+Christina,Glover,michelle96@gmail.com,Trujillo PLC,saas,event,0,0
+Keith,Adams,amanda98@morris.com,"Duke, Shelton and Davis",technology,referral,1,0
+Maria,Juarez,rsellers@martinez.com,"Long, Thomas and Chen",retail,outbound,1,0
+Heather,Wiley,ebrooks@norton.com,Clements-Murphy,retail,partner,1,1
+Jessica,Ellis,meltonmelanie@gmail.com,"Terry, Horn and Flynn",manufacturing,referral,2,0
+Matthew,Lane,brobinson@simpson.com,"Phelps, Kramer and Shannon",manufacturing,website,2,0
+Scott,Smith,williamsconnie@smith-noble.com,Harris-Barker,saas,event,2,1
+Nathan,Mckee,nicoleturner@davis-ward.com,Williams Ltd,manufacturing,partner,0,1
+Christopher,Davis,jessica36@hotmail.com,Woods and Sons,technology,referral,0,0
+Heather,Montoya,aprilwallace@gmail.com,Benson-Woods,manufacturing,partner,1,0
+Derrick,Ayala,patrickcross@garcia.com,May Ltd,retail,outbound,2,1
+Debra,Alexander,caseyelliott@hotmail.com,"Lewis, Goodman and Gillespie",manufacturing,event,1,0
+Jessica,Bell,fheath@taylor.org,Edwards-Taylor,retail,partner,1,0
+Melanie,Barrett,deanna38@greene.com,Harris-Lawson,manufacturing,event,3,1
+Kristen,Leon,juliephillips@gmail.com,Simpson Inc,healthcare,referral,2,0
+David,Valencia,victorwheeler@oneal.com,"Fisher, Payne and Thompson",retail,outbound,1,1
+Jose,Williams,xbest@smith.com,Fry Group,manufacturing,partner,0,1
+Amanda,Hernandez,courtney86@miles-miller.net,Collins PLC,healthcare,partner,1,0
+Kyle,Kim,terrimoore@myers-walters.com,Brown Inc,saas,referral,1,1
+David,Zimmerman,nwilson@brown.com,"Smith, Crawford and Reed",manufacturing,outbound,4,1
+Olivia,Wise,gary24@hotmail.com,Rogers Group,healthcare,partner,0,0
+Michele,Jackson,alexandria49@jones.info,Scott Inc,technology,referral,3,1
+Brandon,Cox,perezwilliam@trevino.com,White Inc,technology,partner,0,1
+Ashley,Wilson,pwalker@moon-flores.com,"Winters, White and Brock",saas,partner,1,1
+Michelle,Ayala,finleycasey@yahoo.com,Murphy-Tran,technology,partner,2,0
+Brittany,Snyder,woodkelly@stevenson-sanchez.com,Oconnor PLC,healthcare,referral,2,1
+Jesse,Reed,edwardrandolph@gmail.com,"Wiley, Tapia and Smith",finance,partner,0,0
+Robert,Woodward,usweeney@garcia-moreno.com,Dawson Inc,healthcare,partner,0,0
+Beverly,Wagner,morsephyllis@gutierrez.com,"Wilkins, Jones and Bradley",finance,event,1,1
+Jaclyn,Moss,ibates@carter.biz,Chavez-Hall,manufacturing,partner,0,1
+Eric,Martin,derekcarrillo@gmail.com,Edwards-Martinez,technology,event,1,0
+Steven,Phelps,tami37@yahoo.com,Moore Ltd,retail,event,1,1
+Christopher,Wright,margaret90@huff.com,Foster-Williams,technology,partner,1,0
+John,Murray,jorge20@bond-hawkins.net,Martinez Inc,manufacturing,partner,1,0
+Brandi,Green,davidcolon@parks-pace.com,Johnson Inc,retail,event,4,1
+Brad,Murray,rachelramos@davis.com,Glass Group,healthcare,website,0,1
+Joshua,Stephenson,ycrawford@simmons.com,Mendez PLC,technology,outbound,3,0
+James,Wilkerson,deborahporter@mendoza.biz,"Wright, Mcknight and Stephens",manufacturing,website,1,1
+Timothy,Harrington,mayokimberly@yahoo.com,Durham-Shaw,retail,website,0,0
+Brian,Frey,bnelson@harper-johnson.com,"Howard, Silva and Hall",manufacturing,event,1,0
+Kathryn,Gould,craigsandoval@ferguson-moody.com,"Bradford, Salinas and Kelly",manufacturing,outbound,1,0
+Stacey,Elliott,gregorywatkins@wolfe.com,"Vaughan, Copeland and Cochran",manufacturing,partner,0,1
+Jeffery,Fox,lweaver@johnson-brown.org,Rivera PLC,healthcare,partner,1,0
+Andrew,Willis,lindsaypeterson@sellers.com,Schroeder PLC,saas,event,1,1
+Jessica,Kim,susan56@garcia.com,"Yu, Banks and Thompson",manufacturing,referral,2,1
+Gregory,Smith,jeffrey92@parker-barker.com,"Fry, Myers and Gamble",retail,referral,1,0
+Mark,Miller,whitelucas@walker.com,Haas-Jackson,healthcare,outbound,0,0
+Olivia,Griffin,underwoodelizabeth@hotmail.com,Clark-Steele,technology,partner,3,1
+Paul,Oconnor,jonathan10@gmail.com,Wilkerson Group,technology,website,3,0
+Francisco,Jones,ybell@poole.com,Phillips LLC,retail,website,1,0
+Amy,Villanueva,stephanie15@barron.com,Morgan PLC,healthcare,outbound,3,0
+Mark,Mccann,bbush@martin.com,Terry-Bowen,healthcare,referral,2,1
+Brandon,Armstrong,donna43@gmail.com,Hernandez-Ward,manufacturing,outbound,0,0
+Danielle,Rowland,qmiller@greene.com,Anthony-Parker,finance,partner,3,1
+Christopher,Stephens,qruiz@yahoo.com,Watson Group,finance,outbound,1,1
+Steven,Perez,jacob04@yahoo.com,Elliott-Hernandez,manufacturing,partner,0,0
+Mary,Cardenas,millermaurice@gutierrez.com,Sheppard-Mcdaniel,manufacturing,outbound,0,0
+Wayne,Lester,parmstrong@evans-foster.com,"Byrd, Oliver and Martinez",technology,partner,3,0
+Rodney,Mcneil,kthompson@stokes.com,Harris-Carson,saas,website,3,0
+Robin,Jones,maryscott@hotmail.com,Hawkins-Arnold,technology,outbound,1,0
+Alexandra,Barnes,april09@hotmail.com,Hernandez-Knight,technology,partner,2,0
+Natalie,Baker,buckleyanna@floyd.com,"Washington, Lynch and Johnson",finance,website,1,0
+Hannah,Williams,richard99@steele.com,Mccall-Prince,finance,event,1,1
+Teresa,Perez,morganlaura@ramirez-vasquez.com,Mccann-Ramos,saas,outbound,2,0
+Joyce,Malone,joseph69@davis.biz,Nicholson-Robertson,retail,website,2,0
+Derek,York,cameronmckinney@yahoo.com,"Johnson, Lee and Whitaker",finance,partner,0,0
+William,Reid,wrightstephen@bush-hill.info,Maldonado and Sons,healthcare,event,4,1
+Mary,Green,tracy72@matthews-bailey.com,"Davis, Johnson and Williams",finance,outbound,0,1
+Jamie,Pearson,mercedesholland@hotmail.com,"Smith, Deleon and Saunders",healthcare,outbound,1,0
+Johnny,Trujillo,wellsdavid@burke.com,Marquez-Fletcher,technology,partner,1,1
+Johnathan,Owens,rodney65@yahoo.com,"Meyer, Hanson and Silva",retail,website,3,1
+Anna,Wheeler,hunteileen@yahoo.com,Evans-Rodriguez,saas,partner,1,1
+Jacob,Holmes,rogersjoshua@hensley-green.com,Yoder PLC,healthcare,website,1,1
+Jennifer,Rios,rguerrero@gmail.com,Green-Barnes,healthcare,referral,2,0
+Gina,Little,ldoyle@cooley.com,Knox-Powers,finance,referral,1,0
+Jessica,Hansen,megan82@davis-anderson.com,Arroyo LLC,finance,event,3,0
+Robert,Eaton,walkerjeffrey@yahoo.com,Green-Carter,healthcare,website,1,0
+Vincent,Dillon,ruizmichelle@carpenter.com,Moreno-Gutierrez,retail,event,0,0
+Douglas,Huffman,derrickgonzalez@benitez-orozco.info,Maxwell Group,technology,website,2,0
+Barbara,Moore,crystal25@brown.com,Anderson Group,technology,event,2,1
+Stephanie,Mcclain,epowell@smith-ferguson.com,"Lee, Rhodes and Sims",finance,website,2,1
+Kevin,Brown,jeremywiley@anderson-reyes.org,Evans LLC,retail,event,0,0
+Matthew,Barron,mluna@hotmail.com,Cooper Group,healthcare,referral,5,0
+Jason,Johnson,karen26@perez.com,"Jackson, Richardson and Santos",retail,outbound,0,1
+Desiree,Smith,brooksdanielle@dean.com,"Wilson, Wallace and Martinez",saas,partner,2,1
+Gina,Smith,thomas23@hotmail.com,Stanley-Bates,healthcare,website,4,0
+Justin,Glover,cindy26@hunt.com,Gonzalez-Gonzalez,manufacturing,partner,2,1
+Robert,Martin,marie35@hotmail.com,"Crawford, Clark and Fitzpatrick",manufacturing,website,4,0
+Mary,Caldwell,jimmy01@gmail.com,Herring PLC,saas,website,0,1
+Joseph,Williams,cummingscraig@newman-bryant.com,Sawyer LLC,saas,referral,2,1
+Darrell,York,laurie56@hotmail.com,Smith and Sons,technology,partner,1,0
+Ian,Morales,markkline@adams.com,Nelson-Cruz,retail,event,2,0
+Daniel,Horton,pmarsh@gmail.com,Jarvis and Sons,healthcare,referral,2,0
+Erika,White,perrybrittany@hotmail.com,Maxwell-Carr,healthcare,event,1,0
+Scott,Brown,timothyfreeman@yahoo.com,"Edwards, Bush and Gregory",saas,partner,0,0
+April,Watts,tiffanysantiago@yahoo.com,"Davis, Stanley and Wright",retail,partner,0,1
+William,Harrison,elizabeth62@mcclain.com,Booth-Jones,retail,website,1,1
+Richard,Young,vflores@williams-walker.biz,Wallace-Berry,manufacturing,partner,2,0
+Curtis,Gutierrez,gatessergio@hooper.com,"Dunn, Petersen and Conner",manufacturing,event,1,1
+Emily,Clements,pamela83@hotmail.com,Bryan-Velasquez,healthcare,outbound,1,0
+Carol,Moran,xrivera@hotmail.com,Baldwin-Wilson,technology,referral,1,1
+Tamara,Carter,aaronkelly@hotmail.com,"Brooks, Rodriguez and Prince",manufacturing,website,1,0
+David,Phelps,ttaylor@griffith.com,Bryant and Sons,saas,referral,3,1
+Mary,Chapman,daniel60@hotmail.com,Ellis-Lawrence,healthcare,event,1,1
+Sandra,Norman,tamarasmith@williams.info,Holt and Sons,saas,partner,1,0
+Ruth,Farmer,dalesandoval@andrade.org,Sanders-Cooper,retail,partner,0,0
+Carrie,Tanner,shawn22@yahoo.com,"Evans, Miles and Valencia",technology,referral,0,0
+Tina,Santos,jamesweber@parks-morse.com,Gordon Ltd,retail,referral,2,1
+Brandi,Bender,jennifer58@yahoo.com,"Butler, Adkins and Skinner",retail,partner,2,0
+James,Christensen,natalie60@rodriguez.com,Terrell Ltd,finance,referral,1,0
+Karen,Johnson,dwayne04@gmail.com,Garcia-Parrish,technology,partner,1,0
+William,Robles,juliahoffman@gmail.com,"Roberts, Beck and House",healthcare,partner,0,0
+Larry,Arnold,ybutler@hotmail.com,Manning and Sons,manufacturing,website,3,1
+James,Hardy,ogreer@mckinney.org,Phillips and Sons,finance,website,2,0
+David,Silva,lopezglenn@wilson.com,Smith-Owens,retail,partner,0,1
+Tracy,Armstrong,billmcfarland@williams.com,Jones-Zimmerman,technology,referral,2,0
+Erik,Daniels,susanmeyer@hotmail.com,Davis-Walker,retail,event,0,1
+Thomas,Hoffman,elizabethrivera@robinson-goodwin.net,"Smith, Caldwell and Griffin",healthcare,referral,1,0
+Paul,Fernandez,susanfleming@james-hogan.com,Johnson-Black,retail,outbound,0,0
+Luke,Miller,willie87@williams-villanueva.com,Jackson PLC,technology,referral,0,1
+Jamie,Poole,simsjason@ayala.com,"Rowe, Lucas and Case",manufacturing,website,1,0
+Laura,Grant,andrewlove@miller.com,"Underwood, Bartlett and Russell",technology,partner,1,0
+Adam,Cortez,bmccoy@smith-nunez.net,Avila PLC,manufacturing,partner,0,1
+Juan,Mcintosh,haynescharles@rodriguez.com,Foster-Guerrero,retail,outbound,1,0
+Julie,Robles,omoore@gmail.com,"Phillips, Walters and Evans",retail,partner,3,0
+Amanda,Arroyo,susan08@thomas.biz,Clark-Figueroa,technology,referral,0,0
+Jack,Jensen,jason82@gmail.com,Lee-White,manufacturing,website,2,0
+John,Gonzalez,yorksarah@murray.com,"Freeman, Rivera and Anderson",saas,outbound,0,0
+Christina,Torres,craigharvey@stewart.com,"Hernandez, Knight and Aguirre",manufacturing,event,0,0
+Joshua,Ward,ujackson@floyd.biz,"Quinn, Humphrey and Ford",saas,event,0,1
+Gregory,Obrien,kim78@gmail.com,Trevino-Taylor,healthcare,partner,0,0
+Crystal,Hess,josemercado@luna.net,"Sullivan, Lawrence and Escobar",finance,partner,2,1
+Jessica,Carter,amy87@rowe.org,Mason-Davis,technology,partner,2,0
+Ashley,Knight,wayne39@martin.com,Fitzgerald Group,saas,outbound,2,0
+Joseph,Young,billy73@gmail.com,"Clark, Velez and Ward",healthcare,outbound,2,1
+Jane,Boyd,chardin@hooper.com,Davenport-Baker,retail,event,1,1
+Teresa,Walker,nicholasgray@valdez.biz,Gomez-Parrish,saas,outbound,2,1
+Gabriel,Jones,msparks@shaw.info,"Campbell, Hernandez and Moore",technology,referral,4,1
+Timothy,Garza,guerrerorobert@cortez-olson.info,"Whitaker, Johnson and Williams",manufacturing,event,0,0
+Dylan,Jackson,dennishunt@hotmail.com,Black Group,finance,partner,1,0
+Victoria,Dillon,johnsjessica@valentine-robinson.org,Robinson Group,saas,referral,1,1
+Gary,Jennings,laurahoover@hanson.com,Carlson-Jones,technology,event,0,0
+Margaret,Jacobs,gcruz@harris.biz,Alvarez PLC,retail,outbound,3,0
+Christopher,Hopkins,richamanda@gmail.com,"Ryan, Smith and Pace",healthcare,outbound,1,0
+Shawna,Olson,xboyd@wolfe.com,Bell-Ballard,retail,event,1,0
+Carmen,Stephens,colemanjonathan@kent.com,Lopez-Fletcher,healthcare,event,1,1
+Nicholas,Harris,lanedavid@gmail.com,Ortiz-Rodriguez,finance,partner,3,1
+Cheryl,Braun,qpearson@wyatt-henderson.com,Fischer-Gutierrez,retail,partner,0,0
+Jill,Wyatt,jwhite@webb.biz,"Wilson, Hall and Logan",saas,outbound,0,0
+Lauren,Mendez,craigromero@yahoo.com,"Mann, Martin and Oconnell",manufacturing,referral,4,0
+Jose,Wood,brockmadeline@frost-graham.com,"Johnson, Cruz and Joyce",manufacturing,referral,0,1
+James,Sandoval,jennifer90@bowman.com,"Mitchell, Johnson and Greene",retail,outbound,2,1
+John,Smith,christinacraig@yahoo.com,Miller LLC,retail,outbound,1,0
+Samantha,Dunn,zgomez@willis-holmes.com,"Gallegos, Herman and Bailey",finance,referral,0,0
+William,Hansen,jeremy37@andrews-green.biz,"Phillips, Arroyo and Pratt",saas,partner,1,1
+Scott,Bennett,nancy94@hotmail.com,Carrillo-Todd,retail,outbound,1,0
+Patrick,Kramer,lmaldonado@olson.com,Rhodes and Sons,technology,website,1,0
+Raymond,Goodman,robert58@smith.com,Jones-Velazquez,saas,outbound,2,0
+Victor,Gonzalez,nedwards@adams.com,"Allen, Baker and Perez",retail,partner,2,0
+Christina,Duran,marykelly@wilson.info,"Rubio, Charles and Watson",manufacturing,partner,2,1
+Juan,Walker,travis94@white-duran.net,"Anderson, Fox and Henderson",retail,partner,0,0
+Kimberly,Bryant,shawphillip@hotmail.com,Wolfe Group,healthcare,website,1,0
+Michelle,Lopez,hannah03@carpenter-nguyen.org,Young-Ruiz,retail,partner,0,0
+Robert,Goodwin,michael76@gmail.com,Dickerson-Ramirez,saas,partner,2,0
+Angela,Chase,ashleykrause@perez.com,Thomas Ltd,healthcare,referral,1,1
+Amanda,Stewart,thomassmith@porter-cowan.net,Evans-Hart,saas,website,0,0
+Mary,Davis,rosshannah@lewis.info,"Cook, Ward and Castro",manufacturing,partner,3,1
+Michelle,Mccarty,maurice61@yahoo.com,Ray Ltd,finance,referral,1,0
+Pamela,James,tiffanymitchell@nunez-freeman.info,Ford-Frye,technology,referral,2,1
+Crystal,Duncan,daniellemcfarland@yahoo.com,Miller LLC,finance,referral,1,0
+Kimberly,Mcmillan,lawrencedelgado@adams.info,"Matthews, Sheppard and Gutierrez",manufacturing,event,0,1
+Jason,Sanders,melissamartinez@stanley.com,Brown Group,healthcare,partner,1,1
+Christopher,Huynh,johnsonrandy@garcia.com,Parker-Wright,retail,website,2,0
+Mary,Johnson,scott22@hotmail.com,"Kelly, Herman and Lin",finance,event,4,1
+Gregory,Harper,iproctor@dunn-taylor.net,"Curry, Wiley and Graham",saas,event,2,0
+Michael,Green,regina78@ballard.com,Smith-Mills,healthcare,referral,1,1
+Kevin,Cannon,mauriceharrison@watts.info,Harper-Robles,healthcare,partner,2,0
+Maria,Walker,jacob86@wright-espinoza.biz,Henderson and Sons,finance,outbound,2,0
+Keith,Walsh,justin84@lopez-jones.com,"Chavez, Graves and Vasquez",finance,event,2,1
+Joseph,Espinoza,andrew08@lopez.com,"Smith, Davis and Smith",healthcare,partner,1,0
+Whitney,Ford,matthewcollins@yahoo.com,Rivera and Sons,manufacturing,event,6,1
+Maria,Martinez,adamsphilip@harrison.biz,"Wright, Wise and Ramos",manufacturing,referral,1,1
+Paul,Ali,gonzalezjill@boyd.info,Moore-Chandler,finance,referral,1,1
+Teresa,Young,kingdanielle@ward.com,Nguyen-Jackson,healthcare,partner,0,0
+Haley,Moore,brenda63@novak.info,Wright Group,healthcare,website,0,1
+Brian,Kelly,parksmatthew@hotmail.com,Miles Inc,saas,outbound,2,0
+Jessica,Smith,tonystewart@kramer.info,Howard-Taylor,manufacturing,referral,0,0
+Amy,Henry,washingtonsamuel@yahoo.com,"Lopez, Bailey and Oconnor",finance,website,1,0
+Kenneth,Baker,mikayla98@jones.info,Gibson-Parsons,retail,partner,2,1
+Melissa,Parsons,bgross@hotmail.com,Flores Inc,retail,website,2,0
+Marcus,Davidson,rlee@cannon-moore.com,Davis Ltd,technology,outbound,0,1
+Todd,Garcia,williamssharon@russo.com,"May, Price and Burns",retail,referral,1,0
+Sarah,Collier,brandon39@jones.info,Owen-Brown,retail,outbound,5,1
+Brian,Jensen,yshort@hotmail.com,"Williams, Jones and Torres",technology,website,2,0
+Ashley,Meza,susandavis@hall.com,"Curry, Perry and Garcia",saas,referral,4,1
+William,Sandoval,emily61@sparks.biz,"Murillo, Ramos and Gomez",technology,outbound,2,0
+Kathryn,Jordan,andrea55@yahoo.com,"Morris, Allen and Gardner",saas,partner,0,0
+Aaron,Johnson,vcannon@ward-chavez.biz,Larson-Holmes,technology,event,1,1
+Samantha,Dixon,adam33@smith-short.com,"Howe, Moore and Johnson",technology,event,1,0
+Ricardo,Hardin,eric45@wright.org,"Jones, Nguyen and Olson",manufacturing,event,0,0
+Benjamin,Stokes,spetersen@johnston.com,Miller-Brown,saas,event,0,0
+Sarah,Walters,michael66@kane.org,"Reyes, Torres and Williams",finance,partner,2,0
+Brent,Dennis,markwolfe@gmail.com,Maddox-Mullins,finance,website,1,0
+Ashley,Williams,walkerkeith@hernandez-rogers.info,Baker-Ross,saas,outbound,2,1
+Randall,Duncan,iayala@castillo.info,"Gilbert, Fitzgerald and Sanchez",saas,partner,3,1
+Sandra,Davis,adamsrussell@hotmail.com,"Gutierrez, Diaz and Lee",technology,referral,1,1
+Cindy,Alexander,brittney04@huerta.info,Gonzalez LLC,technology,website,2,0
+Sara,Melton,katherinefarrell@singh.org,Smith-Benson,retail,referral,2,1
+Jason,Medina,torresthomas@yahoo.com,Payne LLC,retail,website,1,1
+Holly,Smith,jdean@hotmail.com,"Escobar, Rose and Scott",healthcare,website,0,0
+Paul,Nelson,campbellkristina@nelson.com,"Ward, Rodriguez and Carter",retail,partner,0,0
+Amanda,Lopez,yhall@bray.org,"Rasmussen, Castro and Marquez",retail,website,2,1
+Michael,Bell,wrightalyssa@burns-garner.com,"Turner, Ferrell and Irwin",retail,website,4,1
+Sherry,Avery,lisa46@gmail.com,Hernandez Group,healthcare,event,2,0
+Ashley,Simmons,christopherreyes@salazar.com,Browning-Murphy,finance,partner,0,0
+Gabriella,Harris,jamietaylor@hotmail.com,Parker Ltd,finance,partner,1,1
+Lonnie,Grant,russellstout@douglas.com,"Wilson, Stewart and Hobbs",technology,outbound,1,0
+Edwin,Lopez,cannonnicole@ali-turner.com,Lopez PLC,saas,website,2,0
+Dennis,Mathis,catherine93@hall.info,Joseph-Brooks,saas,partner,2,0
+James,Johnson,ihenry@gmail.com,Schaefer Group,healthcare,event,5,0
+Carl,Ho,juliamcneil@gmail.com,Camacho-Burns,finance,outbound,0,0
+Kimberly,Franklin,michelle36@yahoo.com,Cortez-Long,healthcare,partner,1,1
+Natalie,Sanchez,meyershannon@gmail.com,"Foster, Moss and Grant",manufacturing,referral,1,0
+Kim,Mitchell,leescott@yahoo.com,Henderson PLC,manufacturing,outbound,1,0
+Daniel,Osborne,vaughnrebecca@gallegos-hayes.net,"Payne, Long and Morris",healthcare,partner,0,0
+Heather,Meadows,whitebrittany@huang.com,Higgins Inc,healthcare,partner,1,1
+Christopher,Zimmerman,wilsonshannon@yahoo.com,"Moody, Hunt and Herring",manufacturing,event,2,0
+Fernando,Thomas,cpierce@barr.com,"Williams, Parker and Cross",healthcare,event,2,0
+Cindy,King,lroberts@roach.com,Jimenez-Jimenez,technology,partner,2,1
+Robert,Miller,franklintrevor@chapman.info,"Smith, Khan and Ramirez",healthcare,website,6,1
+Mary,Evans,brandonhernandez@bailey.org,Williams Group,finance,event,3,0
+Tammy,Curry,evanmitchell@holt.com,Huynh-Davis,saas,event,0,0
+Dennis,Neal,marcus61@bridges-brown.info,Murphy-Gutierrez,finance,outbound,2,0
+Vanessa,Webb,heathersalazar@duncan.net,"Jacobs, French and Mann",manufacturing,referral,1,1
+Alicia,Carney,ulynch@yahoo.com,Ho-Mendez,manufacturing,referral,2,0
+Travis,White,ostone@yahoo.com,"Hall, Roberts and Lee",finance,referral,3,1
+Yolanda,Gutierrez,johnsoncolleen@mclaughlin.org,Bailey-Shaffer,healthcare,referral,1,0
+William,Nguyen,alexharris@king-jones.com,Wilson LLC,saas,event,2,0
+Marilyn,Lee,randy99@gmail.com,Nielsen-Mendoza,technology,outbound,3,0
+Timothy,Burton,probles@gmail.com,"Huang, Ford and Olsen",retail,event,3,1
+Gina,Marsh,conleykevin@gregory.org,Jones-Hernandez,technology,outbound,2,1
+Megan,Duncan,morgannicholas@hotmail.com,Lopez-Wilson,healthcare,partner,2,1
+Nathan,Gallegos,janet50@gutierrez-crawford.com,Robinson-Turner,saas,outbound,1,0
+Angel,Webb,brooksbenjamin@gentry.net,"Moore, Peterson and Webb",technology,referral,0,1
+Erica,Anderson,kimberly21@hotmail.com,"Johnson, Hughes and Hancock",technology,referral,1,1
+Dakota,Miranda,smithsarah@charles.com,"Edwards, Lane and Collins",manufacturing,partner,1,1
+Joseph,Moore,manuellee@patel-mejia.com,Smith PLC,retail,referral,4,0
+Audrey,Jackson,clarkmichael@nelson-harding.com,Austin-Morgan,retail,event,1,0
+Brian,Simmons,bwilliams@berger-williams.biz,Bush PLC,healthcare,outbound,0,1
+Lisa,Marquez,tjensen@yahoo.com,"Lamb, Miller and Livingston",healthcare,referral,1,0
+Taylor,Bryant,fbradley@hotmail.com,"Newman, Miranda and Ruiz",manufacturing,event,3,0
+Roberta,Myers,douglashuang@yahoo.com,"Stark, Rivera and Valencia",retail,event,2,0
+Daniel,Mendoza,shawn01@yahoo.com,Campbell LLC,manufacturing,website,0,1
+Amanda,Morales,williamsullivan@robles.com,Allen-Sanchez,manufacturing,partner,2,1
+Jared,Benson,terrireyes@yahoo.com,Mueller-Graham,healthcare,outbound,0,0
+Danny,Carlson,amy32@caldwell.info,Peters-Short,healthcare,referral,2,0
+Mark,Newman,kylesullivan@rodriguez.biz,Davis and Sons,finance,partner,1,1
+Sergio,Harris,shermandonna@schmidt-price.org,Evans-Bauer,retail,event,2,0
+Richard,Anderson,samantha65@aguilar.net,Brown-Santana,manufacturing,referral,2,1
+Daniel,Campbell,smithann@yahoo.com,Young Ltd,manufacturing,website,3,1
+Elaine,Wells,tgarrett@sullivan-graham.com,Peters LLC,technology,partner,0,1
+Douglas,Dyer,qmoore@taylor.com,"Kim, Branch and Miller",technology,website,0,0
+Roger,Wilkins,ydalton@munoz.net,Kelly-Lopez,technology,referral,2,1
+Sara,Johnston,lanemelanie@joseph.biz,Good PLC,healthcare,event,2,0
+Timothy,Vaughn,hbush@hotmail.com,Cross PLC,manufacturing,outbound,5,0
+Gabriella,Ryan,steven18@davis.com,"Edwards, Brown and Cooper",finance,event,0,1
+Susan,Yates,harrisonwilliam@berry-rivera.com,Jackson-Neal,finance,referral,0,1
+Ashley,Douglas,jessica94@soto.com,Lamb-Weber,technology,partner,3,1
+David,Campbell,todd28@york.com,Smith-Rodriguez,retail,outbound,0,1
+Sean,Morton,reneestevenson@hotmail.com,Patton-Young,saas,partner,0,0
+Sarah,Moore,laurenatkins@riggs-coffey.org,Mullins-Gutierrez,saas,partner,2,0
+Brian,Baker,cyoung@walsh.com,Williams Group,retail,website,1,0
+Thomas,Thomas,ealvarez@vaughan.biz,Smith-Ho,saas,partner,1,1
+Felicia,Williams,ureyes@hotmail.com,"Walsh, Blanchard and Reynolds",manufacturing,event,2,0
+Jessica,Chapman,matthew41@pena-myers.com,Meyer Ltd,healthcare,event,0,0
+Marie,Smith,lawrencesmith@gmail.com,Fox Ltd,retail,website,0,0
+Christopher,Mays,ubell@king-johnson.org,"Shannon, Robinson and Greene",saas,website,1,1
+Linda,Lopez,ericksondavid@anderson.org,Dominguez LLC,saas,event,1,1
+Kayla,Schwartz,steven17@yahoo.com,"Carrillo, Morris and Martin",finance,event,3,1
+Gregory,Jones,ramirezbryan@cook-brown.com,Bishop and Sons,saas,outbound,1,0
+Jennifer,Garcia,irodriguez@robinson-schneider.info,Jones Ltd,manufacturing,event,2,0
+Elizabeth,Adams,kimberly07@delgado.com,"Rivera, Myers and Smith",retail,outbound,2,1
+Patrick,Norris,zmendoza@norman.com,Martinez-Nichols,manufacturing,partner,1,0
+Cynthia,Benjamin,mathew46@gmail.com,Diaz LLC,manufacturing,event,1,0
+Tammy,Guerrero,randallkathleen@holland-thompson.com,Dominguez-Mosley,technology,referral,0,1
+Austin,Johnson,tom73@gmail.com,"Allen, Price and Sparks",retail,outbound,1,0
+Matthew,Morgan,victor70@gmail.com,"Williams, Wilson and Roman",saas,outbound,0,0
+Benjamin,Thomas,ibentley@figueroa.com,"Smith, Meadows and Montgomery",saas,referral,1,1
+Stephen,Jackson,jacquelineanderson@chen.com,"Brown, Roth and Wilson",manufacturing,website,3,1
+Mark,Daugherty,bryanharris@cain-hendrix.biz,"Gardner, Morris and Oconnell",retail,event,0,1
+Gary,Wood,kathrynwatkins@brown-hill.biz,Gonzales PLC,saas,partner,0,1
+Christopher,Smith,andersonkylie@salazar.info,Mann PLC,technology,partner,2,0
+Shannon,Allen,robert72@thomas.net,Bishop Inc,manufacturing,website,1,0
+Robert,Grant,jennifersalazar@burton.com,Wilson PLC,saas,event,4,1
+Joshua,Lee,montgomerymichelle@romero.com,Jennings Group,manufacturing,event,2,0
+Jason,King,qthompson@brown.com,"Trujillo, Chang and Williams",saas,outbound,3,1
+Patty,Griffith,buckleygregory@washington.com,"Riley, Barnes and Burgess",healthcare,referral,3,0
+Molly,Bennett,jerry15@garcia.biz,Jones PLC,healthcare,partner,0,1
+Javier,Lynch,bbrown@gmail.com,Hughes and Sons,saas,outbound,1,0
+Antonio,Carroll,ocortez@cantrell-harris.com,Taylor-York,saas,outbound,1,1
+Jeffrey,Phillips,wbarnes@yahoo.com,Clarke Ltd,finance,partner,2,0
+Michelle,Robinson,belindatran@miller.info,Hood-Ramirez,healthcare,referral,3,1
+Patricia,Vargas,pfitzgerald@murphy.com,Mcintyre Inc,finance,outbound,1,0
+Amanda,Mendoza,cbaird@quinn-gordon.biz,"Nicholson, Chavez and Allen",saas,website,3,1
+Deborah,Davis,steelerichard@anderson.com,Caldwell-Martin,finance,outbound,1,1
+Jackson,Savage,vhodge@johnson.biz,"Marshall, Schultz and Dalton",saas,outbound,0,1
+Antonio,Simmons,cruzhannah@hotmail.com,Wolfe-Salazar,finance,website,1,0
+Jill,Brown,kristinmiller@yahoo.com,"Cox, Williams and Reyes",saas,event,3,0
+Ann,Ayala,xharvey@thompson-hansen.com,Zavala and Sons,saas,website,1,1
+Luke,Hurst,banksjo@pitts.com,"Frazier, Ramirez and Brown",healthcare,referral,1,0
+Theodore,Patel,shaun88@gmail.com,"Lam, Hayes and Richardson",saas,outbound,2,0
+Susan,Jones,lopeznicole@miller.com,Hill Ltd,technology,outbound,4,0
+Stephanie,Johnson,tylergolden@hotmail.com,Montes-Weaver,healthcare,outbound,1,1
+Deanna,Carter,thomasfisher@hotmail.com,Johnson and Sons,retail,website,1,1
+Brittney,Terry,robert55@yahoo.com,"Wallace, Torres and Anderson",finance,partner,3,1
+Nathan,Roberts,george43@yahoo.com,Hernandez LLC,technology,event,2,1
+Jennifer,Mitchell,nhuber@gmail.com,Franco Ltd,finance,outbound,2,0
+Jack,Hart,evanwilson@andrews-alexander.com,Wade LLC,saas,website,2,0
+Richard,Porter,nathanfernandez@ferguson.com,Gould LLC,technology,outbound,2,1
+Tara,Webster,adamrodgers@rivera.com,"Estrada, Marsh and Chandler",healthcare,partner,1,1
+Kyle,Morales,hmorgan@mendoza.com,Griffin Inc,manufacturing,referral,0,0
+Jeffrey,Walls,brian39@hotmail.com,Gonzalez-Miller,technology,partner,2,1
+Preston,Henry,frhodes@hotmail.com,"Jacobs, Harding and Kerr",finance,website,1,0
+Kyle,Griffin,raymond65@watson-mitchell.com,"Miller, Luna and Wallace",manufacturing,event,1,0
+Donald,Matthews,slara@shaffer.biz,Thomas LLC,saas,event,2,0
+Christopher,Ortiz,hmcneil@jones-choi.biz,Perry-Peters,technology,event,0,1
+Angela,Williams,jamescollier@yahoo.com,Davenport-Torres,healthcare,event,0,1
+Eric,Evans,ywalker@gmail.com,"Flowers, Kennedy and Valdez",manufacturing,referral,1,0
+David,Ramirez,robert73@gmail.com,George LLC,healthcare,referral,2,1
+William,Johnston,qcunningham@jennings.com,Martin-Brown,finance,event,2,0
+Daisy,Friedman,steven25@brown.biz,Roberts PLC,retail,website,0,0
+Amy,Brennan,palmerkatie@duran.com,"Marsh, Nelson and Wolfe",manufacturing,referral,0,0
+Alexander,Holmes,cody95@gmail.com,Maxwell-Jenkins,technology,referral,3,1
+Marie,Pope,curtismoore@gmail.com,"Austin, Guerra and Fox",saas,website,3,0
+Lori,Mclean,butlersabrina@gmail.com,Bailey-Vazquez,healthcare,website,0,1
+Anthony,Olsen,lisapreston@mills.com,Anderson Ltd,healthcare,partner,1,0
+Hannah,Bowers,haileyparker@anderson.biz,Smith Group,technology,event,2,0
+Laura,Palmer,gwilliams@gmail.com,Harrison LLC,saas,referral,0,1
+Briana,Gonzalez,joneselizabeth@patton.com,"Bell, Davis and Singleton",finance,outbound,2,1
+Melissa,Norman,stacy55@gmail.com,"Allen, Hudson and Garcia",manufacturing,partner,1,0
+Teresa,Garcia,ricejennifer@jackson-webster.com,Knapp Ltd,finance,event,0,0
+Mary,Zavala,lrichardson@gonzales.com,Lewis-Perez,technology,referral,2,1
+Janet,Hawkins,juarezleon@rodriguez-taylor.com,Miller Group,finance,website,4,0
+Richard,Mercer,cruzstephen@collins.net,Lopez-Jones,finance,event,2,1
+Alexander,Craig,xcrosby@gmail.com,"Garcia, Kim and Barrett",saas,outbound,0,1
+Brittany,Garcia,wilsonralph@hotmail.com,Brown and Sons,technology,website,1,0
+Mary,Hardy,james61@gmail.com,Hubbard-Miranda,saas,partner,0,1
+William,Hernandez,katelyn65@estrada-clements.info,Rodriguez-King,finance,outbound,2,0
+Cory,Brown,ihall@gmail.com,Jimenez Inc,manufacturing,referral,3,0
+Kathleen,Guerrero,patrickshelton@turner.com,"Saunders, Sparks and Harris",retail,outbound,4,0
+Vicki,Beard,qhenry@cooper.com,Reyes LLC,technology,website,3,1
+Nicole,Martin,cramos@thompson.com,Taylor-Baldwin,retail,referral,3,0
+Thomas,Dickerson,kgallagher@henry.info,"Brown, Baker and Garza",healthcare,website,2,0
+Luke,Johnson,wjensen@yahoo.com,Anderson LLC,retail,website,0,0
+Robert,Brown,lisa90@peterson.com,Wright Ltd,technology,outbound,2,0
+Mark,Murray,brittany14@morgan.net,Bradley-Valenzuela,technology,event,4,0
+Valerie,Gray,andrew79@gmail.com,Morris-Davis,saas,event,3,1
+Garrett,Evans,rgarcia@rogers.com,Harris-Reid,retail,website,4,1
+Richard,Perez,pittmanamanda@baker-evans.org,"Rubio, Robbins and Lane",finance,website,1,0
+Denise,Turner,joshua98@simmons-reed.com,Reynolds-Fernandez,manufacturing,referral,1,1
+Courtney,Black,robertking@chavez.com,Ray and Sons,finance,referral,1,1
+Jessica,Brown,oadams@lamb.org,Diaz and Sons,retail,outbound,2,0
+Cynthia,Singleton,edwardjennings@richard-jenkins.com,Colon-Lucas,finance,referral,1,0
+John,Wilcox,gloria36@wilson.com,Washington-Esparza,saas,partner,1,0
+Jonathan,Lara,clucas@moore.com,"Pierce, Newman and Williams",finance,partner,0,0

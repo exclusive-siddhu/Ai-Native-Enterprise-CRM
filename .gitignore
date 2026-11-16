@@ -42,14 +42,15 @@ venv.bak/
 !.env.local.example
 
 # Database & Uploads
+*.db
 *.sqlite
 *.sqlite3
 pgdata/
 uploads/*
 !uploads/.gitkeep
 
-# ML Models & Heavy Artifacts
-backend/app/ml/artifacts/*.joblib
+# ML Models & Artifacts
+!backend/app/ml/artifacts/*.joblib
 !backend/app/ml/artifacts/metrics.json
 
 # Node & Next.js
