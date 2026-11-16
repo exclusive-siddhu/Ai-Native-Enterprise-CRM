@@ -45,7 +45,7 @@
 3. **Noise & Imbalance Injection**: Designed synthetic data generators to inject 15% random label noise and natural class imbalance (~18% conversion rate), ensuring honest evaluation metrics.
 
 ## 6. GitHub Commits / Code References
-- **Initial Repository Setup & Foundation**:
+- **Initial Repository Setup & Foundation (Commit: `db6ee78`)**:
   - `d:/internship/.gitattributes`
   - `d:/internship/.gitignore`
   - `d:/internship/.dockerignore`
