@@ -1,0 +1,10 @@
+# Enforce LF endings on checkout to prevent bash/Linux scripts from failing in Docker containers on Windows
+* text=auto eol=lf
+
+# Explicit binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.joblib binary
+*.ico binary
