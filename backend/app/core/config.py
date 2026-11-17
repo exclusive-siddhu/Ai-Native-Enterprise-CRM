@@ -16,6 +16,11 @@ class Settings(BaseSettings):
     # SQLite fallback for offline unit tests
     TEST_DATABASE_URL: str = "sqlite:///./test_crm.db"
 
+    # Supabase Configuration
+    SUPABASE_URL: str = ""
+    SUPABASE_ANON_KEY: str = ""
+    SUPABASE_SERVICE_ROLE_KEY: str = ""
+
     # Security & JWT
     JWT_SECRET: str = "super_secret_jwt_key_replace_in_production_min_32_chars"
     JWT_ALGORITHM: str = "HS256"
