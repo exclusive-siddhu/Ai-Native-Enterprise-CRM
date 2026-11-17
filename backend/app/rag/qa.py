@@ -61,7 +61,7 @@ def answer_knowledge_query(
     full_context = "\n\n".join(context_blocks)
     user_prompt = f"Available Context Documents:\n{full_context}\n\nUser Question: {query}"
 
-    if settings.MOCK_LLM or not settings.GOOGLE_API_KEY:
+    if not settings.has_valid_gemini_key:
         # Mock grounded answer for tests - check if query words have any overlap with context
         q_words = set(query.lower().replace("?", "").split())
         doc_text = " ".join(c.text_content.lower() for c, _, _ in matches)

@@ -19,7 +19,7 @@ Respond ONLY with valid JSON matching this schema:
 
 def summarize_interaction_notes(raw_notes: str) -> Dict[str, Any]:
     """Generate AI summary, action items, and follow-up recommendations."""
-    if settings.MOCK_LLM or not settings.GOOGLE_API_KEY:
+    if not settings.has_valid_gemini_key:
         logger.info("Using mock provider for interaction summarization.")
         raw_res = mock_llm.generate_chat_response("summarize " + raw_notes)
         try:

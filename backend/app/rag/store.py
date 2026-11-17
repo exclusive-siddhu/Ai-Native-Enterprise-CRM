@@ -54,7 +54,7 @@ def search_similar_chunks(
         if chunk.embedding:
             sim = cosine_similarity(query_vector, chunk.embedding)
             # In offline mock mode, boost score if query keywords match chunk text
-            if settings.MOCK_LLM or not settings.GOOGLE_API_KEY:
+            if not settings.has_valid_gemini_key:
                 q_words = [w.lower() for w in ["backup", "encrypt", "sla", "uptime", "support", "pricing", "terms", "enterprise", "guarantee"]]
                 if any(w in chunk.text_content.lower() for w in q_words):
                     sim = max(sim, 0.85)

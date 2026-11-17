@@ -6,7 +6,7 @@ from app.core.logging import logger
 
 def generate_embedding(text: str) -> List[float]:
     """Generate 768-dimensional embedding vector for RAG similarity indexing."""
-    if settings.MOCK_LLM or not settings.GOOGLE_API_KEY:
+    if not settings.has_valid_gemini_key:
         return mock_llm.generate_embedding(text, dim=settings.EMBEDDING_DIM)
 
     try:

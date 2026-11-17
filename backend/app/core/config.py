@@ -33,6 +33,16 @@ class Settings(BaseSettings):
     # Mock Mode for Deterministic CI & Offline Testing
     MOCK_LLM: bool = False
 
+    @property
+    def has_valid_gemini_key(self) -> bool:
+        return bool(
+            not self.MOCK_LLM
+            and self.GOOGLE_API_KEY
+            and not self.GOOGLE_API_KEY.startswith("your_")
+            and self.GOOGLE_API_KEY != "placeholder"
+            and len(self.GOOGLE_API_KEY.strip()) > 10
+        )
+
     # Model Context Protocol
     MCP_SERVER_URL: str = "http://localhost:8001"
     MCP_SERVICE_TOKEN: str = "crm-internal-service-token-dev-secret"
