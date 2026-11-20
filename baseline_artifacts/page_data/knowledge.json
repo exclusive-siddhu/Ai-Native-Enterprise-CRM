@@ -1,0 +1,116 @@
+{
+  "url": "http://localhost:3000/knowledge",
+  "title": "AI-Native Enterprise CRM",
+  "requestsCount": 16,
+  "apiRequests": [
+    {
+      "method": "GET",
+      "url": "http://localhost:3000/api/v1/auth/me",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://localhost:3000/api/v1/auth/me",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://localhost:3000/api/v1/approvals/pending/count",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://localhost:3000/api/v1/knowledge/documents",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://localhost:3000/api/v1/approvals/pending/count",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://localhost:3000/api/v1/knowledge/documents",
+      "status": 200
+    }
+  ],
+  "buttonsCount": 3,
+  "linksCount": 11,
+  "inputsCount": 2,
+  "visibleTextPreview": "AI Enterprise CRM Agentic & Grounded Dashboard Leads Customers Pipeline Kanban Interactions Follow-ups Analytics & ML Knowledge RAG Agent Operations Approval Center 4 Sarah Administrator Admin CRM Core: Online ADK Multi-Agent & RAG: Ready Quick Actions & Search... K AI Assistant Role: Admin Enterpri...",
+  "buttons": [
+    {
+      "text": "Quick Actions & Search... K",
+      "disabled": false
+    },
+    {
+      "text": "Ask RAG",
+      "disabled": false
+    },
+    {
+      "text": "Index Document",
+      "disabled": true
+    }
+  ],
+  "links": [
+    {
+      "text": "Dashboard",
+      "href": "/dashboard"
+    },
+    {
+      "text": "Leads",
+      "href": "/leads"
+    },
+    {
+      "text": "Customers",
+      "href": "/customers"
+    },
+    {
+      "text": "Pipeline Kanban",
+      "href": "/pipeline"
+    },
+    {
+      "text": "Interactions",
+      "href": "/interactions"
+    },
+    {
+      "text": "Follow-ups",
+      "href": "/followups"
+    },
+    {
+      "text": "Analytics & ML",
+      "href": "/analytics"
+    },
+    {
+      "text": "Knowledge RAG",
+      "href": "/knowledge"
+    },
+    {
+      "text": "Agent Operations",
+      "href": "/agents"
+    },
+    {
+      "text": "Approval Center 4",
+      "href": "/approvals"
+    },
+    {
+      "text": "AI Assistant",
+      "href": "/assistant"
+    }
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "text",
+      "placeholder": "e.g. What is the standard uptime guarantee and severity-1 SLA in enterprise contracts?",
+      "value": ""
+    },
+    {
+      "tag": "input",
+      "type": "file",
+      "placeholder": "",
+      "value": ""
+    }
+  ],
+  "visibleText": "AI Enterprise CRM Agentic & Grounded Dashboard Leads Customers Pipeline Kanban Interactions Follow-ups Analytics & ML Knowledge RAG Agent Operations Approval Center 4 Sarah Administrator Admin CRM Core: Online ADK Multi-Agent & RAG: Ready Quick Actions & Search... K AI Assistant Role: Admin Enterprise Knowledge Base & Grounded RAG 768-dimensional pgvector cosine indexing, XML context bounding, and citation verification LLM (Gemini 2.5) Ask Customer Knowledge Base (Grounded Q&A) Strictly cites indexed documents with prompt-injection perimeter defense Ask RAG Upload Document Supports PDF or TXT up to 10MB. Chunks automatically and generates 768-dim embeddings. Click to choose file PDF, TXT up to 10MB Index Document Indexed Documents 1 Files Filename Type Size Status Uploaded Standard_Enterprise_SLA_and_Pricing.txt PLAIN 0.5 KB indexed Nov 17, 2026"
+}

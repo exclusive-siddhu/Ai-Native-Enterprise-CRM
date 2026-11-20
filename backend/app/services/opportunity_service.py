@@ -13,9 +13,12 @@ class OpportunityService:
         db: Session,
         current_user: User,
         stage: Optional[OpportunityStage] = None,
+        customer_id: Optional[str] = None,
         skip: int = 0,
         limit: int = 100,
     ) -> List[Opportunity]:
+        if customer_id:
+            return opportunity_repo.get_by_customer(db, customer_id)
         if stage:
             return opportunity_repo.get_by_stage(db, stage)
         return opportunity_repo.get_multi(db, skip=skip, limit=limit)

@@ -12,6 +12,7 @@ from app.schemas.agent import (
     AgentSessionResponse,
     ChatMessageResponse,
     ToolCallResponse,
+    ChatRequest,
 )
 from app.models.user import User
 
@@ -71,6 +72,21 @@ def submit_agent_task(
     current_user: User = Depends(get_current_user),
 ):
     """Module 9: Submit task to AI agent with tool execution tracking and telemetry."""
+    return agent_runner.run_task(db=db, current_user=current_user, request=task_req)
+
+
+@router.post("/chat", response_model=AgentRunResponse)
+def chat_with_agent(
+    chat_req: ChatRequest,
+    db: Session = Depends(get_db),
+    current_user: User = Depends(get_current_user),
+):
+    """Module 9: Chat directly with CRM Coordinator agent."""
+    task_req = AgentTaskRequest(
+        agent_name=chat_req.agent_name,
+        prompt=chat_req.prompt,
+        session_id=chat_req.session_id,
+    )
     return agent_runner.run_task(db=db, current_user=current_user, request=task_req)
 
 

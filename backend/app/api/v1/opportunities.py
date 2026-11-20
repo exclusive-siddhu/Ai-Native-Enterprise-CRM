@@ -16,13 +16,14 @@ router = APIRouter(prefix="/opportunities", tags=["Sales Opportunities"])
 @router.get("", response_model=List[OpportunityResponse])
 def list_opportunities(
     stage: Optional[OpportunityStage] = Query(None),
+    customer_id: Optional[str] = Query(None),
     skip: int = Query(0, ge=0),
     limit: int = Query(100, ge=1, le=200),
     db: Session = Depends(get_db),
     current_user: User = Depends(get_current_user),
 ):
-    """List opportunities, optionally filtered by stage."""
-    return opportunity_service.list_opportunities(db, current_user, stage=stage, skip=skip, limit=limit)
+    """List opportunities, optionally filtered by stage or customer."""
+    return opportunity_service.list_opportunities(db, current_user, stage=stage, customer_id=customer_id, skip=skip, limit=limit)
 
 
 @router.get("/kanban", response_model=Dict[str, List[OpportunityResponse]])

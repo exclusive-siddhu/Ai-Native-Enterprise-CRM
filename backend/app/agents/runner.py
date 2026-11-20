@@ -114,6 +114,8 @@ class AgentRunner:
                 agent_name=run.agent_name,
                 input_prompt=run.input_prompt,
                 output_result=run.output_result,
+                response=run.output_result,
+                proposed_approval_id=execution_result.get("proposal_id"),
                 status=run.status,
                 trace_id=run.trace_id,
                 duration_ms=run.duration_ms,

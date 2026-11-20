@@ -14,6 +14,10 @@ class OpportunityRepository(BaseRepository[Opportunity]):
         stmt = select(Opportunity).where(Opportunity.stage == stage).order_by(Opportunity.value.desc())
         return list(db.execute(stmt).scalars().all())
 
+    def get_by_customer(self, db: Session, customer_id: str) -> List[Opportunity]:
+        stmt = select(Opportunity).where(Opportunity.customer_id == customer_id).order_by(Opportunity.created_at.desc())
+        return list(db.execute(stmt).scalars().all())
+
     def get_stage_summaries(self, db: Session) -> List[Dict[str, Any]]:
         stmt = select(
             Opportunity.stage,

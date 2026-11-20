@@ -85,6 +85,10 @@ class ApprovalService:
         if not approval:
             raise ValueError(f"Approval record #{approval_id} not found.")
 
+        # 2b. Prevent self-approval
+        if approval.requested_by_user_id and reviewer.id == approval.requested_by_user_id:
+            raise PermissionError("Self-approval is prohibited: a user cannot approve their own approval request.")
+
         # 3. Idempotent check
         if approval.status == ApprovalStatus.EXECUTED:
             logger.info("Approval %s is already executed. Returning idempotent record.", approval_id)

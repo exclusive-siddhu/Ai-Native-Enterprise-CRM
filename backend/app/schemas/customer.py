@@ -1,4 +1,4 @@
-from typing import Optional, Dict, Any, List
+from typing import Optional, Dict, Any, List, Union
 from datetime import datetime
 from pydantic import BaseModel, EmailStr
 from app.models.customer import CustomerStatus
@@ -30,7 +30,7 @@ class CustomerUpdate(BaseModel):
     notes: Optional[str] = None
     churn_risk_score: Optional[float] = None
     churn_risk_source: Optional[str] = None
-    shap_factors: Optional[Dict[str, Any]] = None
+    shap_factors: Optional[Union[Dict[str, Any], List[Any]]] = None
     segment_label: Optional[str] = None
 
 
@@ -38,7 +38,7 @@ class CustomerResponse(CustomerBase):
     id: str
     churn_risk_score: float
     churn_risk_source: str
-    shap_factors: Optional[Dict[str, Any]] = None
+    shap_factors: Optional[Union[Dict[str, Any], List[Any]]] = None
     segment_label: Optional[str] = None
     created_at: datetime
     updated_at: datetime

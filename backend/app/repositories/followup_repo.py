@@ -27,5 +27,9 @@ class FollowupRepository(BaseRepository[Followup]):
         ).order_by(Followup.due_date.asc())
         return list(db.execute(stmt).scalars().all())
 
+    def get_by_customer(self, db: Session, customer_id: str) -> List[Followup]:
+        stmt = select(Followup).where(Followup.customer_id == customer_id).order_by(Followup.due_date.asc())
+        return list(db.execute(stmt).scalars().all())
+
 
 followup_repo = FollowupRepository()

@@ -26,7 +26,9 @@ class FollowupService:
         return followup
 
     @staticmethod
-    def list_followups(db: Session, current_user: User, pending_only: bool = False) -> List[Followup]:
+    def list_followups(db: Session, current_user: User, pending_only: bool = False, customer_id: Optional[str] = None) -> List[Followup]:
+        if customer_id:
+            return followup_repo.get_by_customer(db, customer_id)
         assignee_id = current_user.id if current_user.role == UserRole.SALES_REP else None
         if pending_only:
             return followup_repo.get_pending(db, assignee_id=assignee_id)

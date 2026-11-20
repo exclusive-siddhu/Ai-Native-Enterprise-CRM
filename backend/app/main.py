@@ -16,19 +16,6 @@ async def lifespan(app: FastAPI):
     logger.info("Initializing AI-Native CRM backend services...")
     if settings.ENVIRONMENT != "test":
         setup_observability()
-        try:
-            # Initialize database tables
-            Base.metadata.create_all(bind=engine)
-            
-            # Seed database with initial users and synthetic CRM records if empty
-            db = SessionLocal()
-            try:
-                seed_database(db)
-            finally:
-                db.close()
-        except Exception as exc:
-            logger.warning("Database auto-init skipped during startup: %s", exc)
-
     yield
     # Shutdown
     logger.info("Shutting down AI-Native CRM backend services...")

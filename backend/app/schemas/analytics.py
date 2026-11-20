@@ -49,3 +49,20 @@ class ChurnSummaryResponse(BaseModel):
     top_churn_factors: List[ChurnFactor]
     model_accuracy: float
     source_type: str = "ml_model"
+
+
+class TopFeatureItem(BaseModel):
+    feature: str
+    value: float = 0.0
+    impact: float = 0.0
+    direction: str = "increases_risk"
+
+
+class ChurnSHAPExplanationResponse(BaseModel):
+    customer_id: str
+    customer_name: str
+    churn_probability: float
+    risk_category: str
+    top_features: List[TopFeatureItem] = []
+    baseline_risk: float = 0.22
+    source_type: str = "ml_model"

@@ -1,0 +1,159 @@
+{
+  "url": "http://localhost:3000/approvals",
+  "title": "AI-Native Enterprise CRM",
+  "requestsCount": 16,
+  "apiRequests": [
+    {
+      "method": "GET",
+      "url": "http://localhost:3000/api/v1/auth/me",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://localhost:3000/api/v1/auth/me",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://localhost:3000/api/v1/approvals/pending/count",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://localhost:3000/api/v1/approvals",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://localhost:3000/api/v1/approvals/pending/count",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://localhost:3000/api/v1/approvals",
+      "status": 200
+    }
+  ],
+  "buttonsCount": 17,
+  "linksCount": 11,
+  "inputsCount": 0,
+  "visibleTextPreview": "AI Enterprise CRM Agentic & Grounded Dashboard Leads Customers Pipeline Kanban Interactions Follow-ups Analytics & ML Knowledge RAG Agent Operations Approval Center 4 Sarah Administrator Admin CRM Core: Online ADK Multi-Agent & RAG: Ready Quick Actions & Search... K AI Assistant Role: Admin Human-in...",
+  "buttons": [
+    {
+      "text": "Quick Actions & Search... K",
+      "disabled": false
+    },
+    {
+      "text": "Pending (4)",
+      "disabled": false
+    },
+    {
+      "text": "Executed (0)",
+      "disabled": false
+    },
+    {
+      "text": "Rejected (0)",
+      "disabled": false
+    },
+    {
+      "text": "All (4)",
+      "disabled": false
+    },
+    {
+      "text": "Inspect Payload",
+      "disabled": false
+    },
+    {
+      "text": "Approve",
+      "disabled": false
+    },
+    {
+      "text": "Reject",
+      "disabled": false
+    },
+    {
+      "text": "Inspect Payload",
+      "disabled": false
+    },
+    {
+      "text": "Approve",
+      "disabled": false
+    },
+    {
+      "text": "Reject",
+      "disabled": false
+    },
+    {
+      "text": "Inspect Payload",
+      "disabled": false
+    },
+    {
+      "text": "Approve",
+      "disabled": false
+    },
+    {
+      "text": "Reject",
+      "disabled": false
+    },
+    {
+      "text": "Inspect Payload",
+      "disabled": false
+    },
+    {
+      "text": "Approve",
+      "disabled": false
+    },
+    {
+      "text": "Reject",
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Dashboard",
+      "href": "/dashboard"
+    },
+    {
+      "text": "Leads",
+      "href": "/leads"
+    },
+    {
+      "text": "Customers",
+      "href": "/customers"
+    },
+    {
+      "text": "Pipeline Kanban",
+      "href": "/pipeline"
+    },
+    {
+      "text": "Interactions",
+      "href": "/interactions"
+    },
+    {
+      "text": "Follow-ups",
+      "href": "/followups"
+    },
+    {
+      "text": "Analytics & ML",
+      "href": "/analytics"
+    },
+    {
+      "text": "Knowledge RAG",
+      "href": "/knowledge"
+    },
+    {
+      "text": "Agent Operations",
+      "href": "/agents"
+    },
+    {
+      "text": "Approval Center 4",
+      "href": "/approvals"
+    },
+    {
+      "text": "AI Assistant",
+      "href": "/assistant"
+    }
+  ],
+  "inputs": [],
+  "visibleText": "AI Enterprise CRM Agentic & Grounded Dashboard Leads Customers Pipeline Kanban Interactions Follow-ups Analytics & ML Knowledge RAG Agent Operations Approval Center 4 Sarah Administrator Admin CRM Core: Online ADK Multi-Agent & RAG: Ready Quick Actions & Search... K AI Assistant Role: Admin Human-in-the-Loop Approval Center Authoritative gate for proposed agent mutations: follow-ups, stage progressions, and emails Pending (4) Executed (0) Rejected (0) All (4) Proposed Action Agent / Creator Status Created Payload Preview Decision Create Followup crm_coordinator Pending Review Nov 19, 09:47 AM Inspect Payload Approve Reject Create Followup crm_coordinator Pending Review Nov 18, 12:22 PM Inspect Payload Approve Reject Create Followup crm_coordinator Pending Review Nov 18, 12:12 PM Inspect Payload Approve Reject Create Followup crm_coordinator Pending Review Nov 18, 12:11 PM Inspect Payload Approve Reject"
+}

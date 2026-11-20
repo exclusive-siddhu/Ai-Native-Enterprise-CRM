@@ -39,3 +39,5 @@ export interface PipelineStageSummary {
   count: number;
   value: number;
 }
+
+export type PipelineStageMetric = PipelineStageSummary;

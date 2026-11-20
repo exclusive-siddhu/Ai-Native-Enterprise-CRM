@@ -14,7 +14,6 @@ import {
   CalendarCheck,
   BarChart3,
   BookOpen,
-  Bot,
   Cpu,
   ShieldCheck,
   LogOut,
@@ -50,7 +49,6 @@ export function Sidebar() {
     { label: "Follow-ups", href: "/followups", icon: CalendarCheck },
     { label: "Analytics & ML", href: "/analytics", icon: BarChart3 },
     { label: "Knowledge RAG", href: "/knowledge", icon: BookOpen },
-    { label: "AI Assistant", href: "/assistant", icon: Bot },
     { label: "Agent Operations", href: "/agents", icon: Cpu },
     {
       label: "Approval Center",

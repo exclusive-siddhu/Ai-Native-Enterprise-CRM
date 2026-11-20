@@ -1,0 +1,1545 @@
+{
+  "customers": {
+    "url": "http://localhost:3000/customers",
+    "title": "AI-Native Enterprise CRM",
+    "requestsCount": 19,
+    "apiRequests": [
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/auth/me",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/auth/me",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/approvals/pending/count",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/customers",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/approvals/pending/count",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/customers",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/opportunities?customer_id=8256595f-89d3-4342-b2dd-85dbead5528b",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/interactions?customer_id=8256595f-89d3-4342-b2dd-85dbead5528b",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/followups?customer_id=8256595f-89d3-4342-b2dd-85dbead5528b",
+        "status": 200
+      }
+    ],
+    "buttonsCount": 12,
+    "linksCount": 11,
+    "inputsCount": 3,
+    "visibleTextPreview": "AI Enterprise CRM Agentic & Grounded Dashboard Leads Customers Pipeline Kanban Interactions Follow-ups Analytics & ML Knowledge RAG Agent Operations Approval Center 4 Sarah Administrator Admin CRM Core: Online ADK Multi-Agent & RAG: Ready Quick Actions & Search... K AI Assistant Role: Admin Three-Co...",
+    "buttons": [
+      {
+        "text": "Quick Actions & Search... K",
+        "disabled": false
+      },
+      {
+        "text": "Add Account",
+        "disabled": false
+      },
+      {
+        "text": "Audit Enterprise Corp",
+        "disabled": false
+      },
+      {
+        "text": "CloudNova Systems",
+        "disabled": false
+      },
+      {
+        "text": "Acme Industrial Corp",
+        "disabled": false
+      },
+      {
+        "text": "Recompute",
+        "disabled": false
+      },
+      {
+        "text": "Call",
+        "disabled": false
+      },
+      {
+        "text": "Meeting",
+        "disabled": false
+      },
+      {
+        "text": "Email",
+        "disabled": false
+      },
+      {
+        "text": "Note",
+        "disabled": false
+      },
+      {
+        "text": "Post Interaction",
+        "disabled": true
+      },
+      {
+        "text": "Query Grounded Docs",
+        "disabled": true
+      }
+    ],
+    "links": [
+      {
+        "text": "Dashboard",
+        "href": "/dashboard"
+      },
+      {
+        "text": "Leads",
+        "href": "/leads"
+      },
+      {
+        "text": "Customers",
+        "href": "/customers"
+      },
+      {
+        "text": "Pipeline Kanban",
+        "href": "/pipeline"
+      },
+      {
+        "text": "Interactions",
+        "href": "/interactions"
+      },
+      {
+        "text": "Follow-ups",
+        "href": "/followups"
+      },
+      {
+        "text": "Analytics & ML",
+        "href": "/analytics"
+      },
+      {
+        "text": "Knowledge RAG",
+        "href": "/knowledge"
+      },
+      {
+        "text": "Agent Operations",
+        "href": "/agents"
+      },
+      {
+        "text": "Approval Center 4",
+        "href": "/approvals"
+      },
+      {
+        "text": "AI Assistant",
+        "href": "/assistant"
+      }
+    ],
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "text",
+        "placeholder": "Search accounts...",
+        "value": ""
+      },
+      {
+        "tag": "textarea",
+        "type": "textarea",
+        "placeholder": "Record call notes (e.g. Discussed SLA terms, client requested 24/7 priority support add-on)...",
+        "value": ""
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "placeholder": "Ask SLA / Contract question (e.g. What is the SLA response time?)...",
+        "value": ""
+      }
+    ],
+    "visibleText": "AI Enterprise CRM Agentic & Grounded Dashboard Leads Customers Pipeline Kanban Interactions Follow-ups Analytics & ML Knowledge RAG Agent Operations Approval Center 4 Sarah Administrator Admin CRM Core: Online ADK Multi-Agent & RAG: Ready Quick Actions & Search... K AI Assistant Role: Admin Three-Column 360\u00b0 Profile ML Model (scikit-learn) Customer 360\u00b0 & Support Intelligence Left bio & health radar, center live activity feed, right linked deals & contracts. All on one screen. Add Account Audit Enterprise Corp CloudNova Systems Acme Industrial Corp AU Audit Enterprise Corp Contact: Audit Customer Account Tier Standard Industry technology Monthly Revenue (MRR) $2,500/mo Customer Since Nov 18, 2026 Predictive Churn Radar RandomForest classifier ML Model (scikit-learn) RISK STATUS 0% (Healthy) Recompute SHAP EXPLAINABILITY DRIVERS Contract Tenure +18% Risk Ticket Escalation +12% Risk Quarterly Usage -15% Risk AI Account Executive Briefing LLM (Gemini 2.5) Audit Enterprise Corp has 0 logged interactions on record. High product engagement with upcoming contract milestone. Recommended next step: Schedule executive check-in to mitigate early contract risk factors. Log Communication / Support Note Auto-tagged to Account Call Meeting Email Note Post Interaction Chronological Activity Stream (0) Real-time No interactions logged for this customer yet. Use the logger above to add one! Linked Opportunities (0) Sales Pipe No deals linked to this account. Assigned Follow-ups (0) Tasks No pending tasks for this account. Grounded Contract & SLA Assistant LLM (Gemini 2.5) Query Grounded Docs"
+  },
+  "pipeline": {
+    "url": "http://localhost:3000/pipeline",
+    "title": "AI-Native Enterprise CRM",
+    "requestsCount": 16,
+    "apiRequests": [
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/auth/me",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/auth/me",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/approvals/pending/count",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/approvals/pending/count",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/opportunities",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/opportunities",
+        "status": 200
+      }
+    ],
+    "buttonsCount": 16,
+    "linksCount": 11,
+    "inputsCount": 0,
+    "visibleTextPreview": "AI Enterprise CRM Agentic & Grounded Dashboard Leads Customers Pipeline Kanban Interactions Follow-ups Analytics & ML Knowledge RAG Agent Operations Approval Center 4 Sarah Administrator Admin CRM Core: Online ADK Multi-Agent & RAG: Ready Quick Actions & Search... K AI Assistant Role: Admin Kanban B...",
+    "buttons": [
+      {
+        "text": "Quick Actions & Search... K",
+        "disabled": false
+      },
+      {
+        "text": "New Deal",
+        "disabled": false
+      },
+      {
+        "text": "Advance",
+        "disabled": false
+      },
+      {
+        "text": "Advance",
+        "disabled": false
+      },
+      {
+        "text": "Add deal",
+        "disabled": false
+      },
+      {
+        "text": "Back",
+        "disabled": false
+      },
+      {
+        "text": "Advance",
+        "disabled": false
+      },
+      {
+        "text": "Add deal",
+        "disabled": false
+      },
+      {
+        "text": "Back",
+        "disabled": false
+      },
+      {
+        "text": "Advance",
+        "disabled": false
+      },
+      {
+        "text": "Add deal",
+        "disabled": false
+      },
+      {
+        "text": "Back",
+        "disabled": false
+      },
+      {
+        "text": "Advance",
+        "disabled": false
+      },
+      {
+        "text": "Add deal",
+        "disabled": false
+      },
+      {
+        "text": "Back",
+        "disabled": false
+      },
+      {
+        "text": "Add deal",
+        "disabled": false
+      }
+    ],
+    "links": [
+      {
+        "text": "Dashboard",
+        "href": "/dashboard"
+      },
+      {
+        "text": "Leads",
+        "href": "/leads"
+      },
+      {
+        "text": "Customers",
+        "href": "/customers"
+      },
+      {
+        "text": "Pipeline Kanban",
+        "href": "/pipeline"
+      },
+      {
+        "text": "Interactions",
+        "href": "/interactions"
+      },
+      {
+        "text": "Follow-ups",
+        "href": "/followups"
+      },
+      {
+        "text": "Analytics & ML",
+        "href": "/analytics"
+      },
+      {
+        "text": "Knowledge RAG",
+        "href": "/knowledge"
+      },
+      {
+        "text": "Agent Operations",
+        "href": "/agents"
+      },
+      {
+        "text": "Approval Center 4",
+        "href": "/approvals"
+      },
+      {
+        "text": "AI Assistant",
+        "href": "/assistant"
+      }
+    ],
+    "inputs": [],
+    "visibleText": "AI Enterprise CRM Agentic & Grounded Dashboard Leads Customers Pipeline Kanban Interactions Follow-ups Analytics & ML Knowledge RAG Agent Operations Approval Center 4 Sarah Administrator Admin CRM Core: Online ADK Multi-Agent & RAG: Ready Quick Actions & Search... K AI Assistant Role: Admin Kanban Board UI Statistical Sales Pipeline & Deal Velocity Drag cards across stages. Visual bottleneck alerts highlight stalled opportunities. Total Deals: 6 Pipe: $299,000 Weighted: $0 New Deal DISCOVERY 2 $125,000 42% of pipe Audit Expansion Deal $50,000 % win 1d old Advance Global Capital Platform Expansion $75,000 % win 3d old 42d left Advance Add deal PROPOSAL 1 $45,000 15% of pipe ApexTech Enterprise Suite $45,000 % win 3d old 17d left Back Advance Add deal NEGOTIATION 1 $28,000 9% of pipe CloudNova Annual Maintenance Renewal $28,000 % win 3d old 8d overdue Back Advance Add deal CLOSED WON 1 $62,000 21% of pipe Acme Industrial Phase 1 Rollout $62,000 % win 3d old 63d overdue Back Advance Add deal CLOSED LOST 1 $39,000 13% of pipe Nexus event $39,000 % win 2d old 27d left Back Add deal"
+  },
+  "interactions": {
+    "url": "http://localhost:3000/interactions",
+    "title": "AI-Native Enterprise CRM",
+    "requestsCount": 16,
+    "apiRequests": [
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/auth/me",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/auth/me",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/interactions",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/approvals/pending/count",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/approvals/pending/count",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/interactions",
+        "status": 200
+      }
+    ],
+    "buttonsCount": 3,
+    "linksCount": 11,
+    "inputsCount": 0,
+    "visibleTextPreview": "AI Enterprise CRM Agentic & Grounded Dashboard Leads Customers Pipeline Kanban Interactions Follow-ups Analytics & ML Knowledge RAG Agent Operations Approval Center 4 Sarah Administrator Admin CRM Core: Online ADK Multi-Agent & RAG: Ready Quick Actions & Search... K AI Assistant Role: Admin Customer...",
+    "buttons": [
+      {
+        "text": "Quick Actions & Search... K",
+        "disabled": false
+      },
+      {
+        "text": "Log Interaction",
+        "disabled": false
+      },
+      {
+        "text": "AI Summarize",
+        "disabled": false
+      }
+    ],
+    "links": [
+      {
+        "text": "Dashboard",
+        "href": "/dashboard"
+      },
+      {
+        "text": "Leads",
+        "href": "/leads"
+      },
+      {
+        "text": "Customers",
+        "href": "/customers"
+      },
+      {
+        "text": "Pipeline Kanban",
+        "href": "/pipeline"
+      },
+      {
+        "text": "Interactions",
+        "href": "/interactions"
+      },
+      {
+        "text": "Follow-ups",
+        "href": "/followups"
+      },
+      {
+        "text": "Analytics & ML",
+        "href": "/analytics"
+      },
+      {
+        "text": "Knowledge RAG",
+        "href": "/knowledge"
+      },
+      {
+        "text": "Agent Operations",
+        "href": "/agents"
+      },
+      {
+        "text": "Approval Center 4",
+        "href": "/approvals"
+      },
+      {
+        "text": "AI Assistant",
+        "href": "/assistant"
+      }
+    ],
+    "inputs": [],
+    "visibleText": "AI Enterprise CRM Agentic & Grounded Dashboard Leads Customers Pipeline Kanban Interactions Follow-ups Analytics & ML Knowledge RAG Agent Operations Approval Center 4 Sarah Administrator Admin CRM Core: Online ADK Multi-Agent & RAG: Ready Quick Actions & Search... K AI Assistant Role: Admin Customer Interactions Omnichannel call transcripts, emails, and Gemini AI key action item extraction Log Interaction Logged on Nov 17, 10:11 AM AI Summarize"
+  },
+  "followups": {
+    "url": "http://localhost:3000/followups",
+    "title": "AI-Native Enterprise CRM",
+    "requestsCount": 15,
+    "apiRequests": [
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/auth/me",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/auth/me",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/approvals/pending/count",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/followups",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/approvals/pending/count",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/followups",
+        "status": 200
+      }
+    ],
+    "buttonsCount": 5,
+    "linksCount": 11,
+    "inputsCount": 0,
+    "visibleTextPreview": "AI Enterprise CRM Agentic & Grounded Dashboard Leads Customers Pipeline Kanban Interactions Follow-ups Analytics & ML Knowledge RAG Agent Operations Approval Center 4 Sarah Administrator Admin CRM Core: Online ADK Multi-Agent & RAG: Ready Quick Actions & Search... K AI Assistant Role: Admin Action T...",
+    "buttons": [
+      {
+        "text": "Quick Actions & Search... K",
+        "disabled": false
+      },
+      {
+        "text": "Add Follow-up",
+        "disabled": false
+      },
+      {
+        "text": "Pending (4)",
+        "disabled": false
+      },
+      {
+        "text": "Completed (0)",
+        "disabled": false
+      },
+      {
+        "text": "All Tasks (4)",
+        "disabled": false
+      }
+    ],
+    "links": [
+      {
+        "text": "Dashboard",
+        "href": "/dashboard"
+      },
+      {
+        "text": "Leads",
+        "href": "/leads"
+      },
+      {
+        "text": "Customers",
+        "href": "/customers"
+      },
+      {
+        "text": "Pipeline Kanban",
+        "href": "/pipeline"
+      },
+      {
+        "text": "Interactions",
+        "href": "/interactions"
+      },
+      {
+        "text": "Follow-ups",
+        "href": "/followups"
+      },
+      {
+        "text": "Analytics & ML",
+        "href": "/analytics"
+      },
+      {
+        "text": "Knowledge RAG",
+        "href": "/knowledge"
+      },
+      {
+        "text": "Agent Operations",
+        "href": "/agents"
+      },
+      {
+        "text": "Approval Center 4",
+        "href": "/approvals"
+      },
+      {
+        "text": "AI Assistant",
+        "href": "/assistant"
+      }
+    ],
+    "inputs": [],
+    "visibleText": "AI Enterprise CRM Agentic & Grounded Dashboard Leads Customers Pipeline Kanban Interactions Follow-ups Analytics & ML Knowledge RAG Agent Operations Approval Center 4 Sarah Administrator Admin CRM Core: Online ADK Multi-Agent & RAG: Ready Quick Actions & Search... K AI Assistant Role: Admin Action Tasks & Follow-ups Commitments, cadence follow-ups, and executed agent proposals Add Follow-up Pending (4) Completed (0) All Tasks (4) Audit Review Call Due: Nov 25, 2026 Pending AI Recommended Outreach: ApexTech Technical Architecture Q&A Autonomous proposal generated after lead score surpassed 80 threshold. Due: Nov 20, 2026 Pending Urgent account check-in with CloudNova VP Due: Nov 15, 2026 Pending Send finalized enterprise proposal to Jordan Bell Due: Nov 19, 2026 Pending"
+  },
+  "analytics": {
+    "url": "http://localhost:3000/analytics",
+    "title": "AI-Native Enterprise CRM",
+    "requestsCount": 20,
+    "apiRequests": [
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/auth/me",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/auth/me",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/approvals/pending/count",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/customers",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/analytics/pipeline",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/customers",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/approvals/pending/count",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/analytics/churn/explain/8256595f-89d3-4342-b2dd-85dbead5528b",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/analytics/pipeline",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/analytics/churn/explain/8256595f-89d3-4342-b2dd-85dbead5528b",
+        "status": 200
+      }
+    ],
+    "buttonsCount": 2,
+    "linksCount": 11,
+    "inputsCount": 1,
+    "visibleTextPreview": "AI Enterprise CRM Agentic & Grounded Dashboard Leads Customers Pipeline Kanban Interactions Follow-ups Analytics & ML Knowledge RAG Agent Operations Approval Center 4 Sarah Administrator Admin CRM Core: Online ADK Multi-Agent & RAG: Ready Quick Actions & Search... K AI Assistant Role: Admin Bento An...",
+    "buttons": [
+      {
+        "text": "Quick Actions & Search... K",
+        "disabled": false
+      },
+      {
+        "text": "Recompute",
+        "disabled": false
+      }
+    ],
+    "links": [
+      {
+        "text": "Dashboard",
+        "href": "/dashboard"
+      },
+      {
+        "text": "Leads",
+        "href": "/leads"
+      },
+      {
+        "text": "Customers",
+        "href": "/customers"
+      },
+      {
+        "text": "Pipeline Kanban",
+        "href": "/pipeline"
+      },
+      {
+        "text": "Interactions",
+        "href": "/interactions"
+      },
+      {
+        "text": "Follow-ups",
+        "href": "/followups"
+      },
+      {
+        "text": "Analytics & ML",
+        "href": "/analytics"
+      },
+      {
+        "text": "Knowledge RAG",
+        "href": "/knowledge"
+      },
+      {
+        "text": "Agent Operations",
+        "href": "/agents"
+      },
+      {
+        "text": "Approval Center 4",
+        "href": "/approvals"
+      },
+      {
+        "text": "AI Assistant",
+        "href": "/assistant"
+      }
+    ],
+    "inputs": [
+      {
+        "tag": "select",
+        "type": "select-one",
+        "placeholder": "",
+        "value": "8256595f-89d3-4342-b2dd-85dbead5528b"
+      }
+    ],
+    "visibleText": "AI Enterprise CRM Agentic & Grounded Dashboard Leads Customers Pipeline Kanban Interactions Follow-ups Analytics & ML Knowledge RAG Agent Operations Approval Center 4 Sarah Administrator Admin CRM Core: Online ADK Multi-Agent & RAG: Ready Quick Actions & Search... K AI Assistant Role: Admin Bento Analytics Grid ML Model (scikit-learn) Predictive ML & SHAP Analytics Explainable customer churn drivers, pipeline conversion economics, and tree-based attribution Statistical ML Model (scikit-learn) Churn Risk Distribution RandomForest classifier portfolio 1 ALERT 1 High-Risk Accounts Predicted churn propensity > 50% requiring executive intervention. High Risk (>50%) 1 accounts Medium Risk (25-50%) 0 accounts Healthy (<25%) 2 accounts Portfolio health: 2 healthy Model accuracy: 89.2% Explainable ML: SHAP Feature Attribution TreeExplainer log-odds attribution decomposition per account Audit Enterprise Corp (0% risk) CloudNova Systems (74% risk) Acme Industrial Corp (12% risk) ACCOUNT Audit Customer CHURN PROBABILITY 15.0% (Low) BASELINE RATE 22.0% ML Model (scikit-learn) FEATURE IMPACT ON CHURN PROPENSITY Days Since Last Interaction Value: 42.0 \u00b7 SHAP: +0.450 Increases risk of account churn Support Tickets Count Value: 5.0 \u00b7 SHAP: +0.280 Increases risk of account churn Contract Mrr Value: 1200.0 \u00b7 SHAP: -0.350 Protective factor supporting customer retention Computed using TreeExplainer on trained ensemble Recompute Pipeline Stage Funnel & Capital Density Real-time deal distribution and stage conversion volume Total Capital: $299,000 Negotiation 1 deals $28,000 9.4% of total pipe Proposal 1 deals $45,000 15.1% of total pipe Closed Lost 1 deals $39,000 13.0% of total pipe Closed Won 1 deals $62,000 20.7% of total pipe Discovery 2 deals $125,000 41.8% of total pipe"
+  },
+  "knowledge": {
+    "url": "http://localhost:3000/knowledge",
+    "title": "AI-Native Enterprise CRM",
+    "requestsCount": 16,
+    "apiRequests": [
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/auth/me",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/auth/me",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/approvals/pending/count",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/knowledge/documents",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/approvals/pending/count",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/knowledge/documents",
+        "status": 200
+      }
+    ],
+    "buttonsCount": 3,
+    "linksCount": 11,
+    "inputsCount": 2,
+    "visibleTextPreview": "AI Enterprise CRM Agentic & Grounded Dashboard Leads Customers Pipeline Kanban Interactions Follow-ups Analytics & ML Knowledge RAG Agent Operations Approval Center 4 Sarah Administrator Admin CRM Core: Online ADK Multi-Agent & RAG: Ready Quick Actions & Search... K AI Assistant Role: Admin Enterpri...",
+    "buttons": [
+      {
+        "text": "Quick Actions & Search... K",
+        "disabled": false
+      },
+      {
+        "text": "Ask RAG",
+        "disabled": false
+      },
+      {
+        "text": "Index Document",
+        "disabled": true
+      }
+    ],
+    "links": [
+      {
+        "text": "Dashboard",
+        "href": "/dashboard"
+      },
+      {
+        "text": "Leads",
+        "href": "/leads"
+      },
+      {
+        "text": "Customers",
+        "href": "/customers"
+      },
+      {
+        "text": "Pipeline Kanban",
+        "href": "/pipeline"
+      },
+      {
+        "text": "Interactions",
+        "href": "/interactions"
+      },
+      {
+        "text": "Follow-ups",
+        "href": "/followups"
+      },
+      {
+        "text": "Analytics & ML",
+        "href": "/analytics"
+      },
+      {
+        "text": "Knowledge RAG",
+        "href": "/knowledge"
+      },
+      {
+        "text": "Agent Operations",
+        "href": "/agents"
+      },
+      {
+        "text": "Approval Center 4",
+        "href": "/approvals"
+      },
+      {
+        "text": "AI Assistant",
+        "href": "/assistant"
+      }
+    ],
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "text",
+        "placeholder": "e.g. What is the standard uptime guarantee and severity-1 SLA in enterprise contracts?",
+        "value": ""
+      },
+      {
+        "tag": "input",
+        "type": "file",
+        "placeholder": "",
+        "value": ""
+      }
+    ],
+    "visibleText": "AI Enterprise CRM Agentic & Grounded Dashboard Leads Customers Pipeline Kanban Interactions Follow-ups Analytics & ML Knowledge RAG Agent Operations Approval Center 4 Sarah Administrator Admin CRM Core: Online ADK Multi-Agent & RAG: Ready Quick Actions & Search... K AI Assistant Role: Admin Enterprise Knowledge Base & Grounded RAG 768-dimensional pgvector cosine indexing, XML context bounding, and citation verification LLM (Gemini 2.5) Ask Customer Knowledge Base (Grounded Q&A) Strictly cites indexed documents with prompt-injection perimeter defense Ask RAG Upload Document Supports PDF or TXT up to 10MB. Chunks automatically and generates 768-dim embeddings. Click to choose file PDF, TXT up to 10MB Index Document Indexed Documents 1 Files Filename Type Size Status Uploaded Standard_Enterprise_SLA_and_Pricing.txt PLAIN 0.5 KB indexed Nov 17, 2026"
+  },
+  "agents": {
+    "url": "http://localhost:3000/agents",
+    "title": "AI-Native Enterprise CRM",
+    "requestsCount": 16,
+    "apiRequests": [
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/auth/me",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/auth/me",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/approvals/pending/count",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/approvals/pending/count",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/agents/runs",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/agents/runs",
+        "status": 200
+      }
+    ],
+    "buttonsCount": 10,
+    "linksCount": 11,
+    "inputsCount": 2,
+    "visibleTextPreview": "AI Enterprise CRM Agentic & Grounded Dashboard Leads Customers Pipeline Kanban Interactions Follow-ups Analytics & ML Knowledge RAG Agent Operations Approval Center 4 Sarah Administrator Admin CRM Core: Online ADK Multi-Agent & RAG: Ready Quick Actions & Search... K AI Assistant Role: Admin Agent Op...",
+    "buttons": [
+      {
+        "text": "Quick Actions & Search... K",
+        "disabled": false
+      },
+      {
+        "text": "Run Task",
+        "disabled": false
+      },
+      {
+        "text": "View Logs",
+        "disabled": false
+      },
+      {
+        "text": "View Logs",
+        "disabled": false
+      },
+      {
+        "text": "View Logs",
+        "disabled": false
+      },
+      {
+        "text": "View Logs",
+        "disabled": false
+      },
+      {
+        "text": "View Logs",
+        "disabled": false
+      },
+      {
+        "text": "View Logs",
+        "disabled": false
+      },
+      {
+        "text": "View Logs",
+        "disabled": false
+      },
+      {
+        "text": "View Logs",
+        "disabled": false
+      }
+    ],
+    "links": [
+      {
+        "text": "Dashboard",
+        "href": "/dashboard"
+      },
+      {
+        "text": "Leads",
+        "href": "/leads"
+      },
+      {
+        "text": "Customers",
+        "href": "/customers"
+      },
+      {
+        "text": "Pipeline Kanban",
+        "href": "/pipeline"
+      },
+      {
+        "text": "Interactions",
+        "href": "/interactions"
+      },
+      {
+        "text": "Follow-ups",
+        "href": "/followups"
+      },
+      {
+        "text": "Analytics & ML",
+        "href": "/analytics"
+      },
+      {
+        "text": "Knowledge RAG",
+        "href": "/knowledge"
+      },
+      {
+        "text": "Agent Operations",
+        "href": "/agents"
+      },
+      {
+        "text": "Approval Center 4",
+        "href": "/approvals"
+      },
+      {
+        "text": "AI Assistant",
+        "href": "/assistant"
+      }
+    ],
+    "inputs": [
+      {
+        "tag": "select",
+        "type": "select-one",
+        "placeholder": "",
+        "value": "crm_coordinator"
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "placeholder": "Enter instruction for agent harness...",
+        "value": ""
+      }
+    ],
+    "visibleText": "AI Enterprise CRM Agentic & Grounded Dashboard Leads Customers Pipeline Kanban Interactions Follow-ups Analytics & ML Knowledge RAG Agent Operations Approval Center 4 Sarah Administrator Admin CRM Core: Online ADK Multi-Agent & RAG: Ready Quick Actions & Search... K AI Assistant Role: Admin Agent Operations Center (Module 9) Google ADK multi-agent runtime telemetry, tool execution histories, and session traces LLM (Gemini 2.5) ROOT COORDINATOR CRM Coordinator (Root) Routes queries, wraps sub-agents as AgentTools, drafts human approvals. Tools: 6 permitted SPECIALIST Lead Intelligence Evaluates lead velocity, computes dual rule/ML scores, tracks touchpoints. Tools: 3 permitted SPECIALIST Customer Intelligence Monitors account health, predicts churn probability, surfaces SHAP factors. Tools: 3 permitted SPECIALIST Sales Intelligence Analyzes pipeline bottlenecks, stalled opportunities, and stage velocities. Tools: 2 permitted GROUNDED RAG Knowledge RAG Agent Retrieves customer context from 768-dim embeddings with citations. Tools: 1 permitted Dispatch Agent Task Trigger a controlled agent run directly through the Google ADK execution harness Coordinator (Full Workflow) Lead Specialist Only Customer Specialist Only Sales Specialist Only Knowledge RAG Only Run Task Execution Run History 8 Recorded Runs Agent Prompt Status Tools Invoked Executed At Inspection crm_coordinator Completed 0 tools Nov 20, 10:08 AM View Logs crm_coordinator Completed 0 tools Nov 19, 09:49 AM View Logs crm_coordinator Completed 3 tools Nov 19, 09:47 AM View Logs crm_coordinator Completed 3 tools Nov 18, 12:22 PM View Logs crm_coordinator Completed 0 tools Nov 18, 12:21 PM View Logs crm_coordinator Completed 0 tools Nov 18, 12:20 PM View Logs crm_coordinator Completed 3 tools Nov 18, 12:12 PM View Logs crm_coordinator Completed 3 tools Nov 18, 12:11 PM View Logs"
+  },
+  "approvals": {
+    "url": "http://localhost:3000/approvals",
+    "title": "AI-Native Enterprise CRM",
+    "requestsCount": 16,
+    "apiRequests": [
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/auth/me",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/auth/me",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/approvals/pending/count",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/approvals",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/approvals/pending/count",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/approvals",
+        "status": 200
+      }
+    ],
+    "buttonsCount": 17,
+    "linksCount": 11,
+    "inputsCount": 0,
+    "visibleTextPreview": "AI Enterprise CRM Agentic & Grounded Dashboard Leads Customers Pipeline Kanban Interactions Follow-ups Analytics & ML Knowledge RAG Agent Operations Approval Center 4 Sarah Administrator Admin CRM Core: Online ADK Multi-Agent & RAG: Ready Quick Actions & Search... K AI Assistant Role: Admin Human-in...",
+    "buttons": [
+      {
+        "text": "Quick Actions & Search... K",
+        "disabled": false
+      },
+      {
+        "text": "Pending (4)",
+        "disabled": false
+      },
+      {
+        "text": "Executed (0)",
+        "disabled": false
+      },
+      {
+        "text": "Rejected (0)",
+        "disabled": false
+      },
+      {
+        "text": "All (4)",
+        "disabled": false
+      },
+      {
+        "text": "Inspect Payload",
+        "disabled": false
+      },
+      {
+        "text": "Approve",
+        "disabled": false
+      },
+      {
+        "text": "Reject",
+        "disabled": false
+      },
+      {
+        "text": "Inspect Payload",
+        "disabled": false
+      },
+      {
+        "text": "Approve",
+        "disabled": false
+      },
+      {
+        "text": "Reject",
+        "disabled": false
+      },
+      {
+        "text": "Inspect Payload",
+        "disabled": false
+      },
+      {
+        "text": "Approve",
+        "disabled": false
+      },
+      {
+        "text": "Reject",
+        "disabled": false
+      },
+      {
+        "text": "Inspect Payload",
+        "disabled": false
+      },
+      {
+        "text": "Approve",
+        "disabled": false
+      },
+      {
+        "text": "Reject",
+        "disabled": false
+      }
+    ],
+    "links": [
+      {
+        "text": "Dashboard",
+        "href": "/dashboard"
+      },
+      {
+        "text": "Leads",
+        "href": "/leads"
+      },
+      {
+        "text": "Customers",
+        "href": "/customers"
+      },
+      {
+        "text": "Pipeline Kanban",
+        "href": "/pipeline"
+      },
+      {
+        "text": "Interactions",
+        "href": "/interactions"
+      },
+      {
+        "text": "Follow-ups",
+        "href": "/followups"
+      },
+      {
+        "text": "Analytics & ML",
+        "href": "/analytics"
+      },
+      {
+        "text": "Knowledge RAG",
+        "href": "/knowledge"
+      },
+      {
+        "text": "Agent Operations",
+        "href": "/agents"
+      },
+      {
+        "text": "Approval Center 4",
+        "href": "/approvals"
+      },
+      {
+        "text": "AI Assistant",
+        "href": "/assistant"
+      }
+    ],
+    "inputs": [],
+    "visibleText": "AI Enterprise CRM Agentic & Grounded Dashboard Leads Customers Pipeline Kanban Interactions Follow-ups Analytics & ML Knowledge RAG Agent Operations Approval Center 4 Sarah Administrator Admin CRM Core: Online ADK Multi-Agent & RAG: Ready Quick Actions & Search... K AI Assistant Role: Admin Human-in-the-Loop Approval Center Authoritative gate for proposed agent mutations: follow-ups, stage progressions, and emails Pending (4) Executed (0) Rejected (0) All (4) Proposed Action Agent / Creator Status Created Payload Preview Decision Create Followup crm_coordinator Pending Review Nov 19, 09:47 AM Inspect Payload Approve Reject Create Followup crm_coordinator Pending Review Nov 18, 12:22 PM Inspect Payload Approve Reject Create Followup crm_coordinator Pending Review Nov 18, 12:12 PM Inspect Payload Approve Reject Create Followup crm_coordinator Pending Review Nov 18, 12:11 PM Inspect Payload Approve Reject"
+  },
+  "assistant": {
+    "url": "http://localhost:3000/assistant",
+    "title": "AI-Native Enterprise CRM",
+    "requestsCount": 14,
+    "apiRequests": [
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/auth/me",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/auth/me",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/approvals/pending/count",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/approvals/pending/count",
+        "status": 200
+      }
+    ],
+    "buttonsCount": 6,
+    "linksCount": 12,
+    "inputsCount": 1,
+    "visibleTextPreview": "AI Enterprise CRM Agentic & Grounded Dashboard Leads Customers Pipeline Kanban Interactions Follow-ups Analytics & ML Knowledge RAG Agent Operations Approval Center 4 Sarah Administrator Admin CRM Core: Online ADK Multi-Agent & RAG: Ready Quick Actions & Search... K AI Assistant Role: Admin CRM AI A...",
+    "buttons": [
+      {
+        "text": "Quick Actions & Search... K",
+        "disabled": false
+      },
+      {
+        "text": "Agent Ops",
+        "disabled": false
+      },
+      {
+        "text": "Analyze and prioritize our open leads",
+        "disabled": false
+      },
+      {
+        "text": "Identify enterprise customers at churn risk",
+        "disabled": false
+      },
+      {
+        "text": "Summarize delayed deals in the pipeline",
+        "disabled": false
+      },
+      {
+        "text": "What is the enterprise support SLA guarantee?",
+        "disabled": false
+      }
+    ],
+    "links": [
+      {
+        "text": "Dashboard",
+        "href": "/dashboard"
+      },
+      {
+        "text": "Leads",
+        "href": "/leads"
+      },
+      {
+        "text": "Customers",
+        "href": "/customers"
+      },
+      {
+        "text": "Pipeline Kanban",
+        "href": "/pipeline"
+      },
+      {
+        "text": "Interactions",
+        "href": "/interactions"
+      },
+      {
+        "text": "Follow-ups",
+        "href": "/followups"
+      },
+      {
+        "text": "Analytics & ML",
+        "href": "/analytics"
+      },
+      {
+        "text": "Knowledge RAG",
+        "href": "/knowledge"
+      },
+      {
+        "text": "Agent Operations",
+        "href": "/agents"
+      },
+      {
+        "text": "Approval Center 4",
+        "href": "/approvals"
+      },
+      {
+        "text": "AI Assistant",
+        "href": "/assistant"
+      },
+      {
+        "text": "Agent Ops",
+        "href": "/agents"
+      }
+    ],
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "text",
+        "placeholder": "Ask coordinator: e.g. Schedule a follow-up for Acme Corp next Monday...",
+        "value": ""
+      }
+    ],
+    "visibleText": "AI Enterprise CRM Agentic & Grounded Dashboard Leads Customers Pipeline Kanban Interactions Follow-ups Analytics & ML Knowledge RAG Agent Operations Approval Center 4 Sarah Administrator Admin CRM Core: Online ADK Multi-Agent & RAG: Ready Quick Actions & Search... K AI Assistant Role: Admin CRM AI Assistant & Coordinator Natural language interface to specialist tools and human-in-the-loop workflows LLM (Gemini 2.5) Agent Ops Hello! I am your Enterprise CRM Coordinator. I orchestrate our specialist agents (Lead Intelligence, Customer Intelligence, Sales Intelligence, and Grounded Knowledge RAG). How can I assist with your pipeline today? Nov 20, 10:30 AM Analyze and prioritize our open leads Identify enterprise customers at churn risk Summarize delayed deals in the pipeline What is the enterprise support SLA guarantee?"
+  },
+  "dashboard": {
+    "url": "http://localhost:3000/dashboard",
+    "title": "AI-Native Enterprise CRM",
+    "visibleText": "AI Enterprise CRM Agentic & Grounded Dashboard Leads Customers Pipeline Kanban Interactions Follow-ups Analytics & ML Knowledge RAG Agent Operations Approval Center 4 Sarah Administrator Admin CRM Core: Online ADK Multi-Agent & RAG: Ready Quick Actions & Search... K AI Assistant Role: Admin Bento Executive Grid Statistical Enterprise Command Center Real-time pipeline economics, ML churn radar, and strict human-in-the-loop governance Search / Actions Ctrl K Approvals (4) Pipeline Economics & Revenue Funnel Live opportunity stages & conversion health Statistical Total Pipeline $198,000 +14.8% vs last month Weighted Forecast $89,100 Probability adjusted Lead Conversion 0% 0 of 4 qualified Active MRR $0 3 active accounts Stage Velocity & Distribution Open Kanban Discovery 4 $45,000 Proposal 2 $35,000 Negotiation 2 $30,000 Closed Won 1 $15,000 Lost 0 $0 Weighted Revenue Trajectory Projection +22.4% projected Q4 Automated deal velocity tracking: Proposal stages closing 2.4 days faster Deep Analytics \u2192 ML Churn Radar RandomForest classifier (p > 0.50) ML Model (scikit-learn) 0 ALERT Accounts Requiring Intervention High churn propensity detected based on support ticket spikes & contract age. TOP MODEL RISK FACTORS Contract Tenure < 6 mos +32% Risk Open Urgent Tickets > 2 +18% Risk Portal Inactivity > 14 days +14% Risk Inspect High-Risk Accounts Human-in-the-Loop Gate Strict zero-direct-write safety policy Rule-Based Pending AI Actions 4 Autonomous agents cannot mutate DB records directly. Every high-stakes proposal enters this queue for human sign-off. Audit logging with cryptographic IDs Role-based execution approval gate One-click approve or reject with rationale Review & Authorize (4) Google ADK Autonomous Multi-Agent Hierarchy Coordinated specialist constellation 4 Specialists Active Coordinator Agent Root Routes intents, aggregates specialist analyses, drafts human approval payloads. Lead Intelligence Specialist Dual rule + ML propensity scoring, firmographic enrichment, qualification rules. Customer Health RandomForest + SHAP Predictive churn scoring, SHAP explainability factors, and sentiment monitoring. Knowledge Agent pgvector 768-dim Cosine similarity search, strict source citations, anti-injection prompt barrier. Connected to Supabase PostgreSQL + pgvector Open Assistant Quick Operations 1-click navigation & logging Leads Triage Master-detail & grid Deal Pipeline Kanban stage board 360\u00b0 Accounts 3-column profile Grounded RAG pgvector similarity Open Command Palette (Ctrl+K) Real-Time Audit Trail & Provenance Stream Every AI and human action is immutably timestamped Live Socket Active Approval Proposed Statistical {\"action_type\":\"create_followup\",\"requested_by_agent\":\"crm_coordinator\"} Nov 19, 09:47 AM Actor: agent Approval Proposed Statistical {\"action_type\":\"create_followup\",\"requested_by_agent\":\"crm_coordinator\"} Nov 18, 12:22 PM Actor: agent Approval Proposed Statistical {\"action_type\":\"create_followup\",\"requested_by_agent\":\"crm_coordinator\"} Nov 18, 12:12 PM Actor: agent Approval Proposed Statistical {\"action_type\":\"create_followup\",\"requested_by_agent\":\"crm_coordinator\"} Nov 18, 12:11 PM Actor: agent Followup Created Statistical {\"title\":\"Audit Review Call\",\"due_date\":\"2026-11-25\",\"created_by_type\":\"user\"} Nov 18, 12:01 PM Actor: user Opportunity Created Statistical {\"title\":\"Audit Expansion Deal\",\"stage\":\"discovery\",\"value\":50000} Nov 18, 12:00 PM Actor: user",
+    "buttons": [
+      {
+        "text": "Quick Actions & Search... K",
+        "disabled": false,
+        "role": "button",
+        "className": "flex items-center gap-2.5 px-3 py-1.5 text-xs text-slate-500 bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-slate-300 rounded-xl border border-slate-200 dark:border-slate-700 transition-all cursor-pointer shadow-xs"
+      },
+      {
+        "text": "Search / Actions Ctrl K",
+        "disabled": false,
+        "role": "button",
+        "className": "flex items-center gap-2 px-3 py-1.5 text-xs font-medium text-slate-600 dark:text-slate-300 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg shadow-sm hover:bg-slate-50 dark:hover:bg-slate-700/60 transition"
+      },
+      {
+        "text": "Approvals (4)",
+        "disabled": false,
+        "role": "button",
+        "className": "inline-flex items-center justify-center font-medium rounded-lg transition-colors focus:outline-none focus:ring-2 focus:ring-offset-1 disabled:opacity-50 disabled:cursor-not-allowed bg-blue-600 text-white hover:bg-blue-700 focus:ring-blue-500 text-xs px-2.5 py-1.5 gap-2 shadow-sm"
+      },
+      {
+        "text": "Inspect High-Risk Accounts",
+        "disabled": false,
+        "role": "button",
+        "className": "inline-flex items-center justify-center font-medium rounded-lg transition-colors focus:outline-none focus:ring-2 focus:ring-offset-1 disabled:opacity-50 disabled:cursor-not-allowed border focus:ring-blue-500 px-2.5 py-1.5 w-full text-xs text-red-700 dark:text-red-400 border-red-200 dark:border-red-800 hover:bg-red-50 dark:hover:bg-red-950/30 gap-1.5"
+      },
+      {
+        "text": "Review & Authorize (4)",
+        "disabled": false,
+        "role": "button",
+        "className": "inline-flex items-center justify-center font-medium rounded-lg transition-colors focus:outline-none focus:ring-2 focus:ring-offset-1 disabled:opacity-50 disabled:cursor-not-allowed bg-blue-600 text-white hover:bg-blue-700 focus:ring-blue-500 px-2.5 py-1.5 w-full text-xs gap-1.5 shadow-sm"
+      },
+      {
+        "text": "Open Assistant",
+        "disabled": false,
+        "role": "button",
+        "className": "inline-flex items-center justify-center font-medium rounded-lg transition-colors focus:outline-none focus:ring-2 focus:ring-offset-1 disabled:opacity-50 disabled:cursor-not-allowed hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800 px-2.5 py-1.5 text-xs text-blue-600 gap-1"
+      },
+      {
+        "text": "Leads Triage Master-detail & grid",
+        "disabled": false,
+        "role": "button",
+        "className": "w-full text-left p-3 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-blue-500 hover:bg-blue-50/30 dark:hover:bg-blue-950/20 transition group"
+      },
+      {
+        "text": "Deal Pipeline Kanban stage board",
+        "disabled": false,
+        "role": "button",
+        "className": "w-full text-left p-3 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-indigo-500 hover:bg-indigo-50/30 dark:hover:bg-indigo-950/20 transition group"
+      },
+      {
+        "text": "360\u00b0 Accounts 3-column profile",
+        "disabled": false,
+        "role": "button",
+        "className": "w-full text-left p-3 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-emerald-500 hover:bg-emerald-50/30 dark:hover:bg-emerald-950/20 transition group"
+      },
+      {
+        "text": "Grounded RAG pgvector similarity",
+        "disabled": false,
+        "role": "button",
+        "className": "w-full text-left p-3 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-amber-500 hover:bg-amber-50/30 dark:hover:bg-amber-950/20 transition group"
+      },
+      {
+        "text": "Open Command Palette (Ctrl+K)",
+        "disabled": false,
+        "role": "button",
+        "className": "w-full py-2 px-3 text-xs font-medium text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 rounded-lg flex items-center justify-center gap-2 transition"
+      }
+    ],
+    "links": [
+      {
+        "text": "Dashboard",
+        "href": "/dashboard"
+      },
+      {
+        "text": "Leads",
+        "href": "/leads"
+      },
+      {
+        "text": "Customers",
+        "href": "/customers"
+      },
+      {
+        "text": "Pipeline Kanban",
+        "href": "/pipeline"
+      },
+      {
+        "text": "Interactions",
+        "href": "/interactions"
+      },
+      {
+        "text": "Follow-ups",
+        "href": "/followups"
+      },
+      {
+        "text": "Analytics & ML",
+        "href": "/analytics"
+      },
+      {
+        "text": "Knowledge RAG",
+        "href": "/knowledge"
+      },
+      {
+        "text": "Agent Operations",
+        "href": "/agents"
+      },
+      {
+        "text": "Approval Center 4",
+        "href": "/approvals"
+      },
+      {
+        "text": "AI Assistant",
+        "href": "/assistant"
+      },
+      {
+        "text": "Approvals (4)",
+        "href": "/approvals"
+      },
+      {
+        "text": "Open Kanban",
+        "href": "/pipeline"
+      },
+      {
+        "text": "Deep Analytics \u2192",
+        "href": "/analytics"
+      },
+      {
+        "text": "Inspect High-Risk Accounts",
+        "href": "/customers"
+      },
+      {
+        "text": "Review & Authorize (4)",
+        "href": "/approvals"
+      },
+      {
+        "text": "Open Assistant",
+        "href": "/assistant"
+      },
+      {
+        "text": "Leads Triage Master-detail & grid",
+        "href": "/leads"
+      },
+      {
+        "text": "Deal Pipeline Kanban stage board",
+        "href": "/pipeline"
+      },
+      {
+        "text": "360\u00b0 Accounts 3-column profile",
+        "href": "/customers"
+      },
+      {
+        "text": "Grounded RAG pgvector similarity",
+        "href": "/knowledge"
+      }
+    ],
+    "inputs": []
+  },
+  "leads": {
+    "url": "http://localhost:3000/leads",
+    "title": "AI-Native Enterprise CRM",
+    "requestsCount": 16,
+    "requestsSummary": [
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/auth/me",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/auth/me",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/approvals/pending/count",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/leads",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/approvals/pending/count",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "url": "http://localhost:3000/api/v1/leads",
+        "status": 200
+      }
+    ],
+    "visibleText": "AI Enterprise CRM Agentic & Grounded Dashboard Leads Customers Pipeline Kanban Interactions Follow-ups Analytics & ML Knowledge RAG Agent Operations Approval Center 4 Sarah Administrator Admin CRM Core: Online ADK Multi-Agent & RAG: Ready Quick Actions & Search... K AI Assistant Role: Admin \ud83d\udcd1 Master-Detail Split View ML Model (scikit-learn) Leads Intelligence & Rapid Triage High-volume calling and inbox triage. Compact list on left, live profile on right with zero page reloads. Split View Data-Grid Create Lead All (4) Hot Warm Cold All Statuses New Contacted Qualified Unqualified Converted CSV Inbox Triage Queue (4) Click lead to inspect JB Jordan Bell ApexTech Innovations 90 Hot new ER Elena Rostova Global Capital Partners 75 Hot contacted MV Marcus Vance RetailFlow Logistics 48 Warm contacted CB Chloe Bennett Bennett Consulting 25 Cold new JB Jordan Bell Prospective Client at ApexTech Innovations New Contacted Qualified Unqualified Converted EMAIL jordan.bell@apextech.io PHONE +1-555-0144 INDUSTRY technology Dual Scoring Breakdown & Propensity Factors Rule-Based Rescore Composite Score 90 / 100 Conversion Tier 90 Hot IDENTIFIED SIGNAL CONTRIBUTORS: source: {\"delta\":25,\"reason\":\"High intent source (referral)\"} industry: {\"delta\":20,\"reason\":\"Target high-value vertical (technology)\"} corporate_email: {\"delta\":15,\"reason\":\"Corporate business domain\"} engagement: {\"delta\":10,\"reason\":\"1 prior interaction(s)\"} Rapid Activity Logger (No Page Reload) Call Meeting Email Note Log",
+    "buttons": [
+      {
+        "text": "Quick Actions & Search... K",
+        "disabled": false
+      },
+      {
+        "text": "Split View",
+        "disabled": false
+      },
+      {
+        "text": "Data-Grid",
+        "disabled": false
+      },
+      {
+        "text": "Create Lead",
+        "disabled": false
+      },
+      {
+        "text": "All (4)",
+        "disabled": false
+      },
+      {
+        "text": "Hot",
+        "disabled": false
+      },
+      {
+        "text": "Warm",
+        "disabled": false
+      },
+      {
+        "text": "Cold",
+        "disabled": false
+      },
+      {
+        "text": "CSV",
+        "disabled": false
+      },
+      {
+        "text": "Rescore",
+        "disabled": false
+      },
+      {
+        "text": "Call",
+        "disabled": false
+      },
+      {
+        "text": "Meeting",
+        "disabled": false
+      },
+      {
+        "text": "Email",
+        "disabled": false
+      },
+      {
+        "text": "Note",
+        "disabled": false
+      },
+      {
+        "text": "Log",
+        "disabled": true
+      }
+    ],
+    "links": [
+      {
+        "text": "Dashboard",
+        "href": "/dashboard"
+      },
+      {
+        "text": "Leads",
+        "href": "/leads"
+      },
+      {
+        "text": "Customers",
+        "href": "/customers"
+      },
+      {
+        "text": "Pipeline Kanban",
+        "href": "/pipeline"
+      },
+      {
+        "text": "Interactions",
+        "href": "/interactions"
+      },
+      {
+        "text": "Follow-ups",
+        "href": "/followups"
+      },
+      {
+        "text": "Analytics & ML",
+        "href": "/analytics"
+      },
+      {
+        "text": "Knowledge RAG",
+        "href": "/knowledge"
+      },
+      {
+        "text": "Agent Operations",
+        "href": "/agents"
+      },
+      {
+        "text": "Approval Center 4",
+        "href": "/approvals"
+      },
+      {
+        "text": "AI Assistant",
+        "href": "/assistant"
+      },
+      {
+        "text": "jordan.bell@apextech.io",
+        "href": "mailto:jordan.bell@apextech.io"
+      },
+      {
+        "text": "+1-555-0144",
+        "href": "tel:+1-555-0144"
+      }
+    ],
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "text",
+        "placeholder": "Search leads by name, email, company...",
+        "value": ""
+      },
+      {
+        "tag": "select",
+        "type": "select-one",
+        "placeholder": "",
+        "value": "all"
+      },
+      {
+        "tag": "select",
+        "type": "select-one",
+        "placeholder": "",
+        "value": "new"
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "placeholder": "Log call notes (e.g. Scheduled demo for next Tuesday, very interested in API)...",
+        "value": ""
+      }
+    ]
+  }
+}

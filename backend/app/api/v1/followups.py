@@ -1,4 +1,4 @@
-from typing import List
+from typing import List, Optional
 from fastapi import APIRouter, Depends, HTTPException, status, Query
 from sqlalchemy.orm import Session
 from app.db.session import get_db
@@ -15,11 +15,12 @@ router = APIRouter(prefix="/followups", tags=["Follow-ups"])
 @router.get("", response_model=List[FollowupResponse])
 def list_followups(
     pending_only: bool = Query(False),
+    customer_id: Optional[str] = Query(None),
     db: Session = Depends(get_db),
     current_user: User = Depends(get_current_user),
 ):
-    """Retrieve follow-up tasks, with optional filter for pending tasks."""
-    return followup_service.list_followups(db, current_user, pending_only=pending_only)
+    """Retrieve follow-up tasks, with optional filter for pending tasks or customer."""
+    return followup_service.list_followups(db, current_user, pending_only=pending_only, customer_id=customer_id)
 
 
 @router.post("", response_model=FollowupResponse, status_code=status.HTTP_201_CREATED)

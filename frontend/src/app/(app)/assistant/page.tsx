@@ -74,7 +74,7 @@ export default function AssistantPage() {
       const assistantMessage: ChatMessage = {
         id: runRes.id || `msg-${Date.now() + 1}`,
         sender: "assistant",
-        content: runRes.response || "Task processed successfully.",
+        content: runRes.response || runRes.output_result || "Task processed successfully.",
         tool_calls: runRes.tool_calls || [],
         proposed_approval_id: runRes.proposed_approval_id,
         created_at: new Date().toISOString(),

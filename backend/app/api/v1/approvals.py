@@ -27,6 +27,16 @@ def list_approvals(
     return approval_repo.get_multi(db)
 
 
+@router.get("/pending/count")
+def get_pending_count(
+    db: Session = Depends(get_db),
+    current_user: User = Depends(get_current_user),
+):
+    """Get total count of currently pending approval proposals."""
+    pending = approval_repo.get_pending(db)
+    return {"count": len(pending)}
+
+
 @router.get("/{id}", response_model=ApprovalResponse)
 def get_approval(
     id: str,

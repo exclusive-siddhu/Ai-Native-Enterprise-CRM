@@ -1,0 +1,160 @@
+{
+  "url": "http://localhost:3000/dashboard",
+  "title": "AI-Native Enterprise CRM",
+  "visibleText": "AI Enterprise CRM Agentic & Grounded Dashboard Leads Customers Pipeline Kanban Interactions Follow-ups Analytics & ML Knowledge RAG Agent Operations Approval Center 4 Sarah Administrator Admin CRM Core: Online ADK Multi-Agent & RAG: Ready Quick Actions & Search... K AI Assistant Role: Admin Bento Executive Grid Statistical Enterprise Command Center Real-time pipeline economics, ML churn radar, and strict human-in-the-loop governance Search / Actions Ctrl K Approvals (4) Pipeline Economics & Revenue Funnel Live opportunity stages & conversion health Statistical Total Pipeline $198,000 +14.8% vs last month Weighted Forecast $89,100 Probability adjusted Lead Conversion 0% 0 of 4 qualified Active MRR $0 3 active accounts Stage Velocity & Distribution Open Kanban Discovery 4 $45,000 Proposal 2 $35,000 Negotiation 2 $30,000 Closed Won 1 $15,000 Lost 0 $0 Weighted Revenue Trajectory Projection +22.4% projected Q4 Automated deal velocity tracking: Proposal stages closing 2.4 days faster Deep Analytics \u2192 ML Churn Radar RandomForest classifier (p > 0.50) ML Model (scikit-learn) 0 ALERT Accounts Requiring Intervention High churn propensity detected based on support ticket spikes & contract age. TOP MODEL RISK FACTORS Contract Tenure < 6 mos +32% Risk Open Urgent Tickets > 2 +18% Risk Portal Inactivity > 14 days +14% Risk Inspect High-Risk Accounts Human-in-the-Loop Gate Strict zero-direct-write safety policy Rule-Based Pending AI Actions 4 Autonomous agents cannot mutate DB records directly. Every high-stakes proposal enters this queue for human sign-off. Audit logging with cryptographic IDs Role-based execution approval gate One-click approve or reject with rationale Review & Authorize (4) Google ADK Autonomous Multi-Agent Hierarchy Coordinated specialist constellation 4 Specialists Active Coordinator Agent Root Routes intents, aggregates specialist analyses, drafts human approval payloads. Lead Intelligence Specialist Dual rule + ML propensity scoring, firmographic enrichment, qualification rules. Customer Health RandomForest + SHAP Predictive churn scoring, SHAP explainability factors, and sentiment monitoring. Knowledge Agent pgvector 768-dim Cosine similarity search, strict source citations, anti-injection prompt barrier. Connected to Supabase PostgreSQL + pgvector Open Assistant Quick Operations 1-click navigation & logging Leads Triage Master-detail & grid Deal Pipeline Kanban stage board 360\u00b0 Accounts 3-column profile Grounded RAG pgvector similarity Open Command Palette (Ctrl+K) Real-Time Audit Trail & Provenance Stream Every AI and human action is immutably timestamped Live Socket Active Approval Proposed Statistical {\"action_type\":\"create_followup\",\"requested_by_agent\":\"crm_coordinator\"} Nov 19, 09:47 AM Actor: agent Approval Proposed Statistical {\"action_type\":\"create_followup\",\"requested_by_agent\":\"crm_coordinator\"} Nov 18, 12:22 PM Actor: agent Approval Proposed Statistical {\"action_type\":\"create_followup\",\"requested_by_agent\":\"crm_coordinator\"} Nov 18, 12:12 PM Actor: agent Approval Proposed Statistical {\"action_type\":\"create_followup\",\"requested_by_agent\":\"crm_coordinator\"} Nov 18, 12:11 PM Actor: agent Followup Created Statistical {\"title\":\"Audit Review Call\",\"due_date\":\"2026-11-25\",\"created_by_type\":\"user\"} Nov 18, 12:01 PM Actor: user Opportunity Created Statistical {\"title\":\"Audit Expansion Deal\",\"stage\":\"discovery\",\"value\":50000} Nov 18, 12:00 PM Actor: user",
+  "buttons": [
+    {
+      "text": "Quick Actions & Search... K",
+      "disabled": false,
+      "role": "button",
+      "className": "flex items-center gap-2.5 px-3 py-1.5 text-xs text-slate-500 bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-slate-300 rounded-xl border border-slate-200 dark:border-slate-700 transition-all cursor-pointer shadow-xs"
+    },
+    {
+      "text": "Search / Actions Ctrl K",
+      "disabled": false,
+      "role": "button",
+      "className": "flex items-center gap-2 px-3 py-1.5 text-xs font-medium text-slate-600 dark:text-slate-300 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg shadow-sm hover:bg-slate-50 dark:hover:bg-slate-700/60 transition"
+    },
+    {
+      "text": "Approvals (4)",
+      "disabled": false,
+      "role": "button",
+      "className": "inline-flex items-center justify-center font-medium rounded-lg transition-colors focus:outline-none focus:ring-2 focus:ring-offset-1 disabled:opacity-50 disabled:cursor-not-allowed bg-blue-600 text-white hover:bg-blue-700 focus:ring-blue-500 text-xs px-2.5 py-1.5 gap-2 shadow-sm"
+    },
+    {
+      "text": "Inspect High-Risk Accounts",
+      "disabled": false,
+      "role": "button",
+      "className": "inline-flex items-center justify-center font-medium rounded-lg transition-colors focus:outline-none focus:ring-2 focus:ring-offset-1 disabled:opacity-50 disabled:cursor-not-allowed border focus:ring-blue-500 px-2.5 py-1.5 w-full text-xs text-red-700 dark:text-red-400 border-red-200 dark:border-red-800 hover:bg-red-50 dark:hover:bg-red-950/30 gap-1.5"
+    },
+    {
+      "text": "Review & Authorize (4)",
+      "disabled": false,
+      "role": "button",
+      "className": "inline-flex items-center justify-center font-medium rounded-lg transition-colors focus:outline-none focus:ring-2 focus:ring-offset-1 disabled:opacity-50 disabled:cursor-not-allowed bg-blue-600 text-white hover:bg-blue-700 focus:ring-blue-500 px-2.5 py-1.5 w-full text-xs gap-1.5 shadow-sm"
+    },
+    {
+      "text": "Open Assistant",
+      "disabled": false,
+      "role": "button",
+      "className": "inline-flex items-center justify-center font-medium rounded-lg transition-colors focus:outline-none focus:ring-2 focus:ring-offset-1 disabled:opacity-50 disabled:cursor-not-allowed hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800 px-2.5 py-1.5 text-xs text-blue-600 gap-1"
+    },
+    {
+      "text": "Leads Triage Master-detail & grid",
+      "disabled": false,
+      "role": "button",
+      "className": "w-full text-left p-3 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-blue-500 hover:bg-blue-50/30 dark:hover:bg-blue-950/20 transition group"
+    },
+    {
+      "text": "Deal Pipeline Kanban stage board",
+      "disabled": false,
+      "role": "button",
+      "className": "w-full text-left p-3 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-indigo-500 hover:bg-indigo-50/30 dark:hover:bg-indigo-950/20 transition group"
+    },
+    {
+      "text": "360\u00b0 Accounts 3-column profile",
+      "disabled": false,
+      "role": "button",
+      "className": "w-full text-left p-3 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-emerald-500 hover:bg-emerald-50/30 dark:hover:bg-emerald-950/20 transition group"
+    },
+    {
+      "text": "Grounded RAG pgvector similarity",
+      "disabled": false,
+      "role": "button",
+      "className": "w-full text-left p-3 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-amber-500 hover:bg-amber-50/30 dark:hover:bg-amber-950/20 transition group"
+    },
+    {
+      "text": "Open Command Palette (Ctrl+K)",
+      "disabled": false,
+      "role": "button",
+      "className": "w-full py-2 px-3 text-xs font-medium text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 rounded-lg flex items-center justify-center gap-2 transition"
+    }
+  ],
+  "links": [
+    {
+      "text": "Dashboard",
+      "href": "/dashboard"
+    },
+    {
+      "text": "Leads",
+      "href": "/leads"
+    },
+    {
+      "text": "Customers",
+      "href": "/customers"
+    },
+    {
+      "text": "Pipeline Kanban",
+      "href": "/pipeline"
+    },
+    {
+      "text": "Interactions",
+      "href": "/interactions"
+    },
+    {
+      "text": "Follow-ups",
+      "href": "/followups"
+    },
+    {
+      "text": "Analytics & ML",
+      "href": "/analytics"
+    },
+    {
+      "text": "Knowledge RAG",
+      "href": "/knowledge"
+    },
+    {
+      "text": "Agent Operations",
+      "href": "/agents"
+    },
+    {
+      "text": "Approval Center 4",
+      "href": "/approvals"
+    },
+    {
+      "text": "AI Assistant",
+      "href": "/assistant"
+    },
+    {
+      "text": "Approvals (4)",
+      "href": "/approvals"
+    },
+    {
+      "text": "Open Kanban",
+      "href": "/pipeline"
+    },
+    {
+      "text": "Deep Analytics \u2192",
+      "href": "/analytics"
+    },
+    {
+      "text": "Inspect High-Risk Accounts",
+      "href": "/customers"
+    },
+    {
+      "text": "Review & Authorize (4)",
+      "href": "/approvals"
+    },
+    {
+      "text": "Open Assistant",
+      "href": "/assistant"
+    },
+    {
+      "text": "Leads Triage Master-detail & grid",
+      "href": "/leads"
+    },
+    {
+      "text": "Deal Pipeline Kanban stage board",
+      "href": "/pipeline"
+    },
+    {
+      "text": "360\u00b0 Accounts 3-column profile",
+      "href": "/customers"
+    },
+    {
+      "text": "Grounded RAG pgvector similarity",
+      "href": "/knowledge"
+    }
+  ],
+  "inputs": []
+}

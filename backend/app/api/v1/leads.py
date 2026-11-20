@@ -75,6 +75,7 @@ def update_lead(
 
 
 @router.post("/{id}/recompute-score", response_model=LeadResponse)
+@router.post("/{id}/score", response_model=LeadResponse)
 def recompute_lead_score(
     id: str,
     db: Session = Depends(get_db),

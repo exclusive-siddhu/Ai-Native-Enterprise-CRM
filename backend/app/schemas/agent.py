@@ -37,6 +37,8 @@ class AgentRunResponse(BaseModel):
     agent_name: str
     input_prompt: str
     output_result: Optional[str] = None
+    response: Optional[str] = None
+    proposed_approval_id: Optional[str] = None
     status: AgentRunStatus
     trace_id: Optional[str] = None
     duration_ms: int
@@ -45,6 +47,12 @@ class AgentRunResponse(BaseModel):
 
     class Config:
         from_attributes = True
+
+
+class ChatRequest(BaseModel):
+    prompt: str
+    session_id: Optional[str] = None
+    agent_name: str = "crm_coordinator"
 
 
 class AgentSessionResponse(BaseModel):

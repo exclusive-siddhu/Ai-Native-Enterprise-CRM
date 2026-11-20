@@ -1,0 +1,111 @@
+{
+  "url": "http://localhost:3000/followups",
+  "title": "AI-Native Enterprise CRM",
+  "requestsCount": 15,
+  "apiRequests": [
+    {
+      "method": "GET",
+      "url": "http://localhost:3000/api/v1/auth/me",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://localhost:3000/api/v1/auth/me",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://localhost:3000/api/v1/approvals/pending/count",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://localhost:3000/api/v1/followups",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://localhost:3000/api/v1/approvals/pending/count",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://localhost:3000/api/v1/followups",
+      "status": 200
+    }
+  ],
+  "buttonsCount": 5,
+  "linksCount": 11,
+  "inputsCount": 0,
+  "visibleTextPreview": "AI Enterprise CRM Agentic & Grounded Dashboard Leads Customers Pipeline Kanban Interactions Follow-ups Analytics & ML Knowledge RAG Agent Operations Approval Center 4 Sarah Administrator Admin CRM Core: Online ADK Multi-Agent & RAG: Ready Quick Actions & Search... K AI Assistant Role: Admin Action T...",
+  "buttons": [
+    {
+      "text": "Quick Actions & Search... K",
+      "disabled": false
+    },
+    {
+      "text": "Add Follow-up",
+      "disabled": false
+    },
+    {
+      "text": "Pending (4)",
+      "disabled": false
+    },
+    {
+      "text": "Completed (0)",
+      "disabled": false
+    },
+    {
+      "text": "All Tasks (4)",
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Dashboard",
+      "href": "/dashboard"
+    },
+    {
+      "text": "Leads",
+      "href": "/leads"
+    },
+    {
+      "text": "Customers",
+      "href": "/customers"
+    },
+    {
+      "text": "Pipeline Kanban",
+      "href": "/pipeline"
+    },
+    {
+      "text": "Interactions",
+      "href": "/interactions"
+    },
+    {
+      "text": "Follow-ups",
+      "href": "/followups"
+    },
+    {
+      "text": "Analytics & ML",
+      "href": "/analytics"
+    },
+    {
+      "text": "Knowledge RAG",
+      "href": "/knowledge"
+    },
+    {
+      "text": "Agent Operations",
+      "href": "/agents"
+    },
+    {
+      "text": "Approval Center 4",
+      "href": "/approvals"
+    },
+    {
+      "text": "AI Assistant",
+      "href": "/assistant"
+    }
+  ],
+  "inputs": [],
+  "visibleText": "AI Enterprise CRM Agentic & Grounded Dashboard Leads Customers Pipeline Kanban Interactions Follow-ups Analytics & ML Knowledge RAG Agent Operations Approval Center 4 Sarah Administrator Admin CRM Core: Online ADK Multi-Agent & RAG: Ready Quick Actions & Search... K AI Assistant Role: Admin Action Tasks & Follow-ups Commitments, cadence follow-ups, and executed agent proposals Add Follow-up Pending (4) Completed (0) All Tasks (4) Audit Review Call Due: Nov 25, 2026 Pending AI Recommended Outreach: ApexTech Technical Architecture Q&A Autonomous proposal generated after lead score surpassed 80 threshold. Due: Nov 20, 2026 Pending Urgent account check-in with CloudNova VP Due: Nov 15, 2026 Pending Send finalized enterprise proposal to Jordan Bell Due: Nov 19, 2026 Pending"
+}

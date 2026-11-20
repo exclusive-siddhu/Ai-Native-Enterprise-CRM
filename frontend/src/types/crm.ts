@@ -50,7 +50,7 @@ export interface Customer {
   updated_at?: string | null;
 }
 
-export type OpportunityStage = "new" | "qualified" | "proposal" | "negotiation" | "closed_won" | "closed_lost";
+export type OpportunityStage = "discovery" | "new" | "qualified" | "proposal" | "negotiation" | "closed_won" | "closed_lost";
 
 export interface Opportunity {
   id: string;

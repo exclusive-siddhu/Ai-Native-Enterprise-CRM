@@ -6,7 +6,8 @@ import { cn } from "@/lib/utils";
 
 interface DialogProps {
   open: boolean;
-  onOpenChange: (open: boolean) => void;
+  onOpenChange?: (open: boolean) => void;
+  onClose?: () => void;
   title: string;
   description?: string;
   children: React.ReactNode;
@@ -16,14 +17,20 @@ interface DialogProps {
 export function Dialog({
   open,
   onOpenChange,
+  onClose,
   title,
   description,
   children,
   maxWidth = "md",
 }: DialogProps) {
+  const handleClose = () => {
+    if (onClose) onClose();
+    if (onOpenChange) onOpenChange(false);
+  };
+
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape") onOpenChange(false);
+      if (e.key === "Escape") handleClose();
     };
     if (open) {
       document.body.style.overflow = "hidden";
@@ -35,7 +42,7 @@ export function Dialog({
       document.body.style.overflow = "unset";
       window.removeEventListener("keydown", handleKeyDown);
     };
-  }, [open, onOpenChange]);
+  }, [open, onClose, onOpenChange]);
 
   if (!open) return null;
 
@@ -51,7 +58,7 @@ export function Dialog({
       {/* Backdrop */}
       <div
         className="fixed inset-0 bg-black/50 backdrop-blur-sm transition-opacity"
-        onClick={() => onOpenChange(false)}
+        onClick={handleClose}
       />
 
       {/* Modal Dialog */}
@@ -69,7 +76,7 @@ export function Dialog({
             )}
           </div>
           <button
-            onClick={() => onOpenChange(false)}
+            onClick={handleClose}
             className="rounded-lg p-1 text-slate-400 hover:bg-slate-100 hover:text-slate-600 dark:hover:bg-slate-800"
           >
             <X className="h-5 w-5" />

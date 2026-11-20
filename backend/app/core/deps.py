@@ -23,6 +23,13 @@ def get_current_user(
     if not token and auth_header and auth_header.startswith("Bearer "):
         token = auth_header.split(" ")[1]
 
+    # 3. Check internal X-Service-Token (e.g. MCP server)
+    service_token = request.headers.get("X-Service-Token")
+    if not token and service_token and service_token == settings.MCP_SERVICE_TOKEN:
+        system_admin = user_repo.get_by_email(db, "admin@crm.internal")
+        if system_admin:
+            return system_admin
+
     if not token:
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,
