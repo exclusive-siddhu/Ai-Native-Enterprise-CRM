@@ -1,0 +1,11 @@
+[     424ms] [ERROR] TypeError: Cannot read properties of undefined (reading 'substring')
+    at S (http://localhost:3000/_next/static/chunks/app/(app)/customers/page-269d9dbb6fedb0ea.js:1:6413)
+    at rE (http://localhost:3000/_next/static/chunks/fd9d1056-e070525407d48905.js:1:40341)
+    at l$ (http://localhost:3000/_next/static/chunks/fd9d1056-e070525407d48905.js:1:59316)
+    at iZ (http://localhost:3000/_next/static/chunks/fd9d1056-e070525407d48905.js:1:117923)
+    at ia (http://localhost:3000/_next/static/chunks/fd9d1056-e070525407d48905.js:1:95162)
+    at http://localhost:3000/_next/static/chunks/fd9d1056-e070525407d48905.js:1:94984
+    at il (http://localhost:3000/_next/static/chunks/fd9d1056-e070525407d48905.js:1:94991)
+    at oJ (http://localhost:3000/_next/static/chunks/fd9d1056-e070525407d48905.js:1:92347)
+    at oZ (http://localhost:3000/_next/static/chunks/fd9d1056-e070525407d48905.js:1:91766)
+    at MessagePort.M (http://localhost:3000/_next/static/chunks/117-0a4757f4cffd8b09.js:1:84770) @ http://localhost:3000/_next/static/chunks/117-0a4757f4cffd8b09.js:1

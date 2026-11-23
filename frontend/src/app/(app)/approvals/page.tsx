@@ -51,7 +51,7 @@ export default function ApprovalsPage() {
     fetchApprovals();
   }, []);
 
-  const canApprove = user && (user.role === "admin" || user.role === "sales_manager");
+  const canApprove = user && (user.role === "admin" || user.role === "manager" || user.role === "sales_manager");
 
   const handleApprove = async (approvalId: string) => {
     if (!canApprove) {
@@ -117,11 +117,11 @@ export default function ApprovalsPage() {
     <div className="space-y-6">
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-100 flex items-center gap-2">
+          <h1 className="text-2xl font-bold tracking-tight text-[#16181c] flex items-center gap-2">
             <ShieldCheck className="w-6 h-6 text-amber-600" />
             Human-in-the-Loop Approval Center
           </h1>
-          <p className="text-sm text-slate-500">
+          <p className="text-sm text-[#4a4f58]">
             Authoritative gate for proposed agent mutations: follow-ups, stage progressions, and emails
           </p>
         </div>
@@ -134,7 +134,7 @@ export default function ApprovalsPage() {
 
       {/* Role notice banner if sales rep */}
       {!canApprove && (
-        <div className="p-3 rounded-lg border border-amber-200 bg-amber-50/50 flex items-center gap-3 text-xs text-amber-800">
+        <div className="p-3 rounded-2xl crm-tile border border-amber-300 flex items-center gap-3 text-xs text-amber-900">
           <ShieldAlert className="w-4 h-4 text-amber-600 shrink-0" />
           <span>
             You are signed in as <strong>{user?.role.replace("_", " ")}</strong>. Reps can view pending requests; only Managers or Admins have execution authority.
@@ -178,10 +178,10 @@ export default function ApprovalsPage() {
         <CardContent className="p-0">
           {loading ? (
             <div className="p-16 text-center">
-              <div className="inline-block h-8 w-8 animate-spin rounded-full border-4 border-amber-600 border-t-transparent" />
+              <div className="inline-block h-8 w-8 animate-spin rounded-full border-4 border-[#1c1f24] border-t-transparent" />
             </div>
           ) : filteredApprovals.length === 0 ? (
-            <div className="p-12 text-center text-slate-400 text-xs italic">
+            <div className="p-12 text-center text-[#717885] text-xs italic">
               No approval requests match the current tab filter.
             </div>
           ) : (
@@ -200,18 +200,18 @@ export default function ApprovalsPage() {
                 {filteredApprovals.map((appr) => (
                   <TableRow key={appr.id}>
                     <TableCell>
-                      <span className="font-mono text-xs font-semibold text-slate-900 capitalize">
+                      <span className="font-mono text-xs font-semibold text-[#16181c] capitalize">
                         {appr.action_type.replace(/_/g, " ")}
                       </span>
                     </TableCell>
                     <TableCell>
-                      <div className="flex items-center gap-1.5 text-xs text-slate-700">
+                      <div className="flex items-center gap-1.5 text-xs text-[#16181c]">
                         <Bot className="w-3.5 h-3.5 text-blue-600" />
                         <span>{appr.requested_by_agent || "crm_coordinator"}</span>
                       </div>
                     </TableCell>
                     <TableCell>{getStatusBadge(appr.status)}</TableCell>
-                    <TableCell className="text-xs text-slate-400">
+                    <TableCell className="text-xs text-[#717885]">
                       {formatDateTime(appr.created_at)}
                     </TableCell>
                     <TableCell>
@@ -222,7 +222,7 @@ export default function ApprovalsPage() {
                           setSelectedApproval(appr);
                           setPayloadOpen(true);
                         }}
-                        className="text-xs text-slate-600 gap-1"
+                        className="text-xs text-[#4a4f58] gap-1"
                       >
                         <Code className="w-3.5 h-3.5" /> Inspect Payload
                       </Button>
@@ -247,13 +247,13 @@ export default function ApprovalsPage() {
                               setSelectedApproval(appr);
                               setRejectOpen(true);
                             }}
-                            className="text-xs gap-1 text-red-600 border-red-200 hover:bg-red-50"
+                            className="text-xs gap-1 text-[#b4412e] border-[#b4412e]/30 hover:bg-[#b4412e]/10"
                           >
                             <XCircle className="w-3.5 h-3.5" /> Reject
                           </Button>
                         </>
                       ) : (
-                        <span className="text-xs text-slate-400 italic font-mono">
+                        <span className="text-xs text-[#717885] italic font-mono">
                           {appr.status === "rejected"
                             ? `Reason: ${appr.rejection_reason || "Declined"}`
                             : `Executed at ${formatDateTime(appr.executed_at)}`}
@@ -277,7 +277,7 @@ export default function ApprovalsPage() {
         maxWidth="lg"
       >
         <div className="space-y-3 font-mono text-xs">
-          <div className="p-3 bg-slate-900 text-slate-100 rounded-lg overflow-x-auto max-h-72">
+          <div className="p-3 crm-tile rounded-2xl overflow-x-auto max-h-72 text-[#16181c]">
             <pre>{JSON.stringify(selectedApproval?.payload, null, 2)}</pre>
           </div>
           <div className="flex justify-end pt-2">
@@ -297,17 +297,17 @@ export default function ApprovalsPage() {
       >
         <form onSubmit={handleReject} className="space-y-4">
           <div className="space-y-1">
-            <label className="block text-xs font-medium text-slate-700">Rejection Reason</label>
+            <label className="block text-xs font-medium text-[#16181c]">Rejection Reason</label>
             <textarea
               required
               rows={3}
               value={rejectReason}
               onChange={(e) => setRejectReason(e.target.value)}
-              className="w-full text-xs p-2 rounded-md border border-slate-300 focus:outline-none focus:ring-1 focus:ring-red-500"
+              className="w-full text-xs p-2 rounded-xl crm-input"
               placeholder="e.g. Client requested no further outreach until Q2..."
             />
           </div>
-          <div className="flex justify-end gap-2 pt-2 border-t">
+          <div className="flex justify-end gap-2 pt-2 border-t border-[var(--crm-line)]">
             <Button type="button" variant="outline" onClick={() => setRejectOpen(false)}>
               Cancel
             </Button>

@@ -40,35 +40,35 @@ const STAGES: StageConfig[] = [
   {
     key: "discovery",
     label: "Discovery",
-    badgeColor: "bg-blue-100 text-blue-800 dark:bg-blue-900/60 dark:text-blue-300",
+    badgeColor: "bg-blue-50 text-blue-700 border border-blue-200",
     headerBorder: "border-t-blue-500",
     velocityBenchmarkDays: 7,
   },
   {
     key: "proposal",
     label: "Proposal",
-    badgeColor: "bg-indigo-100 text-indigo-800 dark:bg-indigo-900/60 dark:text-indigo-300",
+    badgeColor: "bg-indigo-50 text-indigo-700 border border-indigo-200",
     headerBorder: "border-t-indigo-500",
     velocityBenchmarkDays: 14,
   },
   {
     key: "negotiation",
     label: "Negotiation",
-    badgeColor: "bg-amber-100 text-amber-800 dark:bg-amber-900/60 dark:text-amber-300",
+    badgeColor: "bg-amber-50 text-amber-700 border border-amber-200",
     headerBorder: "border-t-amber-500",
     velocityBenchmarkDays: 10,
   },
   {
     key: "closed_won",
     label: "Closed Won",
-    badgeColor: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/60 dark:text-emerald-300",
+    badgeColor: "bg-emerald-50 text-emerald-700 border border-emerald-200",
     headerBorder: "border-t-emerald-500",
     velocityBenchmarkDays: 0,
   },
   {
     key: "closed_lost",
     label: "Closed Lost",
-    badgeColor: "bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300",
+    badgeColor: "bg-black/5 text-[#4a4f58] border border-black/10",
     headerBorder: "border-t-slate-400",
     velocityBenchmarkDays: 0,
   },
@@ -211,36 +211,36 @@ export default function PipelinePage() {
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
           <div className="flex items-center gap-2">
-            <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-indigo-100 text-indigo-700 dark:bg-indigo-900/40 dark:text-indigo-300">
+            <span className="crm-pill">
               <Kanban className="w-3.5 h-3.5" />
               Kanban Board UI
             </span>
             <SourceBadge source="statistical" />
           </div>
-          <h1 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-100 mt-1">
+          <h1 className="text-2xl font-bold tracking-tight text-[#16181c] mt-1">
             Sales Pipeline & Deal Velocity
           </h1>
-          <p className="text-xs text-slate-500">
+          <p className="text-xs text-[#4a4f58]">
             Drag cards across stages. Visual bottleneck alerts highlight stalled opportunities.
           </p>
         </div>
 
         {/* Global Pipeline Summary Strip */}
         <div className="flex items-center gap-3">
-          <div className="hidden sm:flex items-center gap-3 px-3 py-1.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-xs">
+          <div className="hidden sm:flex items-center gap-3 px-3 py-1.5 rounded-full crm-tile text-xs">
             <div>
-              <span className="text-slate-400">Total Deals:</span>{" "}
-              <strong className="text-slate-800 dark:text-slate-200">{opportunities.length}</strong>
+              <span className="text-[#717885]">Total Deals:</span>{" "}
+              <strong className="text-[#16181c]">{opportunities.length}</strong>
             </div>
-            <div className="h-4 w-px bg-slate-200 dark:bg-slate-800" />
+            <div className="h-4 w-px bg-[var(--crm-line)]" />
             <div>
-              <span className="text-slate-400">Pipe:</span>{" "}
-              <strong className="text-slate-900 dark:text-slate-100">{formatCurrency(totalPipeline)}</strong>
+              <span className="text-[#717885]">Pipe:</span>{" "}
+              <strong className="text-[#16181c]">{formatCurrency(totalPipeline)}</strong>
             </div>
-            <div className="h-4 w-px bg-slate-200 dark:bg-slate-800" />
+            <div className="h-4 w-px bg-[var(--crm-line)]" />
             <div>
-              <span className="text-slate-400">Weighted:</span>{" "}
-              <strong className="text-blue-600 dark:text-blue-400">{formatCurrency(totalWeighted)}</strong>
+              <span className="text-[#717885]">Weighted:</span>{" "}
+              <strong className="text-blue-700">{formatCurrency(totalWeighted)}</strong>
             </div>
           </div>
 
@@ -274,12 +274,12 @@ export default function PipelinePage() {
               key={stg.key}
               onDragOver={(e) => e.preventDefault()}
               onDrop={(e) => handleDrop(e, stg.key)}
-              className={`flex flex-col rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-900/50 p-3 min-h-[500px] transition-colors border-t-4 ${stg.headerBorder}`}
+              className={`flex flex-col rounded-3xl crm-glass p-3 min-h-[500px] transition-colors border-t-4 ${stg.headerBorder}`}
             >
               {/* Column Header */}
-              <div className="pb-3 border-b border-slate-200/80 dark:border-slate-800">
+              <div className="pb-3 border-b border-[var(--crm-line)]">
                 <div className="flex items-center justify-between">
-                  <span className="font-bold text-xs text-slate-800 dark:text-slate-200 uppercase tracking-wider">
+                  <span className="font-bold text-xs text-[#16181c] uppercase tracking-wider">
                     {stg.label}
                   </span>
                   <span className={`px-2 py-0.5 rounded-full text-[10px] font-bold ${stg.badgeColor}`}>
@@ -287,16 +287,16 @@ export default function PipelinePage() {
                   </span>
                 </div>
 
-                <div className="flex items-center justify-between text-xs font-semibold text-slate-900 dark:text-slate-100 mt-2">
+                <div className="flex items-center justify-between text-xs font-semibold text-[#16181c] mt-2">
                   <span>{formatCurrency(stageTotal)}</span>
-                  <span className="text-[10px] font-normal text-slate-400">
+                  <span className="text-[10px] font-normal text-[#717885]">
                     {totalPipeline > 0 ? Math.round((stageTotal / totalPipeline) * 100) : 0}% of pipe
                   </span>
                 </div>
 
                 {/* Bottleneck Alert Banner */}
                 {isBottleneck && (
-                  <div className="mt-2 p-1.5 rounded-lg bg-amber-500/10 border border-amber-300 dark:border-amber-900 text-[10px] text-amber-800 dark:text-amber-300 flex items-center gap-1">
+                  <div className="mt-2 p-1.5 rounded-lg bg-amber-500/10 border border-amber-300 text-[10px] text-amber-800 flex items-center gap-1">
                     <AlertTriangle className="w-3 h-3 text-amber-600 shrink-0" />
                     <span>
                       <strong>Bottleneck:</strong> {stagnantDeals.length} deals &gt; {stg.velocityBenchmarkDays}d in stage
@@ -308,7 +308,7 @@ export default function PipelinePage() {
               {/* Deal Cards Container */}
               <div className="flex-1 space-y-3 py-3 overflow-y-auto max-h-[580px]">
                 {stageDeals.length === 0 ? (
-                  <div className="h-28 rounded-xl border border-dashed border-slate-200 dark:border-slate-800 flex items-center justify-center text-xs text-slate-400 italic">
+                  <div className="h-28 rounded-2xl border border-dashed border-[var(--crm-line)] flex items-center justify-center text-xs text-[#717885] italic">
                     Drop deals here
                   </div>
                 ) : (
@@ -325,32 +325,32 @@ export default function PipelinePage() {
                           e.dataTransfer.setData("text/plain", opp.id);
                           setDraggedOppId(opp.id);
                         }}
-                        className={`group relative rounded-xl border p-3.5 bg-white dark:bg-slate-800/90 shadow-sm hover:shadow-md cursor-grab active:cursor-grabbing transition-all ${
+                        className={`group relative rounded-2xl crm-tile p-3.5 shadow-sm hover:shadow-md cursor-grab active:cursor-grabbing transition-all ${
                           isStagnant
-                            ? "border-amber-300 dark:border-amber-800/80 bg-amber-50/20"
-                            : "border-slate-200/90 dark:border-slate-700/80"
+                            ? "border-amber-400 bg-amber-500/10"
+                            : ""
                         }`}
                       >
                         {/* Drag Handle & Title */}
                         <div className="flex items-start justify-between gap-2">
-                          <h4 className="text-xs font-bold text-slate-900 dark:text-slate-100 line-clamp-2 leading-snug">
+                          <h4 className="text-xs font-bold text-[#16181c] line-clamp-2 leading-snug">
                             {opp.title}
                           </h4>
-                          <GripVertical className="w-3.5 h-3.5 text-slate-300 group-hover:text-slate-500 shrink-0 cursor-grab" />
+                          <GripVertical className="w-3.5 h-3.5 text-[#717885] group-hover:text-[#16181c] shrink-0 cursor-grab" />
                         </div>
 
                         {/* Deal Value & Probability */}
                         <div className="flex items-center justify-between mt-2.5">
-                          <span className="text-sm font-extrabold text-slate-900 dark:text-slate-100">
+                          <span className="text-sm font-extrabold text-[#16181c]">
                             {formatCurrency(opp.value || 0)}
                           </span>
-                          <span className="text-[10px] font-mono px-1.5 py-0.5 rounded bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300 font-bold">
+                          <span className="text-[10px] font-mono px-1.5 py-0.5 rounded-full bg-blue-50 text-blue-700 border border-blue-200 font-bold">
                             {opp.probability}% win
                           </span>
                         </div>
 
                         {/* Probability Progress Bar */}
-                        <div className="w-full bg-slate-100 dark:bg-slate-700 h-1.5 rounded-full overflow-hidden mt-2">
+                        <div className="w-full bg-black/5 h-1.5 rounded-full overflow-hidden mt-2">
                           <div
                             className="h-full bg-blue-600 rounded-full"
                             style={{ width: `${opp.probability}%` }}
@@ -358,10 +358,10 @@ export default function PipelinePage() {
                         </div>
 
                         {/* Metadata Footer: Age & Expected Close */}
-                        <div className="flex items-center justify-between text-[10px] text-slate-400 mt-3 pt-2 border-t border-slate-100 dark:border-slate-700/60">
+                        <div className="flex items-center justify-between text-[10px] text-[#717885] mt-3 pt-2 border-t border-[var(--crm-line)]">
                           <span
                             className={`flex items-center gap-1 ${
-                              isStagnant ? "text-amber-600 font-semibold" : ""
+                              isStagnant ? "text-amber-700 font-semibold" : ""
                             }`}
                             title={`Created ${formatDate(opp.created_at)}`}
                           >
@@ -373,8 +373,8 @@ export default function PipelinePage() {
                             <span
                               className={`px-1.5 py-0.2 rounded text-[10px] font-medium ${
                                 closeStatus.urgent
-                                  ? "bg-red-100 text-red-700 dark:bg-red-950/60 dark:text-red-300"
-                                  : "text-slate-500"
+                                  ? "bg-red-50 text-red-700 border border-red-200"
+                                  : "text-[#717885]"
                               }`}
                             >
                               {closeStatus.label}
@@ -383,11 +383,11 @@ export default function PipelinePage() {
                         </div>
 
                         {/* Quick Action Controls (Left / Right Arrow) */}
-                        <div className="opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-between mt-2 pt-2 border-t border-slate-100 dark:border-slate-700/60 text-[10px]">
+                        <div className="opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-between mt-2 pt-2 border-t border-[var(--crm-line)] text-[10px]">
                           {stgIdx > 0 ? (
                             <button
                               onClick={() => handleStageChange(opp.id, STAGES[stgIdx - 1].key)}
-                              className="px-2 py-0.5 rounded bg-slate-100 hover:bg-slate-200 dark:bg-slate-700 dark:hover:bg-slate-600 text-slate-600 dark:text-slate-300 flex items-center gap-1"
+                              className="px-2 py-0.5 rounded-full bg-black/5 hover:bg-black/10 text-[#4a4f58] flex items-center gap-1"
                               title={`Move back to ${STAGES[stgIdx - 1].label}`}
                             >
                               <ArrowLeft className="w-2.5 h-2.5" /> Back
@@ -397,7 +397,7 @@ export default function PipelinePage() {
                           {stgIdx < STAGES.length - 1 && (
                             <button
                               onClick={() => handleStageChange(opp.id, STAGES[stgIdx + 1].key)}
-                              className="px-2 py-0.5 rounded bg-blue-50 hover:bg-blue-100 dark:bg-blue-900/40 dark:hover:bg-blue-900/70 text-blue-700 dark:text-blue-300 font-medium flex items-center gap-1"
+                              className="px-2 py-0.5 rounded-full bg-blue-50 hover:bg-blue-100 text-blue-700 border border-blue-200 font-medium flex items-center gap-1"
                               title={`Advance to ${STAGES[stgIdx + 1].label}`}
                             >
                               Advance <ArrowRight className="w-2.5 h-2.5" />
@@ -411,15 +411,15 @@ export default function PipelinePage() {
               </div>
 
               {/* Bottom Quick-Add Section */}
-              <div className="mt-2 pt-2 border-t border-slate-200/80 dark:border-slate-800">
+              <div className="mt-2 pt-2 border-t border-[var(--crm-line)]">
                 {activeInlineStage === stg.key ? (
-                  <div className="space-y-2 p-2 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700">
+                  <div className="space-y-2 p-2 crm-tile">
                     <input
                       type="text"
                       placeholder="Deal Title (e.g. Enterprise License)..."
                       value={inlineTitle}
                       onChange={(e) => setInlineTitle(e.target.value)}
-                      className="w-full text-xs px-2.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:ring-1 focus:ring-blue-500"
+                      className="w-full text-xs px-2.5 py-1.5 crm-input"
                       autoFocus
                     />
                     <div className="flex items-center gap-2">
@@ -428,7 +428,7 @@ export default function PipelinePage() {
                         placeholder="Value $"
                         value={inlineValue}
                         onChange={(e) => setInlineValue(Number(e.target.value))}
-                        className="w-24 text-xs px-2 py-1 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900"
+                        className="w-24 text-xs px-2 py-1 crm-input"
                       />
                       <Button
                         size="sm"
@@ -439,7 +439,7 @@ export default function PipelinePage() {
                       </Button>
                       <button
                         onClick={() => setActiveInlineStage(null)}
-                        className="text-xs text-slate-400 hover:text-slate-600 px-2"
+                        className="text-xs text-[#717885] hover:text-[#16181c] px-2"
                       >
                         Cancel
                       </button>
@@ -452,7 +452,7 @@ export default function PipelinePage() {
                       setInlineTitle("");
                       setInlineValue(25000);
                     }}
-                    className="w-full py-1.5 text-xs text-slate-500 hover:text-blue-600 hover:bg-white dark:hover:bg-slate-800 rounded-lg flex items-center justify-center gap-1 transition"
+                    className="w-full py-1.5 text-xs text-[#4a4f58] hover:text-[#16181c] hover:bg-white/60 rounded-lg flex items-center justify-center gap-1 transition"
                   >
                     <Plus className="w-3.5 h-3.5" /> Add deal
                   </button>
@@ -471,7 +471,7 @@ export default function PipelinePage() {
       >
         <form onSubmit={handleCreate} className="space-y-4">
           <div>
-            <label className="text-xs font-semibold text-slate-700 dark:text-slate-300">
+            <label className="text-xs font-semibold text-[#16181c]">
               Deal Title *
             </label>
             <Input
@@ -484,7 +484,7 @@ export default function PipelinePage() {
 
           <div className="grid grid-cols-2 gap-3">
             <div>
-              <label className="text-xs font-semibold text-slate-700 dark:text-slate-300">
+              <label className="text-xs font-semibold text-[#16181c]">
                 Deal Value ($) *
               </label>
               <Input
@@ -496,7 +496,7 @@ export default function PipelinePage() {
               />
             </div>
             <div>
-              <label className="text-xs font-semibold text-slate-700 dark:text-slate-300">
+              <label className="text-xs font-semibold text-[#16181c]">
                 Win Probability (%)
               </label>
               <Input
@@ -513,7 +513,7 @@ export default function PipelinePage() {
 
           <div className="grid grid-cols-2 gap-3">
             <div>
-              <label className="text-xs font-semibold text-slate-700 dark:text-slate-300">Stage</label>
+              <label className="text-xs font-semibold text-[#16181c]">Stage</label>
               <Select
                 value={formData.stage}
                 onChange={(e) =>
@@ -528,7 +528,7 @@ export default function PipelinePage() {
               </Select>
             </div>
             <div>
-              <label className="text-xs font-semibold text-slate-700 dark:text-slate-300">
+              <label className="text-xs font-semibold text-[#16181c]">
                 Expected Close Date
               </label>
               <Input
@@ -541,7 +541,7 @@ export default function PipelinePage() {
             </div>
           </div>
 
-          <div className="flex justify-end gap-2 pt-4 border-t border-slate-100 dark:border-slate-800">
+          <div className="flex justify-end gap-2 pt-4 border-t border-[var(--crm-line)]">
             <Button
               type="button"
               variant="outline"

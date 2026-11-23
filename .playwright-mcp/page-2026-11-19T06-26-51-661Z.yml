@@ -1,0 +1,70 @@
+- generic [ref=f16e3]:
+  - generic [ref=f16e4]:
+    - generic [ref=f16e5]:
+      - generic [ref=f16e6]: AI
+      - generic [ref=f16e7]:
+        - generic [ref=f16e8]:
+          - heading "AI-Native Enterprise CRM" [level=1] [ref=f16e9]
+          - generic [ref=f16e10]: v1.0.0 · Supabase
+        - paragraph [ref=f16e11]: Google ADK Multi-Agent Orchestration · pgvector RAG · SHAP Explainability
+    - generic [ref=f16e12]: Systems Operational
+  - generic [ref=f16e15]:
+    - generic [ref=f16e16]:
+      - generic [ref=f16e17]:
+        - generic [ref=f16e18]: Next-Generation Enterprise Architecture
+        - heading "Autonomous Agents with Deterministic Governance" [level=2] [ref=f16e21]
+        - paragraph [ref=f16e22]: "Experience an AI CRM built from first principles: specialized Google ADK agents, transparent rule + ML propensity scoring, and a mandatory human approval barrier for high-stakes decisions."
+      - generic [ref=f16e23]:
+        - generic [ref=f16e24]:
+          - generic [ref=f16e25]: ADK Multi-Agent Team
+          - paragraph [ref=f16e30]: Coordinator, Lead Intelligence, Customer Health, and RAG specialists orchestrating customer lifecycles.
+        - generic [ref=f16e31]:
+          - generic [ref=f16e32]: ML Propensity & SHAP
+          - paragraph [ref=f16e44]: Transparent feature weights explain every churn probability and lead score with zero black-box mystery.
+        - generic [ref=f16e45]:
+          - generic [ref=f16e46]: Zero Direct-Write Gate
+          - paragraph [ref=f16e51]: Strict human-in-the-loop gatekeeper. Agents draft actions; authorized managers review and approve.
+        - generic [ref=f16e52]:
+          - generic [ref=f16e53]: Grounded pgvector RAG
+          - paragraph [ref=f16e59]: 768-dim embeddings in Supabase PostgreSQL deliver 100% cited answers without hallucination.
+      - generic [ref=f16e60]:
+        - generic [ref=f16e61]: Live on Supabase Pooler (Port 5432)
+        - generic [ref=f16e65]: FastAPI · Next.js 14
+    - generic [ref=f16e66]:
+      - generic [ref=f16e67]:
+        - generic [ref=f16e69]:
+          - heading "Sign In to Workspace" [level=3] [ref=f16e70]
+          - paragraph [ref=f16e71]: Enter credentials or choose a pre-seeded demo role
+        - generic [ref=f16e76]:
+          - generic [ref=f16e77]:
+            - generic [ref=f16e78]: Corporate Email
+            - textbox "name@crm.internal" [ref=f16e79]
+          - generic [ref=f16e80]:
+            - generic [ref=f16e81]: Password
+            - textbox "••••••••••••" [ref=f16e82]
+          - button "Authenticate & Enter Workspace" [ref=f16e83] [cursor=pointer]
+      - generic [ref=f16e87]:
+        - paragraph [ref=f16e88]: "1-Click Pre-Seeded Roles:"
+        - generic [ref=f16e91]:
+          - button [ref=f16e92] [cursor=pointer]:
+            - paragraph [ref=f16e93]: Admin
+            - paragraph [ref=f16e94]: Full System
+          - button [ref=f16e95] [cursor=pointer]:
+            - paragraph [ref=f16e96]: Manager
+            - paragraph [ref=f16e97]: Approvals
+          - button [ref=f16e98] [cursor=pointer]:
+            - paragraph [ref=f16e99]: Sales Rep
+            - paragraph [ref=f16e100]: Pipeline
+    - generic [ref=f16e102]:
+      - generic [ref=f16e103]:
+        - paragraph [ref=f16e104]: 100% Citation Grounding
+        - paragraph [ref=f16e105]: Strict chunk verification & anti-injection
+      - generic [ref=f16e106]:
+        - paragraph [ref=f16e107]: Zero Direct DB Writes
+        - paragraph [ref=f16e108]: Autonomous actions require human sign-off
+      - generic [ref=f16e109]:
+        - paragraph [ref=f16e110]: RandomForest + SHAP
+        - paragraph [ref=f16e111]: Explainable churn risk factor analysis
+      - generic [ref=f16e112]:
+        - paragraph [ref=f16e113]: Enterprise PostgreSQL
+        - paragraph [ref=f16e114]: Multi-tenant RLS & immutable audit logs

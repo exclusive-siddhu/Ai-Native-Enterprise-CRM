@@ -13,7 +13,7 @@ export function Table({ className, children, ...props }: React.HTMLAttributes<HT
 
 export function TableHeader({ className, children, ...props }: React.HTMLAttributes<HTMLTableSectionElement>) {
   return (
-    <thead className={cn("[&_tr]:border-b border-slate-200 dark:border-slate-800", className)} {...props}>
+    <thead className={cn("[&_tr]:border-b border-black/10 bg-white/50 text-slate-600", className)} {...props}>
       {children}
     </thead>
   );
@@ -21,7 +21,7 @@ export function TableHeader({ className, children, ...props }: React.HTMLAttribu
 
 export function TableBody({ className, children, ...props }: React.HTMLAttributes<HTMLTableSectionElement>) {
   return (
-    <tbody className={cn("[&_tr:last-child]:border-0", className)} {...props}>
+    <tbody className={cn("[&_tr:last-child]:border-0 divide-y divide-black/5", className)} {...props}>
       {children}
     </tbody>
   );
@@ -31,7 +31,7 @@ export function TableRow({ className, children, ...props }: React.HTMLAttributes
   return (
     <tr
       className={cn(
-        "border-b border-slate-100 transition-colors hover:bg-slate-50/50 data-[state=selected]:bg-slate-100 dark:border-slate-800 dark:hover:bg-slate-800/50",
+        "border-b border-black/5 transition-colors hover:bg-white/60 data-[state=selected]:bg-white/80",
         className
       )}
       {...props}
@@ -45,7 +45,7 @@ export function TableHead({ className, children, ...props }: React.ThHTMLAttribu
   return (
     <th
       className={cn(
-        "h-10 px-4 text-left align-middle font-medium text-slate-500 dark:text-slate-400 [&:has([role=checkbox])]:pr-0",
+        "h-10 px-4 text-left align-middle font-medium text-slate-600 [&:has([role=checkbox])]:pr-0",
         className
       )}
       {...props}
@@ -58,10 +58,21 @@ export function TableHead({ className, children, ...props }: React.ThHTMLAttribu
 export function TableCell({ className, children, ...props }: React.TdHTMLAttributes<HTMLTableCellElement>) {
   return (
     <td
-      className={cn("p-4 align-middle [&:has([role=checkbox])]:pr-0", className)}
+      className={cn("p-4 align-middle [&:has([role=checkbox])]:pr-0 text-slate-700", className)}
       {...props}
     >
       {children}
     </td>
+  );
+}
+
+export function TableCaption({ className, children, ...props }: React.HTMLAttributes<HTMLTableCaptionElement>) {
+  return (
+    <caption
+      className={cn("mt-4 text-xs text-slate-500", className)}
+      {...props}
+    >
+      {children}
+    </caption>
   );
 }

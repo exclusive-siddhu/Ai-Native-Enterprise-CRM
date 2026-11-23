@@ -1,0 +1,13 @@
+[  432959ms] [ERROR] Access to fetch at 'http://localhost:8000/api/v1/followups?customer_id=7ba85523-e756-4304-9cf6-33d7835c5b0e' from origin 'http://localhost:3000' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://localhost:3000/customers:1
+[  432959ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/followups?customer_id=7ba85523-e756-4304-9cf6-33d7835c5b0e:1
+[  556800ms] [ERROR] Access to fetch at 'http://localhost:8000/api/v1/followups?customer_id=7ba85523-e756-4304-9cf6-33d7835c5b0e' from origin 'http://localhost:3000' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://localhost:3000/customers:1
+[  556800ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/followups?customer_id=7ba85523-e756-4304-9cf6-33d7835c5b0e:1
+[ 2015972ms] [ERROR] Access to fetch at 'http://localhost:8000/api/v1/followups?customer_id=7ba85523-e756-4304-9cf6-33d7835c5b0e' from origin 'http://localhost:3000' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://localhost:3000/customers:1
+[ 2015972ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/followups?customer_id=7ba85523-e756-4304-9cf6-33d7835c5b0e:1
+[ 2028772ms] [ERROR] Access to fetch at 'http://localhost:8000/api/v1/followups?customer_id=7ba85523-e756-4304-9cf6-33d7835c5b0e' from origin 'http://localhost:3000' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://localhost:3000/customers:1
+[ 2028772ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/followups?customer_id=7ba85523-e756-4304-9cf6-33d7835c5b0e:1
+[ 2031882ms] [ERROR] Access to fetch at 'http://localhost:8000/api/v1/followups?customer_id=7ba85523-e756-4304-9cf6-33d7835c5b0e' from origin 'http://localhost:3000' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ http://localhost:3000/customers:1
+[ 2031883ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:8000/api/v1/followups?customer_id=7ba85523-e756-4304-9cf6-33d7835c5b0e:1
+[ 2062072ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:8000/api/v1/agents/chat:1
+[ 2076289ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:8000/api/v1/agents/chat:1
+[ 3845619ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:8000/api/v1/agents/chat:1

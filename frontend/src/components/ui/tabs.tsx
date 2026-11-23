@@ -48,7 +48,7 @@ export function TabsList({
   return (
     <div
       className={cn(
-        "inline-flex h-9 items-center justify-center rounded-lg bg-slate-100 p-1 text-slate-500 dark:bg-slate-800 dark:text-slate-400",
+        "inline-flex h-9 items-center justify-center rounded-full bg-white/50 border border-black/10 p-1 text-slate-600",
         className
       )}
     >
@@ -76,10 +76,10 @@ export function TabsTrigger({
       type="button"
       onClick={() => context.setActiveTab(value)}
       className={cn(
-        "inline-flex items-center justify-center whitespace-nowrap rounded-md px-3 py-1 text-xs font-medium ring-offset-white transition-all focus-visible:outline-none disabled:pointer-events-none disabled:opacity-50",
+        "inline-flex items-center justify-center whitespace-nowrap rounded-full px-3 py-1 text-xs font-medium transition-all focus-visible:outline-none disabled:pointer-events-none disabled:opacity-50",
         isActive
-          ? "bg-white text-slate-950 shadow-sm dark:bg-slate-950 dark:text-slate-50"
-          : "hover:text-slate-900 dark:hover:text-slate-100",
+          ? "bg-[#1c1f24] text-white shadow-sm"
+          : "text-slate-600 hover:bg-white/70 hover:text-[#16181c]",
         className
       )}
     >

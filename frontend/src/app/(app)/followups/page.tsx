@@ -86,10 +86,10 @@ export default function FollowupsPage() {
     <div className="space-y-6">
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-100">
+          <h1 className="text-2xl font-bold tracking-tight text-[#16181c]">
             Action Tasks & Follow-ups
           </h1>
-          <p className="text-sm text-slate-500">
+          <p className="text-sm text-[#4a4f58]">
             Commitments, cadence follow-ups, and executed agent proposals
           </p>
         </div>
@@ -131,10 +131,10 @@ export default function FollowupsPage() {
 
       {loading ? (
         <div className="p-16 text-center">
-          <div className="inline-block h-8 w-8 animate-spin rounded-full border-4 border-blue-600 border-t-transparent" />
+          <div className="inline-block h-8 w-8 animate-spin rounded-full border-4 border-[#1c1f24] border-t-transparent" />
         </div>
       ) : filtered.length === 0 ? (
-        <Card className="p-12 text-center text-slate-500">
+        <Card className="p-12 text-center text-[#717885]">
           No follow-ups matching this filter.
         </Card>
       ) : (
@@ -145,7 +145,7 @@ export default function FollowupsPage() {
               <Card
                 key={fup.id}
                 className={`p-4 transition-all ${
-                  isCompleted ? "opacity-60 bg-slate-50/50" : "hover:border-slate-300"
+                  isCompleted ? "opacity-60 bg-white/40" : "hover:border-black/20"
                 }`}
               >
                 <div className="flex items-start justify-between gap-4">
@@ -154,8 +154,8 @@ export default function FollowupsPage() {
                       onClick={() => handleToggleComplete(fup)}
                       className={`mt-0.5 rounded-full p-1 transition-colors ${
                         isCompleted
-                          ? "text-emerald-600 bg-emerald-50 hover:bg-emerald-100"
-                          : "text-slate-300 hover:text-emerald-600 hover:bg-slate-100"
+                          ? "text-emerald-700 bg-emerald-50 hover:bg-emerald-100"
+                          : "text-[#717885] hover:text-emerald-700 hover:bg-black/5"
                       }`}
                       title={isCompleted ? "Mark pending" : "Mark completed"}
                     >
@@ -164,20 +164,20 @@ export default function FollowupsPage() {
                     <div>
                       <h4
                         className={`text-sm font-semibold ${
-                          isCompleted ? "line-through text-slate-500" : "text-slate-900"
+                          isCompleted ? "line-through text-[#717885]" : "text-[#16181c]"
                         }`}
                       >
                         {fup.title}
                       </h4>
                       {fup.description && (
-                        <p className="text-xs text-slate-600 mt-1">{fup.description}</p>
+                        <p className="text-xs text-[#4a4f58] mt-1">{fup.description}</p>
                       )}
-                      <div className="flex items-center gap-3 mt-2 text-[11px] text-slate-400">
+                      <div className="flex items-center gap-3 mt-2 text-[11px] text-[#717885]">
                         <span className="flex items-center gap-1">
                           <Calendar className="w-3 h-3" /> Due: {formatDate(fup.due_date)}
                         </span>
                         {fup.completed_at && (
-                          <span className="text-emerald-600 font-medium">
+                          <span className="text-emerald-700 font-medium">
                             Completed on {formatDate(fup.completed_at)}
                           </span>
                         )}
@@ -206,12 +206,12 @@ export default function FollowupsPage() {
             placeholder="e.g. Follow up with VP of Engineering on technical validation"
           />
           <div className="space-y-1">
-            <label className="block text-xs font-medium text-slate-700">Description / Context</label>
+            <label className="block text-xs font-medium text-[#16181c]">Description / Context</label>
             <textarea
               rows={3}
               value={formData.description}
               onChange={(e) => setFormData({ ...formData, description: e.target.value })}
-              className="w-full text-xs p-2 rounded-md border border-slate-300 focus:outline-none focus:ring-1 focus:ring-blue-500"
+              className="w-full text-xs p-2 rounded-xl crm-input"
               placeholder="Context notes..."
             />
           </div>
@@ -222,7 +222,7 @@ export default function FollowupsPage() {
             value={formData.due_date}
             onChange={(e) => setFormData({ ...formData, due_date: e.target.value })}
           />
-          <div className="flex justify-end gap-2 pt-3 border-t">
+          <div className="flex justify-end gap-2 pt-3 border-t border-[var(--crm-line)]">
             <Button type="button" variant="outline" onClick={() => setCreateOpen(false)}>
               Cancel
             </Button>

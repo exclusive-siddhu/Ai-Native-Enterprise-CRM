@@ -1,0 +1,74 @@
+- generic [ref=f47e1]:
+  - generic [ref=f47e2]:
+    - complementary [ref=f47e7]:
+      - generic [ref=f47e8]:
+        - generic [ref=f47e9]: AI
+        - generic [ref=f47e10]:
+          - heading "Enterprise CRM" [level=1] [ref=f47e11]
+          - text: Agentic & Grounded
+      - navigation [ref=f47e12]:
+        - link "Dashboard" [ref=f47e13] [cursor=pointer]:
+          - /url: /dashboard
+        - link "Leads" [ref=f47e21] [cursor=pointer]:
+          - /url: /leads
+        - link "Customers" [ref=f47e27] [cursor=pointer]:
+          - /url: /customers
+        - link "Pipeline Kanban" [ref=f47e34] [cursor=pointer]:
+          - /url: /pipeline
+        - link "Interactions" [ref=f47e38] [cursor=pointer]:
+          - /url: /interactions
+        - link "Follow-ups" [ref=f47e43] [cursor=pointer]:
+          - /url: /followups
+        - link "Analytics & ML" [ref=f47e49] [cursor=pointer]:
+          - /url: /analytics
+        - link "Knowledge RAG" [ref=f47e54] [cursor=pointer]:
+          - /url: /knowledge
+        - link "Agent Operations" [ref=f47e59] [cursor=pointer]:
+          - /url: /agents
+        - link "Approval Center 7" [ref=f47e65] [cursor=pointer]:
+          - /url: /approvals
+          - generic [ref=f47e66]: Approval Center
+          - generic [ref=f47e71]: "7"
+      - generic [ref=f47e73]:
+        - generic [ref=f47e74]:
+          - paragraph [ref=f47e75]: Sarah Administrator
+          - paragraph [ref=f47e76]: admin
+        - button "Sign Out" [ref=f47e77] [cursor=pointer]
+    - generic [ref=f47e81]:
+      - banner [ref=f47e82]:
+        - generic [ref=f47e83]:
+          - generic [ref=f47e84]: "CRM Core: Online"
+          - generic [ref=f47e86]: "ADK Multi-Agent & RAG: Ready"
+        - generic [ref=f47e89]:
+          - button "Quick Actions & Search... K" [ref=f47e90] [cursor=pointer]:
+            - generic [ref=f47e94]: Quick Actions & Search...
+            - generic [ref=f47e95]: K
+          - link "AI Assistant" [active] [ref=f47e98] [cursor=pointer]:
+            - /url: /assistant
+          - generic [ref=f47e103]:
+            - text: "Role:"
+            - strong [ref=f47e106]: admin
+      - main [ref=f47e223]:
+        - generic [ref=f47e627]:
+          - generic [ref=f47e628]:
+            - generic [ref=f47e629]:
+              - heading "CRM AI Assistant & Coordinator" [level=1] [ref=f47e630]
+              - paragraph [ref=f47e634]: Natural language interface to specialist tools and human-in-the-loop workflows
+            - generic [ref=f47e635]:
+              - 'generic "AI/ML Provenance: Generated via LLM (Gemini 2.5)" [ref=f47e636]': LLM (Gemini 2.5)
+              - link [ref=f47e648] [cursor=pointer]:
+                - /url: /agents
+                - button "Agent Ops" [ref=f47e649]
+          - generic [ref=f47e653]:
+            - generic [ref=f47e660]:
+              - paragraph [ref=f47e662]: Hello! I am your Enterprise CRM Coordinator. I orchestrate our specialist agents (Lead Intelligence, Customer Intelligence, Sales Intelligence, and Grounded Knowledge RAG). How can I assist with your pipeline today?
+              - generic [ref=f47e663]: Nov 20, 01:21 PM
+            - generic [ref=f47e664]:
+              - button "Analyze and prioritize our open leads" [ref=f47e665] [cursor=pointer]
+              - button "Identify enterprise customers at churn risk" [ref=f47e666] [cursor=pointer]
+              - button "Summarize delayed deals in the pipeline" [ref=f47e667] [cursor=pointer]
+              - button "What is the enterprise support SLA guarantee?" [ref=f47e668] [cursor=pointer]
+            - generic [ref=f47e670]:
+              - 'textbox "Ask coordinator: e.g. Schedule a follow-up for Acme Corp next Monday..." [ref=f47e671]'
+              - button [disabled] [ref=f47e672]
+  - alert [ref=f47e6]

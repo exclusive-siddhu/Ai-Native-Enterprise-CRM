@@ -295,20 +295,20 @@ export default function LeadsPage() {
   const getScoreBadge = (score: number) => {
     if (score >= 70) {
       return (
-        <span className="inline-flex items-center gap-1 font-bold text-xs text-red-700 bg-red-100 dark:bg-red-950/60 dark:text-red-300 px-2 py-0.5 rounded-full">
+        <span className="crm-pill font-bold text-xs text-[#b4412e] bg-rose-50/90 border border-rose-200/70">
           <Flame className="w-3 h-3 text-red-600 fill-red-500" /> {score.toFixed(0)} Hot
         </span>
       );
     }
     if (score >= 40) {
       return (
-        <span className="inline-flex items-center gap-1 font-semibold text-xs text-amber-700 bg-amber-100 dark:bg-amber-950/60 dark:text-amber-300 px-2 py-0.5 rounded-full">
+        <span className="crm-pill font-semibold text-xs text-[#9a6a00] bg-amber-50/90 border border-amber-200/70">
           <Zap className="w-3 h-3 text-amber-600" /> {score.toFixed(0)} Warm
         </span>
       );
     }
     return (
-      <span className="inline-flex items-center gap-1 text-xs text-blue-700 bg-blue-100 dark:bg-blue-950/60 dark:text-blue-300 px-2 py-0.5 rounded-full">
+      <span className="crm-pill text-xs text-[#3b5a8c] bg-blue-50/90 border border-blue-200/70">
         <Snowflake className="w-3 h-3 text-blue-600" /> {score.toFixed(0)} Cold
       </span>
     );
@@ -317,15 +317,15 @@ export default function LeadsPage() {
   const getStatusColor = (status: LeadStatus) => {
     switch (status) {
       case "qualified":
-        return "bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300 border-emerald-300";
+        return "bg-emerald-50 text-emerald-800 border-emerald-300";
       case "contacted":
-        return "bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300 border-amber-300";
+        return "bg-amber-50 text-amber-800 border-amber-300";
       case "converted":
-        return "bg-purple-100 text-purple-800 dark:bg-purple-950 dark:text-purple-300 border-purple-300";
+        return "bg-purple-50 text-purple-800 border-purple-300";
       case "unqualified":
-        return "bg-red-100 text-red-800 dark:bg-red-950 dark:text-red-300 border-red-300";
+        return "bg-rose-50 text-rose-800 border-rose-300";
       default:
-        return "bg-blue-100 text-blue-800 dark:bg-blue-950 dark:text-blue-300 border-blue-300";
+        return "bg-blue-50 text-blue-800 border-blue-300";
     }
   };
 
@@ -352,15 +352,15 @@ export default function LeadsPage() {
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
           <div className="flex items-center gap-2">
-            <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-blue-100 text-blue-700 dark:bg-blue-900/40 dark:text-blue-300">
+            <span className="crm-pill bg-white/70 text-slate-800 border border-black/10">
               {viewMode === "split" ? "📑 Master-Detail Split View" : "📊 Spreadsheet Data-Grid UI"}
             </span>
             <SourceBadge source="ml_model" />
           </div>
-          <h1 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-100 mt-1">
+          <h1 className="text-2xl font-bold tracking-tight text-[#16181c] mt-1">
             Leads Intelligence & Rapid Triage
           </h1>
-          <p className="text-xs text-slate-500">
+          <p className="text-xs text-[#4a4f58]">
             {viewMode === "split"
               ? "High-volume calling and inbox triage. Compact list on left, live profile on right with zero page reloads."
               : "Dense editable rows with inline filters, tags, bulk actions, and instant CSV export."}
@@ -369,13 +369,13 @@ export default function LeadsPage() {
 
         {/* View Mode Toggle Button Group */}
         <div className="flex items-center gap-2.5">
-          <div className="flex items-center p-1 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+          <div className="flex items-center p-1 rounded-xl crm-tile">
             <button
               onClick={() => setViewMode("split")}
               className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition ${
                 viewMode === "split"
-                  ? "bg-white dark:bg-slate-900 text-blue-600 dark:text-blue-400 shadow-sm"
-                  : "text-slate-600 dark:text-slate-400 hover:text-slate-900"
+                  ? "bg-[#1c1f24] text-[#f7f8fa] shadow-sm"
+                  : "text-[#4a4f58] hover:text-[#16181c]"
               }`}
             >
               <Columns className="w-3.5 h-3.5" />
@@ -385,8 +385,8 @@ export default function LeadsPage() {
               onClick={() => setViewMode("grid")}
               className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition ${
                 viewMode === "grid"
-                  ? "bg-white dark:bg-slate-900 text-blue-600 dark:text-blue-400 shadow-sm"
-                  : "text-slate-600 dark:text-slate-400 hover:text-slate-900"
+                  ? "bg-[#1c1f24] text-[#f7f8fa] shadow-sm"
+                  : "text-[#4a4f58] hover:text-[#16181c]"
               }`}
             >
               <TableIcon className="w-3.5 h-3.5" />
@@ -402,7 +402,7 @@ export default function LeadsPage() {
       </div>
 
       {/* Filter and Control Bar */}
-      <div className="flex flex-col md:flex-row items-center justify-between gap-3 p-3.5 rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm">
+      <div className="flex flex-col md:flex-row items-center justify-between gap-3 p-3.5 rounded-3xl crm-glass shadow-sm">
         <div className="relative w-full md:w-80">
           <Search className="w-4 h-4 absolute left-3 top-2.5 text-slate-400" />
           <input
@@ -410,7 +410,7 @@ export default function LeadsPage() {
             placeholder="Search leads by name, email, company..."
             value={search}
             onChange={(e) => setSearch(e.target.value)}
-            className="w-full pl-9 pr-4 py-1.5 text-xs rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/80 focus:outline-none focus:ring-1 focus:ring-blue-500"
+            className="w-full pl-9 pr-4 py-1.5 text-xs rounded-xl crm-input focus:outline-none"
           />
         </div>
 
@@ -421,8 +421,8 @@ export default function LeadsPage() {
               onClick={() => setScoreTierFilter("all")}
               className={`px-2.5 py-1 rounded-lg text-[11px] font-semibold transition ${
                 scoreTierFilter === "all"
-                  ? "bg-slate-900 text-white dark:bg-white dark:text-slate-900"
-                  : "bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400"
+                  ? "bg-[#1c1f24] text-[#f7f8fa]"
+                  : "bg-white/60 text-[#4a4f58] hover:bg-white border border-black/10"
               }`}
             >
               All ({leads.length})
@@ -431,8 +431,8 @@ export default function LeadsPage() {
               onClick={() => setScoreTierFilter("hot")}
               className={`px-2.5 py-1 rounded-lg text-[11px] font-semibold flex items-center gap-1 transition ${
                 scoreTierFilter === "hot"
-                  ? "bg-red-600 text-white"
-                  : "bg-red-50 text-red-700 dark:bg-red-950/40 dark:text-red-300"
+                  ? "bg-[#b4412e] text-white"
+                  : "bg-rose-50/80 text-[#b4412e] border border-rose-200/60"
               }`}
             >
               <Flame className="w-3 h-3" /> Hot
@@ -441,8 +441,8 @@ export default function LeadsPage() {
               onClick={() => setScoreTierFilter("warm")}
               className={`px-2.5 py-1 rounded-lg text-[11px] font-semibold flex items-center gap-1 transition ${
                 scoreTierFilter === "warm"
-                  ? "bg-amber-600 text-white"
-                  : "bg-amber-50 text-amber-700 dark:bg-amber-950/40 dark:text-amber-300"
+                  ? "bg-[#9a6a00] text-white"
+                  : "bg-amber-50/80 text-[#9a6a00] border border-amber-200/60"
               }`}
             >
               <Zap className="w-3 h-3" /> Warm
@@ -451,15 +451,15 @@ export default function LeadsPage() {
               onClick={() => setScoreTierFilter("cold")}
               className={`px-2.5 py-1 rounded-lg text-[11px] font-semibold flex items-center gap-1 transition ${
                 scoreTierFilter === "cold"
-                  ? "bg-blue-600 text-white"
-                  : "bg-blue-50 text-blue-700 dark:bg-blue-950/40 dark:text-blue-300"
+                  ? "bg-[#3b5a8c] text-white"
+                  : "bg-blue-50/80 text-[#3b5a8c] border border-blue-200/60"
               }`}
             >
               <Snowflake className="w-3 h-3" /> Cold
             </button>
           </div>
 
-          <div className="h-4 w-px bg-slate-200 dark:bg-slate-800 hidden md:block" />
+          <div className="h-4 w-px bg-black/10 hidden md:block" />
 
           {/* Status Dropdown Filter */}
           <Select
@@ -505,15 +505,15 @@ export default function LeadsPage() {
       {viewMode === "split" && (
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 min-h-[640px]">
           {/* Left Column: Compact List (5 cols / ~38%) */}
-          <div className="lg:col-span-5 rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm flex flex-col overflow-hidden max-h-[750px]">
-            <div className="p-3.5 border-b border-slate-100 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-800/40 flex items-center justify-between text-xs">
-              <span className="font-bold text-slate-700 dark:text-slate-300">
+          <div className="lg:col-span-5 rounded-3xl crm-glass shadow-sm flex flex-col overflow-hidden max-h-[750px]">
+            <div className="p-3.5 border-b border-black/10 bg-white/40 flex items-center justify-between text-xs">
+              <span className="font-bold text-[#16181c]">
                 Inbox Triage Queue ({sortedLeads.length})
               </span>
               <span className="text-[11px] text-slate-400">Click lead to inspect</span>
             </div>
 
-            <div className="flex-1 overflow-y-auto divide-y divide-slate-100 dark:divide-slate-800/80">
+            <div className="flex-1 overflow-y-auto divide-y divide-black/5">
               {loading ? (
                 <div className="p-12 text-center">
                   <div className="inline-block h-6 w-6 animate-spin rounded-full border-2 border-blue-600 border-t-transparent" />
@@ -533,8 +533,8 @@ export default function LeadsPage() {
                       onClick={() => setSelectedLeadId(lead.id)}
                       className={`p-3.5 cursor-pointer transition-all flex items-center justify-between gap-3 ${
                         isSelected
-                          ? "bg-blue-50/80 dark:bg-blue-950/40 border-l-4 border-blue-600 pl-2.5"
-                          : "hover:bg-slate-50 dark:hover:bg-slate-800/40 border-l-4 border-transparent"
+                          ? "crm-tile border-l-4 border-l-[#16181c] bg-white/80 pl-2.5"
+                          : "hover:bg-white/40 border-l-4 border-transparent"
                       }`}
                     >
                       <div className="flex items-center gap-3 min-w-0">
@@ -542,8 +542,8 @@ export default function LeadsPage() {
                         <div
                           className={`w-9 h-9 rounded-xl flex items-center justify-center font-bold text-xs shrink-0 ${
                             isSelected
-                              ? "bg-blue-600 text-white shadow-sm"
-                              : "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300"
+                              ? "bg-[#1c1f24] text-[#f7f8fa] shadow-sm"
+                              : "bg-white/70 text-slate-700 border border-black/10"
                           }`}
                         >
                           {lead.first_name[0]}
@@ -551,10 +551,10 @@ export default function LeadsPage() {
                         </div>
 
                         <div className="min-w-0">
-                          <h4 className="text-xs font-bold text-slate-900 dark:text-slate-100 truncate">
+                          <h4 className="text-xs font-bold text-[#16181c] truncate">
                             {lead.first_name} {lead.last_name}
                           </h4>
-                          <p className="text-[11px] text-slate-500 dark:text-slate-400 truncate flex items-center gap-1">
+                          <p className="text-[11px] text-[#4a4f58] truncate flex items-center gap-1">
                             <Building className="w-3 h-3 text-slate-400 shrink-0" />
                             {lead.company || "No Company"}
                           </p>
@@ -579,19 +579,19 @@ export default function LeadsPage() {
           </div>
 
           {/* Right Column: Live 360° Lead Profile Inspector (7 cols / ~62%) */}
-          <div className="lg:col-span-7 rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm p-6 flex flex-col justify-between overflow-y-auto max-h-[750px]">
+          <div className="lg:col-span-7 rounded-3xl crm-glass shadow-sm p-6 flex flex-col justify-between overflow-y-auto max-h-[750px]">
             {selectedLead ? (
               <div className="space-y-6">
                 {/* Profile Header */}
-                <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4 pb-4 border-b border-slate-100 dark:border-slate-800">
+                <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4 pb-4 border-b border-black/10">
                   <div className="flex items-center gap-3.5">
-                    <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-blue-600 to-indigo-600 text-white font-extrabold text-base flex items-center justify-center shadow-md">
+                    <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-slate-900 to-slate-700 text-white font-extrabold text-base flex items-center justify-center shadow-md">
                       {selectedLead.first_name[0]}
                       {selectedLead.last_name[0]}
                     </div>
                     <div>
                       <div className="flex items-center gap-2">
-                        <h2 className="text-lg font-bold text-slate-900 dark:text-slate-100">
+                        <h2 className="text-lg font-bold text-[#16181c]">
                           {selectedLead.first_name} {selectedLead.last_name}
                         </h2>
                         {selectedLead.converted_customer_id && (
@@ -600,9 +600,9 @@ export default function LeadsPage() {
                           </span>
                         )}
                       </div>
-                      <p className="text-xs text-slate-500">
+                      <p className="text-xs text-[#4a4f58]">
                         {selectedLead.job_title || "Prospective Client"} at{" "}
-                        <strong className="text-slate-800 dark:text-slate-200">
+                        <strong className="text-[#16181c]">
                           {selectedLead.company || "Independent"}
                         </strong>
                       </p>
@@ -641,7 +641,7 @@ export default function LeadsPage() {
 
                 {/* Contact Card & Quick Reach */}
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-                  <div className="p-3 rounded-xl bg-slate-50/70 dark:bg-slate-800/40 border border-slate-100 dark:border-slate-800">
+                  <div className="p-3 rounded-2xl crm-tile">
                     <span className="text-[10px] font-semibold text-slate-400 uppercase">Email</span>
                     <a
                       href={`mailto:${selectedLead.email}`}
@@ -652,20 +652,20 @@ export default function LeadsPage() {
                     </a>
                   </div>
 
-                  <div className="p-3 rounded-xl bg-slate-50/70 dark:bg-slate-800/40 border border-slate-100 dark:border-slate-800">
+                  <div className="p-3 rounded-2xl crm-tile">
                     <span className="text-[10px] font-semibold text-slate-400 uppercase">Phone</span>
                     <a
                       href={`tel:${selectedLead.phone || ""}`}
-                      className="text-xs font-semibold text-slate-800 dark:text-slate-200 flex items-center gap-1.5 mt-1 truncate"
+                      className="text-xs font-semibold text-slate-800 flex items-center gap-1.5 mt-1 truncate"
                     >
                       <Phone className="w-3.5 h-3.5 text-slate-400 shrink-0" />
                       <span>{selectedLead.phone || "No phone listed"}</span>
                     </a>
                   </div>
 
-                  <div className="p-3 rounded-xl bg-slate-50/70 dark:bg-slate-800/40 border border-slate-100 dark:border-slate-800">
+                  <div className="p-3 rounded-2xl crm-tile">
                     <span className="text-[10px] font-semibold text-slate-400 uppercase">Industry</span>
-                    <p className="text-xs font-semibold text-slate-800 dark:text-slate-200 flex items-center gap-1.5 mt-1 truncate">
+                    <p className="text-xs font-semibold text-slate-800 flex items-center gap-1.5 mt-1 truncate">
                       <Building className="w-3.5 h-3.5 text-slate-400 shrink-0" />
                       <span>{selectedLead.industry || "General Commercial"}</span>
                     </p>
@@ -673,11 +673,11 @@ export default function LeadsPage() {
                 </div>
 
                 {/* Dual Scoring Breakdown Card */}
-                <div className="rounded-xl border border-slate-200/80 dark:border-slate-800 bg-gradient-to-br from-slate-50/50 to-blue-50/20 dark:from-slate-900 dark:to-blue-950/20 p-4 space-y-3">
+                <div className="rounded-2xl crm-tile p-4 space-y-3">
                   <div className="flex items-center justify-between">
                     <div className="flex items-center gap-2">
                       <Sparkles className="w-4 h-4 text-blue-600" />
-                      <h3 className="text-xs font-bold text-slate-900 dark:text-slate-100">
+                      <h3 className="text-xs font-bold text-[#16181c]">
                         Dual Scoring Breakdown & Propensity Factors
                       </h3>
                     </div>
@@ -695,17 +695,17 @@ export default function LeadsPage() {
                   </div>
 
                   <div className="grid grid-cols-2 gap-3 pt-1">
-                    <div className="p-2.5 rounded-lg bg-white dark:bg-slate-800 border border-slate-100 dark:border-slate-700">
+                    <div className="p-2.5 rounded-xl bg-white/80 border border-black/10">
                       <span className="text-[10px] text-slate-400 font-medium">Composite Score</span>
                       <div className="flex items-baseline gap-2 mt-0.5">
-                        <span className="text-xl font-black text-slate-900 dark:text-slate-100">
+                        <span className="text-xl font-black text-[#16181c]">
                           {getEffectiveScore(selectedLead).toFixed(0)}
                         </span>
                         <span className="text-[11px] text-slate-400">/ 100</span>
                       </div>
                     </div>
 
-                    <div className="p-2.5 rounded-lg bg-white dark:bg-slate-800 border border-slate-100 dark:border-slate-700">
+                    <div className="p-2.5 rounded-xl bg-white/80 border border-black/10">
                       <span className="text-[10px] text-slate-400 font-medium">Conversion Tier</span>
                       <div className="mt-1">{getScoreBadge(getEffectiveScore(selectedLead))}</div>
                     </div>
@@ -723,7 +723,7 @@ export default function LeadsPage() {
                         Object.entries(getEffectiveFactors(selectedLead)).map(([k, v]) => (
                           <span
                             key={k}
-                            className="inline-flex items-center gap-1 px-2 py-1 rounded-md text-[11px] font-mono bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300"
+                            className="inline-flex items-center gap-1 px-2 py-1 rounded-md text-[11px] font-mono bg-white/90 border border-black/10 text-slate-700"
                           >
                             <span className="font-semibold text-blue-600">{k}:</span>{" "}
                             {typeof v === "object" ? JSON.stringify(v) : String(v)}
@@ -735,9 +735,9 @@ export default function LeadsPage() {
                 </div>
 
                 {/* Inline Interaction & Call Logger */}
-                <div className="rounded-xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 space-y-3">
+                <div className="rounded-2xl crm-tile p-4 space-y-3">
                   <div className="flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-900 dark:text-slate-100 flex items-center gap-1.5">
+                    <span className="text-xs font-bold text-slate-900 flex items-center gap-1.5">
                       <PhoneCall className="w-3.5 h-3.5 text-emerald-600" />
                       Rapid Activity Logger (No Page Reload)
                     </span>
@@ -755,8 +755,8 @@ export default function LeadsPage() {
                         onClick={() => setNoteType(type)}
                         className={`px-2.5 py-1 rounded-lg text-[11px] font-semibold capitalize transition ${
                           noteType === type
-                            ? "bg-slate-900 text-white dark:bg-white dark:text-slate-900"
-                            : "bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400"
+                            ? "bg-[#1c1f24] text-[#f7f8fa]"
+                            : "bg-white/70 text-[#4a4f58] hover:bg-white border border-black/10"
                         }`}
                       >
                         {type}
@@ -776,7 +776,7 @@ export default function LeadsPage() {
                           handleSaveQuickNote(selectedLead.id);
                         }
                       }}
-                      className="flex-1 text-xs px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:outline-none focus:ring-1 focus:ring-blue-500"
+                      className="flex-1 text-xs px-3 py-2 rounded-xl crm-input focus:outline-none"
                     />
                     <Button
                       size="sm"
@@ -806,8 +806,8 @@ export default function LeadsPage() {
         <div className="space-y-3">
           {/* Bulk Action Toolbar */}
           {selectedRowIds.size > 0 && (
-            <div className="flex items-center justify-between p-3 rounded-xl bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-900 text-xs animate-in fade-in">
-              <div className="flex items-center gap-2 text-blue-900 dark:text-blue-300 font-semibold">
+            <div className="flex items-center justify-between p-3 rounded-2xl crm-glass text-xs animate-in fade-in">
+              <div className="flex items-center gap-2 text-blue-900 font-semibold">
                 <span>{selectedRowIds.size} leads selected</span>
               </div>
               <div className="flex items-center gap-2">
@@ -815,7 +815,7 @@ export default function LeadsPage() {
                   size="sm"
                   variant="outline"
                   onClick={() => handleBulkStatusChange("contacted")}
-                  className="h-7 text-xs bg-white dark:bg-slate-900"
+                  className="h-7 text-xs crm-btn-secondary"
                 >
                   Mark Contacted
                 </Button>
@@ -823,7 +823,7 @@ export default function LeadsPage() {
                   size="sm"
                   variant="outline"
                   onClick={() => handleBulkStatusChange("qualified")}
-                  className="h-7 text-xs bg-white dark:bg-slate-900"
+                  className="h-7 text-xs crm-btn-secondary"
                 >
                   Mark Qualified
                 </Button>
@@ -831,7 +831,7 @@ export default function LeadsPage() {
                   size="sm"
                   variant="outline"
                   onClick={handleBulkRescore}
-                  className="h-7 text-xs bg-white dark:bg-slate-900 gap-1"
+                  className="h-7 text-xs crm-btn-secondary gap-1"
                 >
                   <RefreshCw className="w-3 h-3" /> Rescore
                 </Button>
@@ -848,10 +848,10 @@ export default function LeadsPage() {
           )}
 
           {/* High-Density Data Table */}
-          <div className="rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm overflow-hidden">
+          <div className="rounded-3xl crm-glass shadow-sm overflow-hidden">
             <div className="overflow-x-auto">
               <table className="w-full text-xs text-left">
-                <thead className="bg-slate-50 dark:bg-slate-800/60 text-slate-500 uppercase tracking-wider font-semibold border-b border-slate-200 dark:border-slate-800 text-[10px]">
+                <thead className="bg-white/60 text-slate-500 uppercase tracking-wider font-semibold border-b border-black/10 text-[10px]">
                   <tr>
                     <th className="p-3 w-10 text-center">
                       <input
@@ -921,7 +921,7 @@ export default function LeadsPage() {
                   </tr>
                 </thead>
 
-                <tbody className="divide-y divide-slate-100 dark:divide-slate-800/80">
+                <tbody className="divide-y divide-black/5">
                   {loading ? (
                     <tr>
                       <td colSpan={8} className="p-8 text-center">
@@ -942,8 +942,8 @@ export default function LeadsPage() {
                       return (
                         <tr
                           key={lead.id}
-                          className={`hover:bg-slate-50/80 dark:hover:bg-slate-800/50 transition-colors ${
-                            isRowChecked ? "bg-blue-50/40 dark:bg-blue-950/20" : ""
+                          className={`hover:bg-white/50 transition-colors ${
+                            isRowChecked ? "bg-blue-50/60" : ""
                           }`}
                         >
                           <td className="p-3 text-center">
@@ -956,7 +956,7 @@ export default function LeadsPage() {
                           </td>
 
                           <td className="p-3">
-                            <div className="font-bold text-slate-900 dark:text-slate-100">
+                            <div className="font-bold text-slate-900">
                               {lead.first_name} {lead.last_name}
                             </div>
                             <div className="text-[11px] text-slate-400 flex items-center gap-1">
@@ -965,7 +965,7 @@ export default function LeadsPage() {
                           </td>
 
                           <td className="p-3">
-                            <div className="font-semibold text-slate-800 dark:text-slate-200">
+                            <div className="font-semibold text-slate-800">
                               {lead.company || "—"}
                             </div>
                             <div className="text-[11px] text-slate-400">
@@ -1046,7 +1046,7 @@ export default function LeadsPage() {
         <form onSubmit={handleCreate} className="space-y-4">
           <div className="grid grid-cols-2 gap-3">
             <div>
-              <label className="text-xs font-semibold text-slate-700 dark:text-slate-300">
+              <label className="text-xs font-semibold text-slate-700">
                 First Name *
               </label>
               <Input
@@ -1057,7 +1057,7 @@ export default function LeadsPage() {
               />
             </div>
             <div>
-              <label className="text-xs font-semibold text-slate-700 dark:text-slate-300">
+              <label className="text-xs font-semibold text-slate-700">
                 Last Name *
               </label>
               <Input
@@ -1071,7 +1071,7 @@ export default function LeadsPage() {
 
           <div className="grid grid-cols-2 gap-3">
             <div>
-              <label className="text-xs font-semibold text-slate-700 dark:text-slate-300">
+              <label className="text-xs font-semibold text-slate-700">
                 Email Address *
               </label>
               <Input
@@ -1083,7 +1083,7 @@ export default function LeadsPage() {
               />
             </div>
             <div>
-              <label className="text-xs font-semibold text-slate-700 dark:text-slate-300">
+              <label className="text-xs font-semibold text-slate-700">
                 Phone Number
               </label>
               <Input
@@ -1096,7 +1096,7 @@ export default function LeadsPage() {
 
           <div className="grid grid-cols-2 gap-3">
             <div>
-              <label className="text-xs font-semibold text-slate-700 dark:text-slate-300">
+              <label className="text-xs font-semibold text-slate-700">
                 Company Name *
               </label>
               <Input
@@ -1107,7 +1107,7 @@ export default function LeadsPage() {
               />
             </div>
             <div>
-              <label className="text-xs font-semibold text-slate-700 dark:text-slate-300">
+              <label className="text-xs font-semibold text-slate-700">
                 Job Title
               </label>
               <Input
@@ -1119,7 +1119,7 @@ export default function LeadsPage() {
           </div>
 
           <div>
-            <label className="text-xs font-semibold text-slate-700 dark:text-slate-300">
+            <label className="text-xs font-semibold text-slate-700">
               Industry
             </label>
             <Input
@@ -1129,7 +1129,7 @@ export default function LeadsPage() {
             />
           </div>
 
-          <div className="flex justify-end gap-2 pt-4 border-t border-slate-100 dark:border-slate-800">
+          <div className="flex justify-end gap-2 pt-4 border-t border-slate-100">
             <Button
               type="button"
               variant="outline"

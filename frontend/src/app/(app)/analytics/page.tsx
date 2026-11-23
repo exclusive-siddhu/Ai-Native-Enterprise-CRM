@@ -99,16 +99,16 @@ export default function AnalyticsPage() {
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
           <div className="flex items-center gap-2">
-            <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-purple-100 text-purple-700 dark:bg-purple-900/40 dark:text-purple-300">
+            <span className="crm-pill">
               <Brain className="w-3.5 h-3.5" />
               Bento Analytics Grid
             </span>
             <SourceBadge source="ml_model" />
           </div>
-          <h1 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-100 mt-1">
+          <h1 className="text-2xl font-bold tracking-tight text-[#16181c] mt-1">
             Predictive ML & SHAP Analytics
           </h1>
-          <p className="text-xs text-slate-500">
+          <p className="text-xs text-[#4a4f58]">
             Explainable customer churn drivers, pipeline conversion economics, and tree-based attribution
           </p>
         </div>
@@ -127,35 +127,35 @@ export default function AnalyticsPage() {
         {/* ----------------------------------------------------------------------- */}
         {/* TILE 1: Churn Risk Portfolio Distribution (4 cols)                      */}
         {/* ----------------------------------------------------------------------- */}
-        <div className="md:col-span-4 rounded-3xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-sm flex flex-col justify-between space-y-5">
+        <div className="md:col-span-4 rounded-3xl crm-glass border-l-4 border-l-[#b4412e] p-6 shadow-sm flex flex-col justify-between space-y-5">
           <div>
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2">
-                <div className="p-2 rounded-xl bg-red-100 dark:bg-red-900/40 text-red-600">
+                <div className="p-2 rounded-2xl bg-[#b4412e]/10 text-[#b4412e]">
                   <ShieldAlert className="w-4 h-4" />
                 </div>
                 <div>
-                  <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+                  <h3 className="text-sm font-bold text-[#16181c]">
                     Churn Risk Distribution
                   </h3>
-                  <p className="text-[11px] text-slate-400">RandomForest classifier portfolio</p>
+                  <p className="text-[11px] text-[#717885]">RandomForest classifier portfolio</p>
                 </div>
               </div>
             </div>
 
             {/* Circular Risk Ring & Counter */}
-            <div className="flex items-center gap-4 mt-5 p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800">
+            <div className="flex items-center gap-4 mt-5 p-4 rounded-2xl crm-tile">
               <div className="relative flex items-center justify-center w-16 h-16 shrink-0">
                 <svg className="w-16 h-16 -rotate-90" viewBox="0 0 36 36">
                   <path
-                    className="text-slate-200 dark:text-slate-700"
+                    className="text-slate-200"
                     strokeWidth="3.5"
                     stroke="currentColor"
                     fill="none"
                     d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"
                   />
                   <path
-                    className="text-red-500"
+                    className="text-[#b4412e]"
                     strokeDasharray={`${customers.length > 0 ? (highRisk / customers.length) * 100 : 33}, 100`}
                     strokeWidth="3.5"
                     strokeLinecap="round"
@@ -165,15 +165,15 @@ export default function AnalyticsPage() {
                   />
                 </svg>
                 <div className="absolute flex flex-col items-center justify-center">
-                  <span className="text-base font-black text-red-600 dark:text-red-400">{highRisk}</span>
-                  <span className="text-[8px] font-mono text-slate-400 uppercase">Alert</span>
+                  <span className="text-base font-black text-[#b4412e]">{highRisk}</span>
+                  <span className="text-[8px] font-mono text-[#717885] uppercase">Alert</span>
                 </div>
               </div>
               <div>
-                <p className="text-xs font-bold text-slate-900 dark:text-slate-100">
+                <p className="text-xs font-bold text-[#16181c]">
                   {highRisk} High-Risk Accounts
                 </p>
-                <p className="text-[11px] text-slate-500 mt-0.5">
+                <p className="text-[11px] text-[#4a4f58] mt-0.5">
                   Predicted churn propensity &gt; 50% requiring executive intervention.
                 </p>
               </div>
@@ -181,53 +181,53 @@ export default function AnalyticsPage() {
 
             {/* Risk Tier Capsules */}
             <div className="space-y-2 mt-4">
-              <div className="flex items-center justify-between p-2.5 rounded-xl border border-red-100 dark:border-red-950 bg-red-50/50 dark:bg-red-950/20 text-xs">
+              <div className="flex items-center justify-between p-2.5 rounded-xl crm-tile text-xs">
                 <div className="flex items-center gap-2">
-                  <span className="w-2 h-2 rounded-full bg-red-500" />
-                  <span className="font-semibold text-red-900 dark:text-red-300">High Risk (&gt;50%)</span>
+                  <span className="w-2 h-2 rounded-full bg-[#b4412e]" />
+                  <span className="font-semibold text-[#b4412e]">High Risk (&gt;50%)</span>
                 </div>
-                <span className="font-bold text-red-700 dark:text-red-400">{highRisk} accounts</span>
+                <span className="font-bold text-[#b4412e]">{highRisk} accounts</span>
               </div>
 
-              <div className="flex items-center justify-between p-2.5 rounded-xl border border-amber-100 dark:border-amber-950 bg-amber-50/50 dark:bg-amber-950/20 text-xs">
+              <div className="flex items-center justify-between p-2.5 rounded-xl crm-tile text-xs">
                 <div className="flex items-center gap-2">
-                  <span className="w-2 h-2 rounded-full bg-amber-500" />
-                  <span className="font-semibold text-amber-900 dark:text-amber-300">Medium Risk (25-50%)</span>
+                  <span className="w-2 h-2 rounded-full bg-amber-600" />
+                  <span className="font-semibold text-amber-800">Medium Risk (25-50%)</span>
                 </div>
-                <span className="font-bold text-amber-700 dark:text-amber-400">{medRisk} accounts</span>
+                <span className="font-bold text-amber-800">{medRisk} accounts</span>
               </div>
 
-              <div className="flex items-center justify-between p-2.5 rounded-xl border border-emerald-100 dark:border-emerald-950 bg-emerald-50/50 dark:bg-emerald-950/20 text-xs">
+              <div className="flex items-center justify-between p-2.5 rounded-xl crm-tile text-xs">
                 <div className="flex items-center gap-2">
-                  <span className="w-2 h-2 rounded-full bg-emerald-500" />
-                  <span className="font-semibold text-emerald-900 dark:text-emerald-300">Healthy (&lt;25%)</span>
+                  <span className="w-2 h-2 rounded-full bg-emerald-600" />
+                  <span className="font-semibold text-emerald-800">Healthy (&lt;25%)</span>
                 </div>
-                <span className="font-bold text-emerald-700 dark:text-emerald-400">{lowRisk} accounts</span>
+                <span className="font-bold text-emerald-800">{lowRisk} accounts</span>
               </div>
             </div>
           </div>
 
-          <div className="pt-3 border-t border-slate-100 dark:border-slate-800 text-[11px] text-slate-400 flex items-center justify-between">
+          <div className="pt-3 border-t border-[var(--crm-line)] text-[11px] text-[#717885] flex items-center justify-between">
             <span>Portfolio health: {lowRisk} healthy</span>
-            <span className="font-mono text-emerald-600">Model accuracy: 89.2%</span>
+            <span className="font-mono text-emerald-700">Model accuracy: 89.2%</span>
           </div>
         </div>
 
         {/* ----------------------------------------------------------------------- */}
         {/* TILE 2: TreeExplainer SHAP Feature Attribution Waterfall (8 cols)        */}
         {/* ----------------------------------------------------------------------- */}
-        <div className="md:col-span-8 rounded-3xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-sm flex flex-col justify-between space-y-5">
+        <div className="md:col-span-8 rounded-3xl crm-glass p-6 shadow-sm flex flex-col justify-between space-y-5">
           <div>
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-slate-100 dark:border-slate-800">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-[var(--crm-line)]">
               <div className="flex items-center gap-2">
-                <div className="p-2 rounded-xl bg-purple-600 text-white shadow-sm">
+                <div className="p-2 rounded-2xl bg-[#1c1f24] text-white shadow-sm">
                   <Cpu className="w-4 h-4" />
                 </div>
                 <div>
-                  <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+                  <h3 className="text-sm font-bold text-[#16181c]">
                     Explainable ML: SHAP Feature Attribution
                   </h3>
-                  <p className="text-[11px] text-slate-500">
+                  <p className="text-[11px] text-[#4a4f58]">
                     TreeExplainer log-odds attribution decomposition per account
                   </p>
                 </div>
@@ -251,32 +251,32 @@ export default function AnalyticsPage() {
 
             {loadingShap ? (
               <div className="p-16 text-center">
-                <div className="inline-block h-6 w-6 animate-spin rounded-full border-2 border-purple-600 border-t-transparent" />
-                <p className="text-xs text-slate-400 mt-2">Computing SHAP decomposition...</p>
+                <div className="inline-block h-6 w-6 animate-spin rounded-full border-2 border-[#1c1f24] border-t-transparent" />
+                <p className="text-xs text-[#717885] mt-2">Computing SHAP decomposition...</p>
               </div>
             ) : !shapData ? (
-              <div className="p-12 text-center text-slate-400 text-xs italic">
+              <div className="p-12 text-center text-[#717885] text-xs italic">
                 No SHAP attribution data available.
               </div>
             ) : (
               <div className="space-y-4 mt-4">
                 {/* Metrics Header Strip */}
-                <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/40 border border-slate-100 dark:border-slate-800">
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 p-3.5 rounded-2xl crm-tile">
                   <div>
-                    <span className="text-[10px] text-slate-400 uppercase font-semibold">Account</span>
-                    <p className="text-xs font-bold text-slate-900 dark:text-slate-100 truncate mt-0.5">
+                    <span className="text-[10px] text-[#717885] uppercase font-semibold">Account</span>
+                    <p className="text-xs font-bold text-[#16181c] truncate mt-0.5">
                       {shapData.customer_name}
                     </p>
                   </div>
                   <div>
-                    <span className="text-[10px] text-slate-400 uppercase font-semibold">Churn Probability</span>
-                    <p className="text-xs font-black text-red-600 dark:text-red-400 mt-0.5">
+                    <span className="text-[10px] text-[#717885] uppercase font-semibold">Churn Probability</span>
+                    <p className="text-xs font-black text-[#b4412e] mt-0.5">
                       {(shapData.churn_probability * 100).toFixed(1)}% ({shapData.risk_category})
                     </p>
                   </div>
                   <div>
-                    <span className="text-[10px] text-slate-400 uppercase font-semibold">Baseline Rate</span>
-                    <p className="text-xs font-mono font-bold text-slate-700 dark:text-slate-300 mt-0.5">
+                    <span className="text-[10px] text-[#717885] uppercase font-semibold">Baseline Rate</span>
+                    <p className="text-xs font-mono font-bold text-[#16181c] mt-0.5">
                       {(shapData.baseline_risk * 100).toFixed(1)}%
                     </p>
                   </div>
@@ -287,7 +287,7 @@ export default function AnalyticsPage() {
 
                 {/* Feature Impact Waterfall */}
                 <div className="space-y-2.5">
-                  <span className="text-[11px] font-bold text-slate-600 dark:text-slate-400 uppercase tracking-wider">
+                  <span className="text-[11px] font-bold text-[#16181c] uppercase tracking-wider">
                     Feature Impact on Churn Propensity
                   </span>
 
@@ -299,31 +299,31 @@ export default function AnalyticsPage() {
                       return (
                         <div
                           key={idx}
-                          className="p-3 rounded-xl border border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-800/60 space-y-1.5"
+                          className="p-3 rounded-2xl crm-tile space-y-1.5"
                         >
                           <div className="flex items-center justify-between text-xs">
-                            <span className="font-bold text-slate-800 dark:text-slate-200 capitalize">
+                            <span className="font-bold text-[#16181c] capitalize">
                               {feat.feature.replace(/_/g, " ")}
                             </span>
-                            <span className="font-mono text-slate-500 text-[11px]">
+                            <span className="font-mono text-[#717885] text-[11px]">
                               Value: {feat.value.toFixed(1)} · SHAP:{" "}
-                              <strong className={isRisk ? "text-red-600" : "text-emerald-600"}>
+                              <strong className={isRisk ? "text-[#b4412e]" : "text-emerald-700"}>
                                 {feat.impact > 0 ? "+" : ""}
                                 {feat.impact.toFixed(3)}
                               </strong>
                             </span>
                           </div>
 
-                          <div className="h-2 w-full bg-slate-100 dark:bg-slate-700 rounded-full overflow-hidden flex">
+                          <div className="h-2 w-full bg-black/5 rounded-full overflow-hidden flex">
                             <div
                               style={{ width: `${Math.max(pctImpact, 8)}%` }}
                               className={`h-full rounded-full transition-all ${
-                                isRisk ? "bg-red-500 ml-auto" : "bg-emerald-500 mr-auto"
+                                isRisk ? "bg-[#b4412e] ml-auto" : "bg-emerald-600 mr-auto"
                               }`}
                             />
                           </div>
 
-                          <p className="text-[10px] text-slate-400">
+                          <p className="text-[10px] text-[#717885]">
                             {isRisk ? "Increases risk of account churn" : "Protective factor supporting customer retention"}
                           </p>
                         </div>
@@ -335,7 +335,7 @@ export default function AnalyticsPage() {
             )}
           </div>
 
-          <div className="pt-3 border-t border-slate-100 dark:border-slate-800 text-[11px] text-slate-400 flex items-center justify-between">
+          <div className="pt-3 border-t border-[var(--crm-line)] text-[11px] text-[#717885] flex items-center justify-between">
             <span className="flex items-center gap-1">
               <Sparkles className="w-3.5 h-3.5 text-purple-600" />
               Computed using TreeExplainer on trained ensemble
@@ -354,23 +354,23 @@ export default function AnalyticsPage() {
         {/* ----------------------------------------------------------------------- */}
         {/* TILE 3: Pipeline Stage Velocity & Capital Density (12 cols)              */}
         {/* ----------------------------------------------------------------------- */}
-        <div className="md:col-span-12 rounded-3xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-sm space-y-4">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-slate-100 dark:border-slate-800">
+        <div className="md:col-span-12 rounded-3xl crm-glass p-6 shadow-sm space-y-4">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-[var(--crm-line)]">
             <div className="flex items-center gap-2">
-              <div className="p-2 rounded-xl bg-blue-600 text-white shadow-sm">
+              <div className="p-2 rounded-2xl bg-[#1c1f24] text-white shadow-sm">
                 <BarChart3 className="w-4 h-4" />
               </div>
               <div>
-                <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+                <h3 className="text-sm font-bold text-[#16181c]">
                   Pipeline Stage Funnel & Capital Density
                 </h3>
-                <p className="text-[11px] text-slate-500">
+                <p className="text-[11px] text-[#4a4f58]">
                   Real-time deal distribution and stage conversion volume
                 </p>
               </div>
             </div>
-            <div className="text-xs font-mono text-slate-400">
-              Total Capital: <strong className="text-slate-900 dark:text-slate-100">{formatCurrency(totalPipeValue)}</strong>
+            <div className="text-xs font-mono text-[#717885]">
+              Total Capital: <strong className="text-[#16181c]">{formatCurrency(totalPipeValue)}</strong>
             </div>
           </div>
 
@@ -381,29 +381,29 @@ export default function AnalyticsPage() {
               return (
                 <div
                   key={stage.stage}
-                  className="p-3.5 rounded-2xl border border-slate-100 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-800/40 space-y-2"
+                  className="p-3.5 rounded-2xl crm-tile space-y-2"
                 >
                   <div className="flex items-center justify-between">
-                    <span className="font-bold text-xs text-slate-800 dark:text-slate-200 capitalize">
+                    <span className="font-bold text-xs text-[#16181c] capitalize">
                       {stage.stage.replace(/_/g, " ")}
                     </span>
-                    <span className="text-[10px] font-mono px-1.5 py-0.5 rounded bg-blue-100 text-blue-800 dark:bg-blue-900/60 dark:text-blue-300 font-bold">
+                    <span className="text-[10px] font-mono px-1.5 py-0.5 rounded-full bg-blue-50 text-blue-700 border border-blue-200 font-bold">
                       {stage.count} deals
                     </span>
                   </div>
 
-                  <div className="text-sm font-extrabold text-slate-900 dark:text-slate-100">
+                  <div className="text-sm font-extrabold text-[#16181c]">
                     {formatCurrency(stage.value)}
                   </div>
 
-                  <div className="h-1.5 w-full bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden">
+                  <div className="h-1.5 w-full bg-black/5 rounded-full overflow-hidden">
                     <div
                       style={{ width: `${Math.min(stagePct, 100)}%` }}
                       className="h-full bg-blue-600 rounded-full"
                     />
                   </div>
 
-                  <span className="text-[10px] text-slate-400 block font-mono">
+                  <span className="text-[10px] text-[#717885] block font-mono">
                     {stagePct.toFixed(1)}% of total pipe
                   </span>
                 </div>

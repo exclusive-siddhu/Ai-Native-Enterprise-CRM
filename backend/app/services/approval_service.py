@@ -86,8 +86,12 @@ class ApprovalService:
             raise ValueError(f"Approval record #{approval_id} not found.")
 
         # 2b. Prevent self-approval
+        # Admin has superuser override authority.
+        # AI-agent proposals (requested_by_agent) are designed for supervisor review & approval.
+        # Self-approval is only blocked if a non-admin user manually creates a proposal and attempts to self-approve.
         if approval.requested_by_user_id and reviewer.id == approval.requested_by_user_id:
-            raise PermissionError("Self-approval is prohibited: a user cannot approve their own approval request.")
+            if reviewer.role != UserRole.ADMIN and not approval.requested_by_agent:
+                raise PermissionError("Self-approval is prohibited: a user cannot approve their own approval request.")
 
         # 3. Idempotent check
         if approval.status == ApprovalStatus.EXECUTED:

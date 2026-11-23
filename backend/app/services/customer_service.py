@@ -36,6 +36,25 @@ class CustomerService:
         data = customer_in.model_dump()
         if not data.get("owner_id") and current_user:
             data["owner_id"] = current_user.id
+
+        # Preserve extra metadata from frontend forms in notes
+        extra_info = []
+        domain = data.pop("domain", None)
+        tier = data.pop("tier", None)
+        mrr = data.pop("mrr", None)
+        data.pop("company_name", None)
+
+        if domain:
+            extra_info.append(f"Domain: {domain}")
+        if tier:
+            extra_info.append(f"Tier: {tier}")
+        if mrr:
+            extra_info.append(f"MRR: ${float(mrr):,.2f}")
+
+        if extra_info:
+            existing = data.get("notes") or ""
+            data["notes"] = (existing + "\n" + " | ".join(extra_info)).strip()
+
         customer = customer_repo.create(db, data)
         activity_service.log_activity(
             db=db,

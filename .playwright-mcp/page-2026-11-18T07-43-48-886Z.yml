@@ -1,0 +1,75 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e3]:
+    - generic [ref=f3e4]:
+      - generic [ref=f3e5]:
+        - generic [ref=f3e6]: AI
+        - generic [ref=f3e7]:
+          - generic [ref=f3e8]:
+            - heading "AI-Native Enterprise CRM" [level=1] [ref=f3e9]
+            - generic [ref=f3e10]: v1.0.0 · Supabase
+          - paragraph [ref=f3e11]: Google ADK Multi-Agent Orchestration · pgvector RAG · SHAP Explainability
+      - generic [ref=f3e12]: Systems Operational
+    - generic [ref=f3e15]:
+      - generic [ref=f3e16]:
+        - generic [ref=f3e17]:
+          - generic [ref=f3e18]: Next-Generation Enterprise Architecture
+          - heading "Autonomous Agents with Deterministic Governance" [level=2] [ref=f3e21]
+          - paragraph [ref=f3e22]: "Experience an AI CRM built from first principles: specialized Google ADK agents, transparent rule + ML propensity scoring, and a mandatory human approval barrier for high-stakes decisions."
+        - generic [ref=f3e23]:
+          - generic [ref=f3e24]:
+            - generic [ref=f3e25]: ADK Multi-Agent Team
+            - paragraph [ref=f3e30]: Coordinator, Lead Intelligence, Customer Health, and RAG specialists orchestrating customer lifecycles.
+          - generic [ref=f3e31]:
+            - generic [ref=f3e32]: ML Propensity & SHAP
+            - paragraph [ref=f3e44]: Transparent feature weights explain every churn probability and lead score with zero black-box mystery.
+          - generic [ref=f3e45]:
+            - generic [ref=f3e46]: Zero Direct-Write Gate
+            - paragraph [ref=f3e51]: Strict human-in-the-loop gatekeeper. Agents draft actions; authorized managers review and approve.
+          - generic [ref=f3e52]:
+            - generic [ref=f3e53]: Grounded pgvector RAG
+            - paragraph [ref=f3e59]: 768-dim embeddings in Supabase PostgreSQL deliver 100% cited answers without hallucination.
+        - generic [ref=f3e60]:
+          - generic [ref=f3e61]: Live on Supabase Pooler (Port 5432)
+          - generic [ref=f3e65]: FastAPI · Next.js 14
+      - generic [ref=f3e66]:
+        - generic [ref=f3e67]:
+          - generic [ref=f3e69]:
+            - heading "Sign In to Workspace" [level=3] [ref=f3e70]
+            - paragraph [ref=f3e71]: Enter credentials or choose a pre-seeded demo role
+          - generic [ref=f3e76]:
+            - generic [ref=f3e77]:
+              - generic [ref=f3e78]: Corporate Email
+              - textbox "name@crm.internal" [ref=f3e79]: rep@crm.internal
+            - generic [ref=f3e80]:
+              - generic [ref=f3e81]: Password
+              - textbox "••••••••••••" [ref=f3e82]: RepPass123!
+            - button "Authenticate & Enter Workspace" [ref=f3e83] [cursor=pointer]
+            - generic [ref=f3e87]: Or Enterprise SSO
+            - link "Sign In with Clerk" [ref=f3e92] [cursor=pointer]:
+              - /url: /sign-in
+        - generic [ref=f3e97]:
+          - paragraph [ref=f3e98]: "1-Click Pre-Seeded Roles:"
+          - generic [ref=f3e101]:
+            - button [ref=f3e102] [cursor=pointer]:
+              - paragraph [ref=f3e103]: Admin
+              - paragraph [ref=f3e104]: Full System
+            - button [ref=f3e105] [cursor=pointer]:
+              - paragraph [ref=f3e106]: Manager
+              - paragraph [ref=f3e107]: Approvals
+            - button [ref=f3e108] [cursor=pointer]:
+              - paragraph [ref=f3e109]: Sales Rep
+              - paragraph [ref=f3e110]: Pipeline
+      - generic [ref=f3e112]:
+        - generic [ref=f3e113]:
+          - paragraph [ref=f3e114]: 100% Citation Grounding
+          - paragraph [ref=f3e115]: Strict chunk verification & anti-injection
+        - generic [ref=f3e116]:
+          - paragraph [ref=f3e117]: Zero Direct DB Writes
+          - paragraph [ref=f3e118]: Autonomous actions require human sign-off
+        - generic [ref=f3e119]:
+          - paragraph [ref=f3e120]: RandomForest + SHAP
+          - paragraph [ref=f3e121]: Explainable churn risk factor analysis
+        - generic [ref=f3e122]:
+          - paragraph [ref=f3e123]: Enterprise PostgreSQL
+          - paragraph [ref=f3e124]: Multi-tenant RLS & immutable audit logs
+  - alert [ref=f3e125]

@@ -19,6 +19,7 @@ router = APIRouter(prefix="/knowledge", tags=["Customer Knowledge (RAG)"])
 
 
 @router.post("/documents", response_model=DocumentResponse, status_code=status.HTTP_201_CREATED)
+@router.post("/upload", response_model=DocumentResponse, status_code=status.HTTP_201_CREATED)
 async def upload_document(
     file: UploadFile = File(...),
     customer_id: Optional[str] = Form(None),
@@ -32,6 +33,10 @@ async def upload_document(
     os.makedirs(settings.UPLOADS_DIR, exist_ok=True)
     filename = file.filename or "uploaded_doc.txt"
     dest_path = os.path.join(settings.UPLOADS_DIR, filename)
+
+    # Normalize customer_id to avoid foreign key violations if empty string is passed
+    if customer_id and not customer_id.strip():
+        customer_id = None
 
     # Save file to disk
     contents = await file.read()

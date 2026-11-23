@@ -82,3 +82,34 @@ def test_invalid_action_type_rejected(db_session: Session):
             ),
             current_user=manager,
         )
+
+
+def test_admin_and_agent_approval_resolution(client: TestClient, admin_headers: dict, db_session: Session):
+    from app.services.approval_service import approval_service
+    from app.schemas.approval import ApprovalCreateRequest
+    from app.models.user import User
+
+    admin = db_session.query(User).filter(User.email == "test_admin@crm.internal").first()
+
+    # Admin dispatches agent which drafts an action (requested_by_user_id == admin.id)
+    approval = approval_service.propose_action(
+        db_session,
+        ApprovalCreateRequest(
+            action_type="create_followup",
+            payload={
+                "title": "Admin Created Action",
+                "due_date": "2026-11-28",
+                "description": "Admin review test",
+            },
+            requested_by_agent="coordinator_agent",
+        ),
+        current_user=admin,
+    )
+
+    # Admin approves their own agent-requested proposal -> MUST SUCCEED (Admin override + agent proposal)
+    resp = client.post(
+        f"/api/v1/approvals/{approval.id}/approve",
+        headers=admin_headers,
+    )
+    assert resp.status_code == 200
+    assert resp.json()["status"] == "executed"

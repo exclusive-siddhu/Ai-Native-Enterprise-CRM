@@ -1,0 +1,238 @@
+- generic [ref=f5e1]:
+  - generic [ref=f5e2]:
+    - complementary [ref=f5e7]:
+      - generic [ref=f5e8]:
+        - generic [ref=f5e9]: AI
+        - generic [ref=f5e10]:
+          - heading "Enterprise CRM" [level=1] [ref=f5e11]
+          - text: Agentic & Grounded
+      - navigation [ref=f5e12]:
+        - link "Dashboard" [ref=f5e13] [cursor=pointer]:
+          - /url: /dashboard
+        - link "Leads" [ref=f5e21] [cursor=pointer]:
+          - /url: /leads
+        - link "Customers" [ref=f5e27] [cursor=pointer]:
+          - /url: /customers
+        - link "Pipeline Kanban" [ref=f5e34] [cursor=pointer]:
+          - /url: /pipeline
+        - link "Interactions" [ref=f5e38] [cursor=pointer]:
+          - /url: /interactions
+        - link "Follow-ups" [ref=f5e43] [cursor=pointer]:
+          - /url: /followups
+        - link "Analytics & ML" [ref=f5e49] [cursor=pointer]:
+          - /url: /analytics
+        - link "Knowledge RAG" [ref=f5e54] [cursor=pointer]:
+          - /url: /knowledge
+        - link "Agent Operations" [active] [ref=f5e59] [cursor=pointer]:
+          - /url: /agents
+        - link "Approval Center 7" [ref=f5e65] [cursor=pointer]:
+          - /url: /approvals
+          - generic [ref=f5e66]: Approval Center
+          - generic [ref=f5e71]: "7"
+      - generic [ref=f5e73]:
+        - generic [ref=f5e74]:
+          - paragraph [ref=f5e75]: Sarah Administrator
+          - paragraph [ref=f5e76]: admin
+        - button "Sign Out" [ref=f5e77] [cursor=pointer]
+    - generic [ref=f5e81]:
+      - banner [ref=f5e82]:
+        - generic [ref=f5e83]:
+          - generic [ref=f5e84]: "CRM Core: Online"
+          - generic [ref=f5e86]: "ADK Multi-Agent & RAG: Ready"
+        - generic [ref=f5e89]:
+          - button "Quick Actions & Search... K" [ref=f5e90] [cursor=pointer]:
+            - generic [ref=f5e94]: Quick Actions & Search...
+            - generic [ref=f5e95]: K
+          - link "AI Assistant" [ref=f5e98] [cursor=pointer]:
+            - /url: /assistant
+          - generic [ref=f5e103]:
+            - text: "Role:"
+            - strong [ref=f5e106]: admin
+      - main [ref=f5e107]:
+        - generic [ref=f5e1135]:
+          - generic [ref=f5e1136]:
+            - generic [ref=f5e1137]:
+              - heading "Agent Operations Center (Module 9)" [level=1] [ref=f5e1138]
+              - paragraph [ref=f5e1142]: Google ADK multi-agent runtime telemetry, tool execution histories, and session traces
+            - generic [ref=f5e1143]:
+              - 'generic "AI/ML Provenance: Generated via LLM (Gemini 2.5)" [ref=f5e1144]': LLM (Gemini 2.5)
+              - button "Refresh runs" [ref=f5e1156] [cursor=pointer]
+          - generic [ref=f5e1162]:
+            - generic [ref=f5e1163]:
+              - generic [ref=f5e1164]: Root Coordinator
+              - generic [ref=f5e1169]:
+                - heading "CRM Coordinator (Root)" [level=4] [ref=f5e1170]
+                - paragraph [ref=f5e1171]: Routes queries, wraps sub-agents as AgentTools, drafts human approvals.
+              - paragraph [ref=f5e1173]: "Tools: 6 permitted"
+            - generic [ref=f5e1174]:
+              - generic [ref=f5e1175]: Specialist
+              - generic [ref=f5e1180]:
+                - heading "Lead Intelligence" [level=4] [ref=f5e1181]
+                - paragraph [ref=f5e1182]: Evaluates lead velocity, computes dual rule/ML scores, tracks touchpoints.
+              - paragraph [ref=f5e1184]: "Tools: 3 permitted"
+            - generic [ref=f5e1185]:
+              - generic [ref=f5e1186]: Specialist
+              - generic [ref=f5e1191]:
+                - heading "Customer Intelligence" [level=4] [ref=f5e1192]
+                - paragraph [ref=f5e1193]: Monitors account health, predicts churn probability, surfaces SHAP factors.
+              - paragraph [ref=f5e1195]: "Tools: 3 permitted"
+            - generic [ref=f5e1196]:
+              - generic [ref=f5e1197]: Specialist
+              - generic [ref=f5e1202]:
+                - heading "Sales Intelligence" [level=4] [ref=f5e1203]
+                - paragraph [ref=f5e1204]: Analyzes pipeline bottlenecks, stalled opportunities, and stage velocities.
+              - paragraph [ref=f5e1206]: "Tools: 2 permitted"
+            - generic [ref=f5e1207]:
+              - generic [ref=f5e1208]: Grounded RAG
+              - generic [ref=f5e1213]:
+                - heading "Knowledge RAG Agent" [level=4] [ref=f5e1214]
+                - paragraph [ref=f5e1215]: Retrieves customer context from 768-dim embeddings with citations.
+              - paragraph [ref=f5e1217]: "Tools: 1 permitted"
+          - generic [ref=f5e1218]:
+            - generic [ref=f5e1219]:
+              - heading "Dispatch Agent Task" [level=3] [ref=f5e1223]
+              - paragraph [ref=f5e1224]: Trigger a controlled agent run directly through the Google ADK execution harness
+            - generic [ref=f5e1226]:
+              - combobox [ref=f5e1227]:
+                - option "Coordinator (Full Workflow)" [selected]
+                - option "Lead Specialist Only"
+                - option "Customer Specialist Only"
+                - option "Sales Specialist Only"
+                - option "Knowledge RAG Only"
+              - textbox "Enter instruction for agent harness..." [ref=f5e1228]
+              - button "Run Task" [ref=f5e1229] [cursor=pointer]
+          - generic [ref=f5e1232]:
+            - generic [ref=f5e1234]:
+              - heading "Execution Run History" [level=3] [ref=f5e1238]
+              - generic [ref=f5e1239]: 15 Recorded Runs
+            - table [ref=f5e1242]:
+              - rowgroup [ref=f5e1243]:
+                - row [ref=f5e1244]:
+                  - columnheader "Agent" [ref=f5e1245]
+                  - columnheader "Prompt" [ref=f5e1246]
+                  - columnheader "Status" [ref=f5e1247]
+                  - columnheader "Tools Invoked" [ref=f5e1248]
+                  - columnheader "Executed At" [ref=f5e1249]
+                  - columnheader "Inspection" [ref=f5e1250]
+              - rowgroup [ref=f5e1251]:
+                - row [ref=f5e1252]:
+                  - cell "crm_coordinator" [ref=f5e1253]
+                  - cell [ref=f5e1254]
+                  - cell "Completed" [ref=f5e1255]
+                  - cell "3 tools" [ref=f5e1257]
+                  - cell "Nov 20, 01:21 PM" [ref=f5e1259]
+                  - cell [ref=f5e1260]:
+                    - button "View Logs" [ref=f5e1261] [cursor=pointer]
+                - row [ref=f5e1262]:
+                  - cell "sales_intelligence" [ref=f5e1263]
+                  - cell [ref=f5e1264]
+                  - cell "Completed" [ref=f5e1265]
+                  - cell "0 tools" [ref=f5e1267]
+                  - cell "Nov 20, 11:55 AM" [ref=f5e1269]
+                  - cell [ref=f5e1270]:
+                    - button "View Logs" [ref=f5e1271] [cursor=pointer]
+                - row [ref=f5e1272]:
+                  - cell "crm_coordinator" [ref=f5e1273]
+                  - cell [ref=f5e1274]
+                  - cell "Completed" [ref=f5e1275]
+                  - cell "3 tools" [ref=f5e1277]
+                  - cell "Nov 20, 11:47 AM" [ref=f5e1279]
+                  - cell [ref=f5e1280]:
+                    - button "View Logs" [ref=f5e1281] [cursor=pointer]
+                - row [ref=f5e1282]:
+                  - cell "crm_coordinator" [ref=f5e1283]
+                  - cell [ref=f5e1284]
+                  - cell "Completed" [ref=f5e1285]
+                  - cell "0 tools" [ref=f5e1287]
+                  - cell "Nov 20, 11:40 AM" [ref=f5e1289]
+                  - cell [ref=f5e1290]:
+                    - button "View Logs" [ref=f5e1291] [cursor=pointer]
+                - row [ref=f5e1292]:
+                  - cell "crm_coordinator" [ref=f5e1293]
+                  - cell [ref=f5e1294]
+                  - cell "Completed" [ref=f5e1295]
+                  - cell "3 tools" [ref=f5e1297]
+                  - cell "Nov 20, 10:47 AM" [ref=f5e1299]
+                  - cell [ref=f5e1300]:
+                    - button "View Logs" [ref=f5e1301] [cursor=pointer]
+                - row [ref=f5e1302]:
+                  - cell "crm_coordinator" [ref=f5e1303]
+                  - cell [ref=f5e1304]
+                  - cell "Completed" [ref=f5e1305]
+                  - cell "3 tools" [ref=f5e1307]
+                  - cell "Nov 20, 10:45 AM" [ref=f5e1309]
+                  - cell [ref=f5e1310]:
+                    - button "View Logs" [ref=f5e1311] [cursor=pointer]
+                - row [ref=f5e1312]:
+                  - cell "crm_coordinator" [ref=f5e1313]
+                  - cell [ref=f5e1314]
+                  - cell "Completed" [ref=f5e1315]
+                  - cell "3 tools" [ref=f5e1317]
+                  - cell "Nov 20, 10:39 AM" [ref=f5e1319]
+                  - cell [ref=f5e1320]:
+                    - button "View Logs" [ref=f5e1321] [cursor=pointer]
+                - row [ref=f5e1322]:
+                  - cell "crm_coordinator" [ref=f5e1323]
+                  - cell [ref=f5e1324]
+                  - cell "Completed" [ref=f5e1325]
+                  - cell "0 tools" [ref=f5e1327]
+                  - cell "Nov 20, 10:08 AM" [ref=f5e1329]
+                  - cell [ref=f5e1330]:
+                    - button "View Logs" [ref=f5e1331] [cursor=pointer]
+                - row [ref=f5e1332]:
+                  - cell "crm_coordinator" [ref=f5e1333]
+                  - cell [ref=f5e1334]
+                  - cell "Completed" [ref=f5e1335]
+                  - cell "0 tools" [ref=f5e1337]
+                  - cell "Nov 19, 09:49 AM" [ref=f5e1339]
+                  - cell [ref=f5e1340]:
+                    - button "View Logs" [ref=f5e1341] [cursor=pointer]
+                - row [ref=f5e1342]:
+                  - cell "crm_coordinator" [ref=f5e1343]
+                  - cell [ref=f5e1344]
+                  - cell "Completed" [ref=f5e1345]
+                  - cell "3 tools" [ref=f5e1347]
+                  - cell "Nov 19, 09:47 AM" [ref=f5e1349]
+                  - cell [ref=f5e1350]:
+                    - button "View Logs" [ref=f5e1351] [cursor=pointer]
+                - row [ref=f5e1352]:
+                  - cell "crm_coordinator" [ref=f5e1353]
+                  - cell [ref=f5e1354]
+                  - cell "Completed" [ref=f5e1355]
+                  - cell "3 tools" [ref=f5e1357]
+                  - cell "Nov 18, 12:22 PM" [ref=f5e1359]
+                  - cell [ref=f5e1360]:
+                    - button "View Logs" [ref=f5e1361] [cursor=pointer]
+                - row [ref=f5e1362]:
+                  - cell "crm_coordinator" [ref=f5e1363]
+                  - cell [ref=f5e1364]
+                  - cell "Completed" [ref=f5e1365]
+                  - cell "0 tools" [ref=f5e1367]
+                  - cell "Nov 18, 12:21 PM" [ref=f5e1369]
+                  - cell [ref=f5e1370]:
+                    - button "View Logs" [ref=f5e1371] [cursor=pointer]
+                - row [ref=f5e1372]:
+                  - cell "crm_coordinator" [ref=f5e1373]
+                  - cell [ref=f5e1374]
+                  - cell "Completed" [ref=f5e1375]
+                  - cell "0 tools" [ref=f5e1377]
+                  - cell "Nov 18, 12:20 PM" [ref=f5e1379]
+                  - cell [ref=f5e1380]:
+                    - button "View Logs" [ref=f5e1381] [cursor=pointer]
+                - row [ref=f5e1382]:
+                  - cell "crm_coordinator" [ref=f5e1383]
+                  - cell [ref=f5e1384]
+                  - cell "Completed" [ref=f5e1385]
+                  - cell "3 tools" [ref=f5e1387]
+                  - cell "Nov 18, 12:12 PM" [ref=f5e1389]
+                  - cell [ref=f5e1390]:
+                    - button "View Logs" [ref=f5e1391] [cursor=pointer]
+                - row [ref=f5e1392]:
+                  - cell "crm_coordinator" [ref=f5e1393]
+                  - cell [ref=f5e1394]
+                  - cell "Completed" [ref=f5e1395]
+                  - cell "3 tools" [ref=f5e1397]
+                  - cell "Nov 18, 12:11 PM" [ref=f5e1399]
+                  - cell [ref=f5e1400]:
+                    - button "View Logs" [ref=f5e1401] [cursor=pointer]
+  - alert [ref=f5e6]

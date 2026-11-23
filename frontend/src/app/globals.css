@@ -6,11 +6,86 @@
   --background: #f8fafc;
   --foreground: #0f172a;
   --border: #e2e8f0;
+
+  --crm-ink: #16181c;
+  --crm-muted: #4a4f58;
+  --crm-line: rgb(20 24 32 / 12%);
+  --crm-rim: rgb(255 255 255 / 60%);
+  --crm-edge-light: rgb(255 255 255 / 85%);
+  --crm-edge-shade: rgb(20 24 32 / 12%);
+  --crm-gloss: rgb(255 255 255 / 40%);
+  --crm-card: rgb(246 248 250 / 55%);
+  --crm-raised: rgb(252 253 254 / 86%);
+  --crm-inner: rgb(248 249 251 / 45%);
+  --crm-shadow: 18 22 30;
+  --crm-coral: #b4412e;
+  --crm-teal: #0b6b57;
+  --crm-amber: #9a6a00;
+  --crm-focus: #3b5a8c;
+  color-scheme: light;
 }
 
+html, body { min-height: 100%; }
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  -webkit-font-smoothing: antialiased;
+  color: var(--crm-ink);
+  font-family: var(--font-manrope), system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  background: #e9ecf0 url("/bg-chrome-wave.jpg") center 55% / cover no-repeat fixed;
+}
+
+/* Frosted glass surface: sidebar, top bar, cards, panels */
+.crm-glass {
+  border: 1px solid var(--crm-rim);
+  background:
+    linear-gradient(150deg, var(--crm-gloss), transparent 40% 75%, var(--crm-gloss)),
+    var(--crm-card);
+  box-shadow:
+    inset 1px 1px 1px var(--crm-edge-light),
+    inset -1px -1px 1px var(--crm-edge-shade),
+    0 8px 24px rgb(var(--crm-shadow) / 12%);
+  backdrop-filter: blur(16px) saturate(1.3);
+  -webkit-backdrop-filter: blur(16px) saturate(1.3);
+}
+/* Stronger glass: modals, command palette, dropdowns */
+.crm-glass-strong {
+  border: 1px solid var(--crm-rim);
+  background: var(--crm-raised);
+  box-shadow:
+    inset 1px 1px 1px var(--crm-edge-light),
+    0 24px 70px rgb(var(--crm-shadow) / 28%);
+  backdrop-filter: blur(24px) saturate(1.3);
+  -webkit-backdrop-filter: blur(24px) saturate(1.3);
+}
+/* Inner tiles inside cards */
+.crm-tile {
+  border: 1px solid var(--crm-line);
+  background: var(--crm-inner);
+  box-shadow: inset 0 1px 0 var(--crm-gloss);
+  border-radius: 16px;
+}
+.crm-btn-primary, .crm-btn-secondary {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  border-radius: 999px; padding: .5rem 1rem; font-size: .75rem; font-weight: 700;
+  border: 1px solid transparent; transition: filter .2s, background .2s;
+}
+.crm-btn-primary { background: #1c1f24; color: #f7f8fa; }
+.crm-btn-primary:hover { filter: brightness(1.25); }
+.crm-btn-secondary { background: var(--crm-raised); color: var(--crm-ink); border-color: var(--crm-rim); }
+.crm-btn-secondary:hover { background: #fff; }
+.crm-btn-primary:disabled, .crm-btn-secondary:disabled { opacity: .5; cursor: not-allowed; }
+.crm-input {
+  background: var(--crm-inner); border: 1px solid var(--crm-line); border-radius: 12px;
+  color: var(--crm-ink); padding: .5rem .75rem; font-size: .8rem;
+}
+.crm-input::placeholder { color: var(--crm-muted); opacity: 1; }
+.crm-input:focus-visible, .crm-glass :focus-visible { outline: 2px solid var(--crm-focus); outline-offset: 2px; }
+/* Pills / badges */
+.crm-pill {
+  display: inline-flex; align-items: center; gap: .3rem; border-radius: 999px;
+  padding: .15rem .55rem; font-size: 10px; font-weight: 700;
+  background: var(--crm-inner); border: 1px solid var(--crm-line); color: var(--crm-muted);
+}
+* { scrollbar-width: thin; scrollbar-color: var(--crm-line) transparent; }
+@media (prefers-reduced-transparency: reduce) {
+  .crm-glass, .crm-glass-strong { background: #eceef1; backdrop-filter: none; -webkit-backdrop-filter: none; }
 }

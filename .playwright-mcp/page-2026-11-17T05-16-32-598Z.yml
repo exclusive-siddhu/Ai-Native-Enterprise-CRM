@@ -1,0 +1,135 @@
+- generic [active] [ref=f6e1]:
+  - generic [ref=f6e2]:
+    - complementary [ref=f6e7]:
+      - generic [ref=f6e8]:
+        - generic [ref=f6e9]: AI
+        - generic [ref=f6e10]:
+          - heading "Enterprise CRM" [level=1] [ref=f6e11]
+          - text: Agentic & Grounded
+      - navigation [ref=f6e12]:
+        - link "Dashboard" [ref=f6e13] [cursor=pointer]:
+          - /url: /dashboard
+        - link "Leads" [ref=f6e21] [cursor=pointer]:
+          - /url: /leads
+        - link "Customers" [ref=f6e27] [cursor=pointer]:
+          - /url: /customers
+        - link "Pipeline Kanban" [ref=f6e34] [cursor=pointer]:
+          - /url: /pipeline
+        - link "Interactions" [ref=f6e38] [cursor=pointer]:
+          - /url: /interactions
+        - link "Follow-ups" [ref=f6e43] [cursor=pointer]:
+          - /url: /followups
+        - link "Analytics & ML" [ref=f6e49] [cursor=pointer]:
+          - /url: /analytics
+        - link "Knowledge RAG" [ref=f6e54] [cursor=pointer]:
+          - /url: /knowledge
+        - link "AI Assistant" [ref=f6e59] [cursor=pointer]:
+          - /url: /assistant
+        - link "Agent Operations" [ref=f6e65] [cursor=pointer]:
+          - /url: /agents
+        - link "Approval Center" [ref=f6e71] [cursor=pointer]:
+          - /url: /approvals
+      - generic [ref=f6e78]:
+        - generic [ref=f6e79]:
+          - paragraph [ref=f6e80]: Sarah Administrator
+          - paragraph [ref=f6e81]: admin
+        - button "Sign Out" [ref=f6e82] [cursor=pointer]
+    - generic [ref=f6e86]:
+      - banner [ref=f6e87]:
+        - generic [ref=f6e88]:
+          - generic [ref=f6e89]: "CRM Core: Online"
+          - generic [ref=f6e91]: "ADK Multi-Agent & RAG: Ready"
+        - generic [ref=f6e96]:
+          - text: "Role:"
+          - strong [ref=f6e99]: admin
+      - main [ref=f6e100]:
+        - generic [ref=f6e101]:
+          - generic [ref=f6e102]:
+            - generic [ref=f6e103]:
+              - heading "Leads Intelligence" [level=1] [ref=f6e104]
+              - paragraph [ref=f6e105]: Dual rule-based & ML propensity scoring with transparent provenance
+            - button "Create Lead" [ref=f6e106] [cursor=pointer]
+          - generic [ref=f6e110]:
+            - generic [ref=f6e112]:
+              - textbox "Search leads by name, email, company..." [ref=f6e117]
+              - generic [ref=f6e118]:
+                - combobox [ref=f6e120]:
+                  - option "All Statuses" [selected]
+                  - option "New"
+                  - option "Contacted"
+                  - option "Qualified"
+                  - option "Unqualified"
+                  - option "Converted"
+                - button "Refresh" [ref=f6e121] [cursor=pointer]
+            - table [ref=f6e270]:
+              - rowgroup [ref=f6e271]:
+                - row [ref=f6e272]:
+                  - columnheader "Lead" [ref=f6e273]
+                  - columnheader "Company" [ref=f6e274]
+                  - columnheader "Status" [ref=f6e275]
+                  - columnheader "Lead Score" [ref=f6e276]
+                  - columnheader "Source Provenance" [ref=f6e277]
+                  - columnheader "Created" [ref=f6e278]
+                  - columnheader "Actions" [ref=f6e279]
+              - rowgroup [ref=f6e280]:
+                - row [ref=f6e281]:
+                  - cell "Jordan Bell jordan.bell@apextech.io" [ref=f6e282]:
+                    - generic [ref=f6e283]: Jordan Bell
+                    - generic [ref=f6e284]: jordan.bell@apextech.io
+                  - cell "ApexTech Innovations technology" [ref=f6e288]:
+                    - generic [ref=f6e289]: ApexTech Innovations
+                    - generic [ref=f6e290]: technology
+                  - cell "New" [ref=f6e291]
+                  - cell "N/A" [ref=f6e293]
+                  - cell "Rule-Based" [ref=f6e296]:
+                    - 'generic "AI/ML Provenance: Generated via Rule-Based" [ref=f6e297]': Rule-Based
+                  - cell "Nov 17, 2026" [ref=f6e301]
+                  - cell [ref=f6e302]:
+                    - button "Recompute Lead Score" [ref=f6e303] [cursor=pointer]
+                    - button "Convert" [ref=f6e309] [cursor=pointer]
+                - row [ref=f6e313]:
+                  - cell "Elena Rostova e.rostova@globalcapital.com" [ref=f6e314]:
+                    - generic [ref=f6e315]: Elena Rostova
+                    - generic [ref=f6e316]: e.rostova@globalcapital.com
+                  - cell "Global Capital Partners finance" [ref=f6e320]:
+                    - generic [ref=f6e321]: Global Capital Partners
+                    - generic [ref=f6e322]: finance
+                  - cell "Contacted" [ref=f6e323]
+                  - cell "N/A" [ref=f6e325]
+                  - cell "ML Model (scikit-learn)" [ref=f6e328]:
+                    - 'generic "AI/ML Provenance: Generated via ML Model (scikit-learn)" [ref=f6e329]': ML Model (scikit-learn)
+                  - cell "Nov 17, 2026" [ref=f6e334]
+                  - cell [ref=f6e335]:
+                    - button "Recompute Lead Score" [ref=f6e336] [cursor=pointer]
+                    - button "Convert" [ref=f6e342] [cursor=pointer]
+                - row [ref=f6e346]:
+                  - cell "Marcus Vance marcus@retailflow.net" [ref=f6e347]:
+                    - generic [ref=f6e348]: Marcus Vance
+                    - generic [ref=f6e349]: marcus@retailflow.net
+                  - cell "RetailFlow Logistics retail" [ref=f6e353]:
+                    - generic [ref=f6e354]: RetailFlow Logistics
+                    - generic [ref=f6e355]: retail
+                  - cell "Contacted" [ref=f6e356]
+                  - cell "N/A" [ref=f6e358]
+                  - cell "Rule-Based" [ref=f6e361]:
+                    - 'generic "AI/ML Provenance: Generated via Rule-Based" [ref=f6e362]': Rule-Based
+                  - cell "Nov 17, 2026" [ref=f6e366]
+                  - cell [ref=f6e367]:
+                    - button "Recompute Lead Score" [ref=f6e368] [cursor=pointer]
+                    - button "Convert" [ref=f6e374] [cursor=pointer]
+                - row [ref=f6e378]:
+                  - cell "Chloe Bennett chloe92@gmail.com" [ref=f6e379]:
+                    - generic [ref=f6e380]: Chloe Bennett
+                    - generic [ref=f6e381]: chloe92@gmail.com
+                  - cell "Bennett Consulting other" [ref=f6e385]:
+                    - generic [ref=f6e386]: Bennett Consulting
+                    - generic [ref=f6e387]: other
+                  - cell "New" [ref=f6e388]
+                  - cell "N/A" [ref=f6e390]
+                  - cell "Rule-Based" [ref=f6e393]:
+                    - 'generic "AI/ML Provenance: Generated via Rule-Based" [ref=f6e394]': Rule-Based
+                  - cell "Nov 17, 2026" [ref=f6e398]
+                  - cell [ref=f6e399]:
+                    - button "Recompute Lead Score" [ref=f6e400] [cursor=pointer]
+                    - button "Convert" [ref=f6e406] [cursor=pointer]
+  - alert [ref=f6e6]

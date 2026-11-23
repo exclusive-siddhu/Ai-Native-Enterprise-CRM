@@ -1,0 +1,18 @@
+[     323ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:38560
+[     396ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://clerk.example.com/npm/@clerk/ui@1/dist/ui.browser.js:1
+[     397ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://clerk.example.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js:1
+[     627ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://clerk.example.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js:1
+[     952ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://clerk.example.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js:1
+[    1519ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://clerk.example.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js:1
+[    2384ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://clerk.example.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js:1
+[    3692ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://clerk.example.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js:1
+[    6701ms] [WARNING] The resource https://clerk.example.com/npm/@clerk/ui@1/dist/ui.browser.js was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://127.0.0.1:3000/sign-in:1
+[    7487ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://clerk.example.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js:1
+[    7488ms] ClerkRuntimeError: Clerk: Failed to load Clerk JS, failed to load script: https://clerk.example.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js
+
+(code="failed_to_load_clerk_js")
+
+
+    at rejectWith (webpack-internal:///(app-pages-browser)/./node_modules/@clerk/shared/dist/loadClerkJsScript.mjs:90:32)
+    at eval (webpack-internal:///(app-pages-browser)/./node_modules/@clerk/shared/dist/loadClerkJsScript.mjs:115:9)
+[   10504ms] [WARNING] The resource https://clerk.example.com/npm/@clerk/ui@1/dist/ui.browser.js was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://127.0.0.1:3000/sign-in:1

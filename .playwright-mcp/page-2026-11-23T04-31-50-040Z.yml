@@ -1,0 +1,153 @@
+- generic [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - complementary [ref=f2e7]:
+      - generic [ref=f2e8]:
+        - generic [ref=f2e9]: AI
+        - generic [ref=f2e10]:
+          - heading "Enterprise CRM" [level=1] [ref=f2e11]
+          - text: Agentic & Grounded
+      - navigation [ref=f2e12]:
+        - link "Dashboard" [ref=f2e13] [cursor=pointer]:
+          - /url: /dashboard
+        - link "Leads" [ref=f2e21] [cursor=pointer]:
+          - /url: /leads
+        - link "Customers" [ref=f2e27] [cursor=pointer]:
+          - /url: /customers
+        - link "Pipeline Kanban" [ref=f2e34] [cursor=pointer]:
+          - /url: /pipeline
+        - link "Interactions" [ref=f2e38] [cursor=pointer]:
+          - /url: /interactions
+        - link "Follow-ups" [ref=f2e43] [cursor=pointer]:
+          - /url: /followups
+        - link "Analytics & ML" [ref=f2e49] [cursor=pointer]:
+          - /url: /analytics
+        - link "Knowledge RAG" [ref=f2e54] [cursor=pointer]:
+          - /url: /knowledge
+        - link "Agent Operations" [ref=f2e59] [cursor=pointer]:
+          - /url: /agents
+        - link "Approval Center 8" [active] [ref=f2e65] [cursor=pointer]:
+          - /url: /approvals
+          - generic [ref=f2e66]: Approval Center
+          - generic [ref=f2e71]: "8"
+      - generic [ref=f2e73]:
+        - generic [ref=f2e74]:
+          - paragraph [ref=f2e75]: Sarah Administrator
+          - paragraph [ref=f2e76]: admin
+        - button "Sign Out" [ref=f2e77] [cursor=pointer]
+    - generic [ref=f2e81]:
+      - banner [ref=f2e82]:
+        - generic [ref=f2e83]:
+          - generic [ref=f2e84]: "CRM Core: Online"
+          - generic [ref=f2e86]: "ADK Multi-Agent & RAG: Ready"
+        - generic [ref=f2e89]:
+          - button "Quick Actions & Search... K" [ref=f2e90] [cursor=pointer]:
+            - generic [ref=f2e94]: Quick Actions & Search...
+            - generic [ref=f2e95]: K
+          - link "AI Assistant" [ref=f2e98] [cursor=pointer]:
+            - /url: /assistant
+          - generic [ref=f2e103]:
+            - text: "Role:"
+            - strong [ref=f2e106]: admin
+      - main [ref=f2e107]:
+        - generic [ref=f2e1682]:
+          - generic [ref=f2e1683]:
+            - generic [ref=f2e1684]:
+              - heading "Human-in-the-Loop Approval Center" [level=1] [ref=f2e1685]
+              - paragraph [ref=f2e1689]: "Authoritative gate for proposed agent mutations: follow-ups, stage progressions, and emails"
+            - button "Refresh approvals" [ref=f2e1691] [cursor=pointer]
+          - generic [ref=f2e1697]:
+            - button "Pending (8)" [ref=f2e1698] [cursor=pointer]
+            - button "Executed (0)" [ref=f2e1699] [cursor=pointer]
+            - button "Rejected (0)" [ref=f2e1700] [cursor=pointer]
+            - button "All (8)" [ref=f2e1701] [cursor=pointer]
+          - table [ref=f2e1705]:
+            - rowgroup [ref=f2e1706]:
+              - row [ref=f2e1707]:
+                - columnheader "Proposed Action" [ref=f2e1708]
+                - columnheader "Agent / Creator" [ref=f2e1709]
+                - columnheader "Status" [ref=f2e1710]
+                - columnheader "Created" [ref=f2e1711]
+                - columnheader "Payload Preview" [ref=f2e1712]
+                - columnheader "Decision" [ref=f2e1713]
+            - rowgroup [ref=f2e1714]:
+              - row [ref=f2e1715]:
+                - cell "create followup" [ref=f2e1716]
+                - cell "crm_coordinator" [ref=f2e1717]
+                - cell "Pending Review" [ref=f2e1723]
+                - cell "Nov 20, 01:21 PM" [ref=f2e1725]
+                - cell [ref=f2e1726]:
+                  - button "Inspect Payload" [ref=f2e1727] [cursor=pointer]
+                - cell [ref=f2e1731]:
+                  - button "Approve" [ref=f2e1732] [cursor=pointer]
+                  - button "Reject" [ref=f2e1736] [cursor=pointer]
+              - row [ref=f2e1741]:
+                - cell "create followup" [ref=f2e1742]
+                - cell "crm_coordinator" [ref=f2e1743]
+                - cell "Pending Review" [ref=f2e1749]
+                - cell "Nov 20, 11:47 AM" [ref=f2e1751]
+                - cell [ref=f2e1752]:
+                  - button "Inspect Payload" [ref=f2e1753] [cursor=pointer]
+                - cell [ref=f2e1757]:
+                  - button "Approve" [ref=f2e1758] [cursor=pointer]
+                  - button "Reject" [ref=f2e1762] [cursor=pointer]
+              - row [ref=f2e1767]:
+                - cell "create followup" [ref=f2e1768]
+                - cell "crm_coordinator" [ref=f2e1769]
+                - cell "Pending Review" [ref=f2e1775]
+                - cell "Nov 20, 10:45 AM" [ref=f2e1777]
+                - cell [ref=f2e1778]:
+                  - button "Inspect Payload" [ref=f2e1779] [cursor=pointer]
+                - cell [ref=f2e1783]:
+                  - button "Approve" [ref=f2e1784] [cursor=pointer]
+                  - button "Reject" [ref=f2e1788] [cursor=pointer]
+              - row [ref=f2e1793]:
+                - cell "create followup" [ref=f2e1794]
+                - cell "crm_coordinator" [ref=f2e1795]
+                - cell "Pending Review" [ref=f2e1801]
+                - cell "Nov 20, 10:39 AM" [ref=f2e1803]
+                - cell [ref=f2e1804]:
+                  - button "Inspect Payload" [ref=f2e1805] [cursor=pointer]
+                - cell [ref=f2e1809]:
+                  - button "Approve" [ref=f2e1810] [cursor=pointer]
+                  - button "Reject" [ref=f2e1814] [cursor=pointer]
+              - row [ref=f2e1819]:
+                - cell "create followup" [ref=f2e1820]
+                - cell "crm_coordinator" [ref=f2e1821]
+                - cell "Pending Review" [ref=f2e1827]
+                - cell "Nov 19, 09:47 AM" [ref=f2e1829]
+                - cell [ref=f2e1830]:
+                  - button "Inspect Payload" [ref=f2e1831] [cursor=pointer]
+                - cell [ref=f2e1835]:
+                  - button "Approve" [ref=f2e1836] [cursor=pointer]
+                  - button "Reject" [ref=f2e1840] [cursor=pointer]
+              - row [ref=f2e1845]:
+                - cell "create followup" [ref=f2e1846]
+                - cell "crm_coordinator" [ref=f2e1847]
+                - cell "Pending Review" [ref=f2e1853]
+                - cell "Nov 18, 12:22 PM" [ref=f2e1855]
+                - cell [ref=f2e1856]:
+                  - button "Inspect Payload" [ref=f2e1857] [cursor=pointer]
+                - cell [ref=f2e1861]:
+                  - button "Approve" [ref=f2e1862] [cursor=pointer]
+                  - button "Reject" [ref=f2e1866] [cursor=pointer]
+              - row [ref=f2e1871]:
+                - cell "create followup" [ref=f2e1872]
+                - cell "crm_coordinator" [ref=f2e1873]
+                - cell "Pending Review" [ref=f2e1879]
+                - cell "Nov 18, 12:12 PM" [ref=f2e1881]
+                - cell [ref=f2e1882]:
+                  - button "Inspect Payload" [ref=f2e1883] [cursor=pointer]
+                - cell [ref=f2e1887]:
+                  - button "Approve" [ref=f2e1888] [cursor=pointer]
+                  - button "Reject" [ref=f2e1892] [cursor=pointer]
+              - row [ref=f2e1897]:
+                - cell "create followup" [ref=f2e1898]
+                - cell "crm_coordinator" [ref=f2e1899]
+                - cell "Pending Review" [ref=f2e1905]
+                - cell "Nov 18, 12:11 PM" [ref=f2e1907]
+                - cell [ref=f2e1908]:
+                  - button "Inspect Payload" [ref=f2e1909] [cursor=pointer]
+                - cell [ref=f2e1913]:
+                  - button "Approve" [ref=f2e1914] [cursor=pointer]
+                  - button "Reject" [ref=f2e1918] [cursor=pointer]
+  - alert [ref=f2e6]

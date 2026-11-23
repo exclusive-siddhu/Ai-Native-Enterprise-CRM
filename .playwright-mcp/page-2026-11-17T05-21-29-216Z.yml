@@ -1,0 +1,105 @@
+- generic [active] [ref=f12e1]:
+  - generic [ref=f12e2]:
+    - complementary [ref=f12e7]:
+      - generic [ref=f12e8]:
+        - generic [ref=f12e9]: AI
+        - generic [ref=f12e10]:
+          - heading "Enterprise CRM" [level=1] [ref=f12e11]
+          - text: Agentic & Grounded
+      - navigation [ref=f12e12]:
+        - link "Dashboard" [ref=f12e13] [cursor=pointer]:
+          - /url: /dashboard
+        - link "Leads" [ref=f12e21] [cursor=pointer]:
+          - /url: /leads
+        - link "Customers" [ref=f12e27] [cursor=pointer]:
+          - /url: /customers
+        - link "Pipeline Kanban" [ref=f12e34] [cursor=pointer]:
+          - /url: /pipeline
+        - link "Interactions" [ref=f12e38] [cursor=pointer]:
+          - /url: /interactions
+        - link "Follow-ups" [ref=f12e43] [cursor=pointer]:
+          - /url: /followups
+        - link "Analytics & ML" [ref=f12e49] [cursor=pointer]:
+          - /url: /analytics
+        - link "Knowledge RAG" [ref=f12e54] [cursor=pointer]:
+          - /url: /knowledge
+        - link "AI Assistant" [ref=f12e59] [cursor=pointer]:
+          - /url: /assistant
+        - link "Agent Operations" [ref=f12e65] [cursor=pointer]:
+          - /url: /agents
+        - link "Approval Center" [ref=f12e71] [cursor=pointer]:
+          - /url: /approvals
+      - generic [ref=f12e78]:
+        - generic [ref=f12e79]:
+          - paragraph [ref=f12e80]: Sarah Administrator
+          - paragraph [ref=f12e81]: admin
+        - button "Sign Out" [ref=f12e82] [cursor=pointer]
+    - generic [ref=f12e86]:
+      - banner [ref=f12e87]:
+        - generic [ref=f12e88]:
+          - generic [ref=f12e89]: "CRM Core: Online"
+          - generic [ref=f12e91]: "ADK Multi-Agent & RAG: Ready"
+        - generic [ref=f12e96]:
+          - text: "Role:"
+          - strong [ref=f12e99]: admin
+      - main [ref=f12e100]:
+        - generic [ref=f12e101]:
+          - generic [ref=f12e102]:
+            - generic [ref=f12e103]:
+              - heading "Enterprise Knowledge Base & Grounded RAG" [level=1] [ref=f12e104]
+              - paragraph [ref=f12e105]: 768-dimensional pgvector cosine indexing, XML context bounding, and citation verification
+            - generic [ref=f12e106]:
+              - 'generic "AI/ML Provenance: Generated via LLM (Gemini 2.5)" [ref=f12e107]': LLM (Gemini 2.5)
+              - button "Refresh" [ref=f12e119] [cursor=pointer]
+          - generic [ref=f12e125]:
+            - generic [ref=f12e126]:
+              - heading "Ask Customer Knowledge Base (Grounded Q&A)" [level=3] [ref=f12e130]
+              - paragraph [ref=f12e131]: Strictly cites indexed documents with prompt-injection perimeter defense
+            - generic [ref=f12e132]:
+              - generic [ref=f12e133]:
+                - textbox "e.g. What is the standard uptime guarantee and severity-1 SLA in enterprise contracts?" [ref=f12e138]: What is the standard uptime guarantee and response SLA for enterprise tiers?
+                - button "Ask RAG" [ref=f12e139] [cursor=pointer]
+              - generic [ref=f12e194]:
+                - generic [ref=f12e195]:
+                  - generic [ref=f12e196]:
+                    - generic [ref=f12e197]: Grounded in Context
+                    - generic [ref=f12e198]: Retrieved 1 chunk citations
+                  - 'generic "AI/ML Provenance: Generated via LLM (Gemini 2.5)" [ref=f12e199]': LLM (Gemini 2.5)
+                - generic [ref=f12e211]: "Based on Standard_Enterprise_SLA_and_Pricing.txt: Enterprise CRM Service Level Agreement (SLA): Standard enterprise support includes 99.9% uptime guarantee, 24/7 dedicated support phone line, and a 1-hour response SLA for severity-1 incidents. Standard pricing tier starts at $75 per user per month with annual billing. Custom data residency is available in US, EU, and APAC AWS regions at no additional charge."
+                - generic [ref=f12e212]:
+                  - paragraph [ref=f12e213]: "Source Citations:"
+                  - generic [ref=f12e215]:
+                    - generic [ref=f12e216]:
+                      - generic [ref=f12e217]: Standard_Enterprise_SLA_and_Pricing.txt
+                      - generic [ref=f12e221]: "Sim: 41.4%"
+                    - paragraph [ref=f12e222]: "\"Enterprise CRM Service Level Agreement (SLA): Standard enterprise support includes 99.9% uptime guarantee, 24/7 dedicated support phone line, and a 1-hour response SLA for severity-1 incidents. Standa...\""
+          - generic [ref=f12e140]:
+            - generic [ref=f12e142]:
+              - generic [ref=f12e143]:
+                - heading "Upload Document" [level=3] [ref=f12e148]
+                - paragraph [ref=f12e149]: Supports PDF or TXT up to 10MB. Chunks automatically and generates 768-dim embeddings.
+              - generic [ref=f12e151]:
+                - generic [ref=f12e153] [cursor=pointer]:
+                  - paragraph [ref=f12e157]: Click to choose file
+                  - paragraph [ref=f12e158]: PDF, TXT up to 10MB
+                - button "Index Document" [disabled] [ref=f12e159]
+            - generic [ref=f12e164]:
+              - generic [ref=f12e166]:
+                - heading "Indexed Documents" [level=3] [ref=f12e170]
+                - generic [ref=f12e171]: 1 Files
+              - table [ref=f12e174]:
+                - rowgroup [ref=f12e175]:
+                  - row [ref=f12e176]:
+                    - columnheader "Filename" [ref=f12e177]
+                    - columnheader "Type" [ref=f12e178]
+                    - columnheader "Size" [ref=f12e179]
+                    - columnheader "Status" [ref=f12e180]
+                    - columnheader "Uploaded" [ref=f12e181]
+                - rowgroup [ref=f12e182]:
+                  - row [ref=f12e183]:
+                    - cell "Standard_Enterprise_SLA_and_Pricing.txt" [ref=f12e184]
+                    - cell "plain" [ref=f12e189]
+                    - cell "0.5 KB" [ref=f12e190]
+                    - cell "indexed" [ref=f12e191]
+                    - cell "Nov 17, 2026" [ref=f12e193]
+  - alert [ref=f12e6]

@@ -1,0 +1,72 @@
+- generic [ref=f33e1]:
+  - generic [ref=f33e3]:
+    - generic [ref=f33e4]:
+      - generic [ref=f33e5]:
+        - generic [ref=f33e6]: AI
+        - generic [ref=f33e7]:
+          - generic [ref=f33e8]:
+            - heading "AI-Native Enterprise CRM" [level=1] [ref=f33e9]
+            - generic [ref=f33e10]: v1.0.0 · Supabase
+          - paragraph [ref=f33e11]: Google ADK Multi-Agent Orchestration · pgvector RAG · SHAP Explainability
+      - generic [ref=f33e12]: Systems Operational
+    - generic [ref=f33e15]:
+      - generic [ref=f33e16]:
+        - generic [ref=f33e17]:
+          - generic [ref=f33e18]: Next-Generation Enterprise Architecture
+          - heading "Autonomous Agents with Deterministic Governance" [level=2] [ref=f33e21]
+          - paragraph [ref=f33e22]: "Experience an AI CRM built from first principles: specialized Google ADK agents, transparent rule + ML propensity scoring, and a mandatory human approval barrier for high-stakes decisions."
+        - generic [ref=f33e23]:
+          - generic [ref=f33e24]:
+            - generic [ref=f33e25]: ADK Multi-Agent Team
+            - paragraph [ref=f33e30]: Coordinator, Lead Intelligence, Customer Health, and RAG specialists orchestrating customer lifecycles.
+          - generic [ref=f33e31]:
+            - generic [ref=f33e32]: ML Propensity & SHAP
+            - paragraph [ref=f33e44]: Transparent feature weights explain every churn probability and lead score with zero black-box mystery.
+          - generic [ref=f33e45]:
+            - generic [ref=f33e46]: Zero Direct-Write Gate
+            - paragraph [ref=f33e51]: Strict human-in-the-loop gatekeeper. Agents draft actions; authorized managers review and approve.
+          - generic [ref=f33e52]:
+            - generic [ref=f33e53]: Grounded pgvector RAG
+            - paragraph [ref=f33e59]: 768-dim embeddings in Supabase PostgreSQL deliver 100% cited answers without hallucination.
+        - generic [ref=f33e60]:
+          - generic [ref=f33e61]: Live on Supabase Pooler (Port 5432)
+          - generic [ref=f33e65]: FastAPI · Next.js 14
+      - generic [ref=f33e66]:
+        - generic [ref=f33e67]:
+          - generic [ref=f33e69]:
+            - heading "Sign In to Workspace" [level=3] [ref=f33e70]
+            - paragraph [ref=f33e71]: Enter credentials or choose a pre-seeded demo role
+          - generic [ref=f33e76]:
+            - generic [ref=f33e77]:
+              - generic [ref=f33e78]: Corporate Email
+              - textbox "name@crm.internal" [ref=f33e79]: admin@crm.internal
+            - generic [ref=f33e80]:
+              - generic [ref=f33e81]: Password
+              - textbox "••••••••••••" [ref=f33e82]: AdminPass123!
+            - button "Authenticate & Enter Workspace" [ref=f33e83] [cursor=pointer]
+        - generic [ref=f33e87]:
+          - paragraph [ref=f33e88]: "1-Click Pre-Seeded Roles:"
+          - generic [ref=f33e91]:
+            - button [active] [ref=f33e92] [cursor=pointer]:
+              - paragraph [ref=f33e93]: Admin
+              - paragraph [ref=f33e94]: Full System
+            - button [ref=f33e95] [cursor=pointer]:
+              - paragraph [ref=f33e96]: Manager
+              - paragraph [ref=f33e97]: Approvals
+            - button [ref=f33e98] [cursor=pointer]:
+              - paragraph [ref=f33e99]: Sales Rep
+              - paragraph [ref=f33e100]: Pipeline
+      - generic [ref=f33e102]:
+        - generic [ref=f33e103]:
+          - paragraph [ref=f33e104]: 100% Citation Grounding
+          - paragraph [ref=f33e105]: Strict chunk verification & anti-injection
+        - generic [ref=f33e106]:
+          - paragraph [ref=f33e107]: Zero Direct DB Writes
+          - paragraph [ref=f33e108]: Autonomous actions require human sign-off
+        - generic [ref=f33e109]:
+          - paragraph [ref=f33e110]: RandomForest + SHAP
+          - paragraph [ref=f33e111]: Explainable churn risk factor analysis
+        - generic [ref=f33e112]:
+          - paragraph [ref=f33e113]: Enterprise PostgreSQL
+          - paragraph [ref=f33e114]: Multi-tenant RLS & immutable audit logs
+  - alert [ref=f33e115]

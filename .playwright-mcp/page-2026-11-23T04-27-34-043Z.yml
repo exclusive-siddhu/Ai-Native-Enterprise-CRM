@@ -1,0 +1,156 @@
+- generic [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - complementary [ref=f2e7]:
+      - generic [ref=f2e8]:
+        - generic [ref=f2e9]: AI
+        - generic [ref=f2e10]:
+          - heading "Enterprise CRM" [level=1] [ref=f2e11]
+          - text: Agentic & Grounded
+      - navigation [ref=f2e12]:
+        - link "Dashboard" [ref=f2e13] [cursor=pointer]:
+          - /url: /dashboard
+        - link "Leads" [ref=f2e21] [cursor=pointer]:
+          - /url: /leads
+        - link "Customers" [active] [ref=f2e27] [cursor=pointer]:
+          - /url: /customers
+        - link "Pipeline Kanban" [ref=f2e34] [cursor=pointer]:
+          - /url: /pipeline
+        - link "Interactions" [ref=f2e38] [cursor=pointer]:
+          - /url: /interactions
+        - link "Follow-ups" [ref=f2e43] [cursor=pointer]:
+          - /url: /followups
+        - link "Analytics & ML" [ref=f2e49] [cursor=pointer]:
+          - /url: /analytics
+        - link "Knowledge RAG" [ref=f2e54] [cursor=pointer]:
+          - /url: /knowledge
+        - link "Agent Operations" [ref=f2e59] [cursor=pointer]:
+          - /url: /agents
+        - link "Approval Center 8" [ref=f2e65] [cursor=pointer]:
+          - /url: /approvals
+          - generic [ref=f2e66]: Approval Center
+          - generic [ref=f2e71]: "8"
+      - generic [ref=f2e73]:
+        - generic [ref=f2e74]:
+          - paragraph [ref=f2e75]: Sarah Administrator
+          - paragraph [ref=f2e76]: admin
+        - button "Sign Out" [ref=f2e77] [cursor=pointer]
+    - generic [ref=f2e81]:
+      - banner [ref=f2e82]:
+        - generic [ref=f2e83]:
+          - generic [ref=f2e84]: "CRM Core: Online"
+          - generic [ref=f2e86]: "ADK Multi-Agent & RAG: Ready"
+        - generic [ref=f2e89]:
+          - button "Quick Actions & Search... K" [ref=f2e90] [cursor=pointer]:
+            - generic [ref=f2e94]: Quick Actions & Search...
+            - generic [ref=f2e95]: K
+          - link "AI Assistant" [ref=f2e98] [cursor=pointer]:
+            - /url: /assistant
+          - generic [ref=f2e103]:
+            - text: "Role:"
+            - strong [ref=f2e106]: admin
+      - main [ref=f2e107]:
+        - generic [ref=f2e333]:
+          - generic [ref=f2e334]:
+            - generic [ref=f2e335]:
+              - generic [ref=f2e336]:
+                - generic [ref=f2e337]: Three-Column 360° Profile
+                - 'generic "AI/ML Provenance: Generated via ML Model (scikit-learn)" [ref=f2e342]': ML Model (scikit-learn)
+              - heading "Customer 360° & Support Intelligence" [level=1] [ref=f2e347]
+              - paragraph [ref=f2e348]: Left bio & health radar, center live activity feed, right linked deals & contracts. All on one screen.
+            - generic [ref=f2e349]:
+              - button "Refresh accounts" [ref=f2e350] [cursor=pointer]
+              - button "Add Account" [ref=f2e356] [cursor=pointer]
+          - generic [ref=f2e358]:
+            - textbox "Search accounts..." [ref=f2e363]
+            - generic [ref=f2e365]:
+              - button "Audit Enterprise Corp" [ref=f2e366] [cursor=pointer]
+              - button "CloudNova Systems High Churn Risk" [ref=f2e368] [cursor=pointer]:
+                - generic [ref=f2e369]: CloudNova Systems
+                - generic "High Churn Risk" [ref=f2e370]
+              - button "Acme Industrial Corp" [ref=f2e371] [cursor=pointer]
+          - generic [ref=f2e373]:
+            - generic [ref=f2e374]:
+              - generic [ref=f2e375]:
+                - generic [ref=f2e376]:
+                  - generic [ref=f2e377]: AU
+                  - generic [ref=f2e378]:
+                    - heading "Audit Enterprise Corp" [level=3] [ref=f2e379]
+                    - paragraph [ref=f2e380]: "Contact: Audit Customer"
+                - generic [ref=f2e381]:
+                  - generic [ref=f2e382]:
+                    - generic [ref=f2e383]: Account Tier
+                    - generic [ref=f2e384]: Standard
+                  - generic [ref=f2e385]:
+                    - generic [ref=f2e386]: Industry
+                    - generic [ref=f2e387]: technology
+                  - generic [ref=f2e388]:
+                    - generic [ref=f2e389]: Monthly Revenue (MRR)
+                    - generic [ref=f2e390]: $2,500/mo
+                  - generic [ref=f2e391]:
+                    - generic [ref=f2e392]: Customer Since
+                    - generic [ref=f2e393]: Nov 18, 2026
+              - generic [ref=f2e394]:
+                - generic [ref=f2e395]:
+                  - generic [ref=f2e400]:
+                    - heading "Predictive Churn Radar" [level=4] [ref=f2e401]
+                    - paragraph [ref=f2e402]: RandomForest classifier
+                  - 'generic "AI/ML Provenance: Generated via ML Model (scikit-learn)" [ref=f2e403]': ML Model (scikit-learn)
+                - generic [ref=f2e408]:
+                  - generic [ref=f2e409]:
+                    - text: Risk Status
+                    - generic [ref=f2e410]: 0% (Healthy)
+                  - button "Recompute" [ref=f2e415] [cursor=pointer]
+                - generic [ref=f2e421]:
+                  - text: SHAP Explainability Drivers
+                  - generic [ref=f2e422]:
+                    - generic [ref=f2e423]:
+                      - generic [ref=f2e424]: Contract Tenure
+                      - generic [ref=f2e425]: +18% Risk
+                    - generic [ref=f2e426]:
+                      - generic [ref=f2e427]: Ticket Escalation
+                      - generic [ref=f2e428]: +12% Risk
+                    - generic [ref=f2e429]:
+                      - generic [ref=f2e430]: Quarterly Usage
+                      - generic [ref=f2e431]: "-15% Risk"
+            - generic [ref=f2e432]:
+              - generic [ref=f2e433]:
+                - generic [ref=f2e434]:
+                  - heading "AI Account Executive Briefing" [level=4] [ref=f2e438]
+                  - 'generic "AI/ML Provenance: Generated via LLM (Gemini 2.5)" [ref=f2e439]': LLM (Gemini 2.5)
+                - paragraph [ref=f2e451]: "Audit Enterprise Corp has 0 logged interactions on record. High product engagement with upcoming contract milestone. Recommended next step: Schedule executive check-in to mitigate early contract risk factors."
+              - generic [ref=f2e452]:
+                - generic [ref=f2e453]:
+                  - generic [ref=f2e454]: Log Communication / Support Note
+                  - generic [ref=f2e459]: Auto-tagged to Account
+                - generic [ref=f2e460]:
+                  - button "call" [ref=f2e461] [cursor=pointer]
+                  - button "meeting" [ref=f2e462] [cursor=pointer]
+                  - button "email" [ref=f2e463] [cursor=pointer]
+                  - button "note" [ref=f2e464] [cursor=pointer]
+                - generic [ref=f2e465]:
+                  - textbox "Record call notes (e.g. Discussed SLA terms, client requested 24/7 priority support add-on)..." [ref=f2e466]
+                  - button "Post Interaction" [disabled] [ref=f2e468]
+              - generic [ref=f2e472]:
+                - generic [ref=f2e473]:
+                  - generic [ref=f2e474]: Chronological Activity Stream (0)
+                  - generic [ref=f2e475]: Real-time
+                - generic [ref=f2e476]: No interactions logged for this customer yet. Use the logger above to add one!
+            - generic [ref=f2e477]:
+              - generic [ref=f2e478]:
+                - generic [ref=f2e479]:
+                  - generic [ref=f2e480]: Linked Opportunities (0)
+                  - generic [ref=f2e484]: Sales Pipe
+                - paragraph [ref=f2e485]: No deals linked to this account.
+              - generic [ref=f2e486]:
+                - generic [ref=f2e487]:
+                  - generic [ref=f2e488]: Assigned Follow-ups (0)
+                  - generic [ref=f2e491]: Tasks
+                - paragraph [ref=f2e492]: No pending tasks for this account.
+              - generic [ref=f2e493]:
+                - generic [ref=f2e494]:
+                  - generic [ref=f2e495]: Grounded Contract & SLA Assistant
+                  - 'generic "AI/ML Provenance: Generated via LLM (Gemini 2.5)" [ref=f2e499]': LLM (Gemini 2.5)
+                - generic [ref=f2e511]:
+                  - textbox "Ask SLA / Contract question (e.g. What is the SLA response time?)..." [ref=f2e512]
+                  - button "Query Grounded Docs" [disabled] [ref=f2e513]
+  - alert [ref=f2e6]

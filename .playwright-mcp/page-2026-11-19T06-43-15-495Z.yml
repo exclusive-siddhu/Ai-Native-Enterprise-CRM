@@ -1,0 +1,71 @@
+- generic [ref=f27e3]:
+  - generic [ref=f27e4]:
+    - paragraph [ref=f27e6]: Autonomous pipeline intelligence & deterministic human governance.
+    - heading "Manage your customers" [level=1] [ref=f27e8]: Manageyour customers
+    - generic [ref=f27e10]:
+      - generic [ref=f27e12]:
+        - generic [ref=f27e13]:
+          - generic [ref=f27e14]: Total revenue
+          - generic [ref=f27e15]: +18.2%
+        - paragraph [ref=f27e19]: $128,450
+      - generic [ref=f27e21]:
+        - generic [ref=f27e22]: Weekly velocity
+        - generic [ref=f27e23]: Target 94%
+      - generic [ref=f27e32]:
+        - generic [ref=f27e33]:
+          - generic [ref=f27e34]: Active leads
+          - paragraph [ref=f27e41]: 1,284
+        - generic [ref=f27e42]:
+          - generic [ref=f27e43]: Open deals
+          - paragraph [ref=f27e48]: "86"
+      - generic [ref=f27e49]:
+        - generic [ref=f27e50]:
+          - generic [ref=f27e53]:
+            - paragraph [ref=f27e54]: Acme Corp
+            - paragraph [ref=f27e55]: Enterprise ARR
+          - generic [ref=f27e56]: $42,000
+        - generic [ref=f27e57]:
+          - generic [ref=f27e60]:
+            - paragraph [ref=f27e61]: Starlight SaaS
+            - paragraph [ref=f27e62]: Expansion Tier
+          - generic [ref=f27e63]: $28,500
+  - generic [ref=f27e64]:
+    - generic [ref=f27e65]:
+      - link "AI-Native CRM" [ref=f27e66] [cursor=pointer]:
+        - /url: /
+      - link "Sign in" [ref=f27e72] [cursor=pointer]:
+        - /url: /sign-in
+    - generic [ref=f27e73]:
+      - generic [ref=f27e74]:
+        - heading "Create your account" [level=2] [ref=f27e75]
+        - paragraph [ref=f27e76]: Start managing your customers with AI in minutes.
+      - generic [ref=f27e78]:
+        - generic [ref=f27e79]:
+          - generic [ref=f27e80]: Username
+          - textbox "Username" [ref=f27e81]
+        - generic [ref=f27e82]:
+          - generic [ref=f27e83]: Email address
+          - textbox "Email address" [ref=f27e84]
+        - generic [ref=f27e85]:
+          - generic [ref=f27e86]: Country code
+          - combobox "Country code" [ref=f27e87]:
+            - option "+91" [selected]
+            - option "+1"
+            - option "+44"
+            - option "+61"
+            - option "+971"
+            - option "+65"
+          - generic [ref=f27e88]: Phone number
+          - textbox "Phone number" [ref=f27e89]
+        - generic [ref=f27e90]:
+          - generic [ref=f27e91]: Password
+          - textbox "Password" [ref=f27e92]:
+            - /placeholder: Create a password
+          - button "Show password" [ref=f27e93] [cursor=pointer]
+        - button "Create account" [ref=f27e97] [cursor=pointer]
+    - generic [ref=f27e101]:
+      - paragraph [ref=f27e102]: © 2026 AI-Native CRM Inc.
+      - generic [ref=f27e103]:
+        - link "Contact us" [ref=f27e104] [cursor=pointer]:
+          - /url: mailto:support@crm.internal
+        - generic [ref=f27e105] [cursor=pointer]: English

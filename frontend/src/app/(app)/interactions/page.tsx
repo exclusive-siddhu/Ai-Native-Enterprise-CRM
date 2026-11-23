@@ -102,14 +102,14 @@ export default function InteractionsPage() {
   const getChannelIcon = (ch: InteractionChannel) => {
     switch (ch) {
       case "email":
-        return <Mail className="w-4 h-4 text-blue-500" />;
+        return <Mail className="w-4 h-4 text-blue-600" />;
       case "call":
-        return <Phone className="w-4 h-4 text-emerald-500" />;
+        return <Phone className="w-4 h-4 text-emerald-600" />;
       case "meeting":
-        return <Users className="w-4 h-4 text-purple-500" />;
+        return <Users className="w-4 h-4 text-purple-600" />;
       case "note":
       default:
-        return <FileText className="w-4 h-4 text-slate-500" />;
+        return <FileText className="w-4 h-4 text-[#4a4f58]" />;
     }
   };
 
@@ -117,10 +117,10 @@ export default function InteractionsPage() {
     <div className="space-y-6">
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-100">
+          <h1 className="text-2xl font-bold tracking-tight text-[#16181c]">
             Customer Interactions
           </h1>
-          <p className="text-sm text-slate-500">
+          <p className="text-sm text-[#4a4f58]">
             Omnichannel call transcripts, emails, and Gemini AI key action item extraction
           </p>
         </div>
@@ -137,31 +137,31 @@ export default function InteractionsPage() {
 
       {loading ? (
         <div className="p-16 text-center">
-          <div className="inline-block h-8 w-8 animate-spin rounded-full border-4 border-blue-600 border-t-transparent" />
+          <div className="inline-block h-8 w-8 animate-spin rounded-full border-4 border-[#1c1f24] border-t-transparent" />
         </div>
       ) : interactions.length === 0 ? (
-        <Card className="p-12 text-center text-slate-500">
+        <Card className="p-12 text-center text-[#717885]">
           No interactions logged yet. Click &quot;Log Interaction&quot; to add notes or call transcripts.
         </Card>
       ) : (
         <div className="space-y-4">
           {interactions.map((item) => (
-            <Card key={item.id} className="hover:border-slate-300 transition-colors">
+            <Card key={item.id} className="hover:border-black/20 transition-colors">
               <CardContent className="p-5">
                 <div className="flex flex-col md:flex-row md:items-start justify-between gap-3">
                   <div className="flex items-start gap-3">
-                    <div className="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 mt-1">
+                    <div className="p-2 rounded-xl bg-black/5 mt-1">
                       {getChannelIcon(item.channel)}
                     </div>
                     <div>
                       <div className="flex items-center gap-2">
-                        <h3 className="text-sm font-semibold text-slate-900">{item.subject}</h3>
-                        <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-slate-100 text-slate-600">
+                        <h3 className="text-sm font-semibold text-[#16181c]">{item.subject}</h3>
+                        <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-black/5 text-[#4a4f58]">
                           {item.direction}
                         </span>
                         {item.source_type && <SourceBadge source={item.source_type} />}
                       </div>
-                      <p className="text-[11px] text-slate-400 mt-0.5">
+                      <p className="text-[11px] text-[#717885] mt-0.5">
                         Logged on {formatDateTime(item.created_at)}
                       </p>
                     </div>
@@ -171,35 +171,35 @@ export default function InteractionsPage() {
                     variant="outline"
                     size="sm"
                     onClick={() => handleTriggerSummarize(item)}
-                    className="gap-1.5 text-xs text-blue-600 border-blue-200 hover:bg-blue-50"
+                    className="gap-1.5 text-xs text-[#16181c] border-black/15 hover:bg-white"
                   >
-                    <Sparkles className="w-3.5 h-3.5" />
+                    <Sparkles className="w-3.5 h-3.5 text-blue-600" />
                     AI Summarize
                   </Button>
                 </div>
 
                 {/* Content body */}
-                <div className="mt-3 text-xs text-slate-700 bg-slate-50/70 p-3 rounded-lg border border-slate-100 font-sans leading-relaxed">
+                <div className="mt-3 text-xs text-[#16181c] crm-tile p-3 font-sans leading-relaxed">
                   {item.content}
                 </div>
 
                 {/* If already summarized */}
                 {item.summary && (
-                  <div className="mt-3 p-3 rounded-lg bg-blue-50/50 border border-blue-100 space-y-2">
+                  <div className="mt-3 p-3 crm-tile space-y-2">
                     <div className="flex items-center justify-between">
-                      <span className="text-xs font-semibold text-blue-900 flex items-center gap-1">
+                      <span className="text-xs font-semibold text-[#16181c] flex items-center gap-1">
                         <Sparkles className="w-3.5 h-3.5 text-blue-600" />
                         AI Summary:
                       </span>
                       <SourceBadge source={item.source_type || "llm"} />
                     </div>
-                    <p className="text-xs text-blue-950">{item.summary}</p>
+                    <p className="text-xs text-[#4a4f58]">{item.summary}</p>
                     {item.action_items && item.action_items.length > 0 && (
-                      <div className="mt-2 pt-2 border-t border-blue-200/50">
-                        <p className="text-[11px] font-bold uppercase tracking-wider text-blue-800 mb-1">
+                      <div className="mt-2 pt-2 border-t border-[var(--crm-line)]">
+                        <p className="text-[11px] font-bold uppercase tracking-wider text-[#16181c] mb-1">
                           Extracted Action Items:
                         </p>
-                        <ul className="list-disc pl-4 text-xs text-blue-900 space-y-0.5">
+                        <ul className="list-disc pl-4 text-xs text-[#4a4f58] space-y-0.5">
                           {item.action_items.map((act, i) => (
                             <li key={i}>{act}</li>
                           ))}
@@ -253,17 +253,17 @@ export default function InteractionsPage() {
             placeholder="e.g. Discovery call regarding enterprise SLA & custom connectors"
           />
           <div className="space-y-1">
-            <label className="block text-xs font-medium text-slate-700">Detailed Notes / Transcript</label>
+            <label className="block text-xs font-medium text-[#16181c]">Detailed Notes / Transcript</label>
             <textarea
               required
               rows={4}
               value={formData.content}
               onChange={(e) => setFormData({ ...formData, content: e.target.value })}
-              className="w-full text-xs p-2 rounded-md border border-slate-300 focus:outline-none focus:ring-1 focus:ring-blue-500"
+              className="w-full text-xs p-2 rounded-xl crm-input"
               placeholder="Paste call notes or transcript here..."
             />
           </div>
-          <div className="flex justify-end gap-2 pt-3 border-t">
+          <div className="flex justify-end gap-2 pt-3 border-t border-[var(--crm-line)]">
             <Button type="button" variant="outline" onClick={() => setCreateOpen(false)}>
               Cancel
             </Button>
@@ -284,29 +284,29 @@ export default function InteractionsPage() {
         <div className="space-y-4">
           {summarizing ? (
             <div className="p-8 text-center space-y-3">
-              <div className="inline-block h-8 w-8 animate-spin rounded-full border-4 border-blue-600 border-t-transparent" />
-              <p className="text-xs text-slate-500">Gemini LLM is synthesizing notes & extracting actions...</p>
+              <div className="inline-block h-8 w-8 animate-spin rounded-full border-4 border-[#1c1f24] border-t-transparent" />
+              <p className="text-xs text-[#4a4f58]">Gemini LLM is synthesizing notes & extracting actions...</p>
             </div>
           ) : summaryResult ? (
             <div className="space-y-4">
-              <div className="flex items-center justify-between p-3 rounded-lg bg-slate-50 border">
-                <span className="text-xs font-medium text-slate-700">Model Origin</span>
+              <div className="flex items-center justify-between p-3 crm-tile">
+                <span className="text-xs font-medium text-[#16181c]">Model Origin</span>
                 <SourceBadge source={summaryResult.source_type || "llm"} />
               </div>
 
               <div>
-                <h4 className="text-xs font-semibold text-slate-800 mb-1">Executive Summary</h4>
-                <p className="text-xs text-slate-700 bg-slate-50 p-3 rounded-lg border leading-relaxed">
+                <h4 className="text-xs font-semibold text-[#16181c] mb-1">Executive Summary</h4>
+                <p className="text-xs text-[#16181c] crm-tile p-3 leading-relaxed">
                   {summaryResult.summary}
                 </p>
               </div>
 
               {summaryResult.action_items?.length > 0 && (
                 <div>
-                  <h4 className="text-xs font-semibold text-slate-800 mb-1">Extracted Action Items</h4>
-                  <ul className="rounded-lg border divide-y divide-slate-100 text-xs">
+                  <h4 className="text-xs font-semibold text-[#16181c] mb-1">Extracted Action Items</h4>
+                  <ul className="rounded-2xl border border-[var(--crm-line)] divide-y divide-[var(--crm-line)] text-xs crm-tile">
                     {summaryResult.action_items.map((act, i) => (
-                      <li key={i} className="p-2.5 flex items-center gap-2 text-slate-700">
+                      <li key={i} className="p-2.5 flex items-center gap-2 text-[#16181c]">
                         <CheckCircle className="w-3.5 h-3.5 text-blue-600 shrink-0" />
                         {act}
                       </li>
@@ -317,11 +317,11 @@ export default function InteractionsPage() {
 
               {summaryResult.suggested_followups?.length > 0 && (
                 <div>
-                  <h4 className="text-xs font-semibold text-slate-800 mb-1">Suggested Follow-ups</h4>
-                  <ul className="rounded-lg border divide-y divide-slate-100 text-xs">
+                  <h4 className="text-xs font-semibold text-[#16181c] mb-1">Suggested Follow-ups</h4>
+                  <ul className="rounded-2xl border border-amber-200 divide-y divide-amber-100 text-xs bg-amber-50/50">
                     {summaryResult.suggested_followups.map((fup, i) => (
-                      <li key={i} className="p-2.5 flex items-center gap-2 text-amber-700 bg-amber-50/30">
-                        <Sparkles className="w-3.5 h-3.5 text-amber-500 shrink-0" />
+                      <li key={i} className="p-2.5 flex items-center gap-2 text-amber-800">
+                        <Sparkles className="w-3.5 h-3.5 text-amber-600 shrink-0" />
                         {fup}
                       </li>
                     ))}

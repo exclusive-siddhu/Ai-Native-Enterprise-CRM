@@ -111,11 +111,11 @@ export default function AssistantPage() {
     <div className="flex flex-col h-[calc(100vh-7rem)] space-y-4">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div>
-          <h1 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-100 flex items-center gap-2">
-            <Bot className="w-6 h-6 text-blue-600" />
+          <h1 className="text-2xl font-bold tracking-tight text-[#16181c] flex items-center gap-2">
+            <Bot className="w-6 h-6 text-[#16181c]" />
             CRM AI Assistant & Coordinator
           </h1>
-          <p className="text-sm text-slate-500">
+          <p className="text-sm text-[#4a4f58]">
             Natural language interface to specialist tools and human-in-the-loop workflows
           </p>
         </div>
@@ -130,7 +130,7 @@ export default function AssistantPage() {
       </div>
 
       {/* Chat Messages Box */}
-      <Card className="flex-1 flex flex-col overflow-hidden p-0 bg-slate-50/50">
+      <Card className="flex-1 flex flex-col overflow-hidden p-0 crm-glass rounded-3xl">
         <div className="flex-1 overflow-y-auto p-4 space-y-4">
           {messages.map((msg) => {
             const isUser = msg.sender === "user";
@@ -144,8 +144,8 @@ export default function AssistantPage() {
                 <div
                   className={`w-8 h-8 rounded-full flex items-center justify-center shrink-0 ${
                     isUser
-                      ? "bg-slate-800 text-white"
-                      : "bg-blue-600 text-white shadow-md shadow-blue-500/20"
+                      ? "bg-[#1c1f24] text-white"
+                      : "bg-[#1c1f24] text-white shadow-md"
                   }`}
                 >
                   {isUser ? <User className="w-4 h-4" /> : <Bot className="w-4 h-4" />}
@@ -156,8 +156,8 @@ export default function AssistantPage() {
                   <div
                     className={`rounded-2xl p-4 text-xs leading-relaxed shadow-xs ${
                       isUser
-                        ? "bg-blue-600 text-white rounded-tr-none"
-                        : "bg-white text-slate-900 border border-slate-200/80 rounded-tl-none"
+                        ? "bg-[#1c1f24] text-white rounded-tr-none"
+                        : "crm-tile text-[#16181c] rounded-tl-none"
                     }`}
                   >
                     <p className="whitespace-pre-wrap">{msg.content}</p>
@@ -166,8 +166,8 @@ export default function AssistantPage() {
                   {/* Tool Call Logs */}
                   {!isUser && msg.tool_calls && msg.tool_calls.length > 0 && (
                     <div className="space-y-1.5 pt-1">
-                      <p className="text-[10px] font-bold uppercase tracking-wider text-slate-400 flex items-center gap-1">
-                        <Cpu className="w-3 h-3 text-slate-400" />
+                      <p className="text-[10px] font-bold uppercase tracking-wider text-[#717885] flex items-center gap-1">
+                        <Cpu className="w-3 h-3 text-[#717885]" />
                         Executed Specialist Tools ({msg.tool_calls.length}):
                       </p>
                       {msg.tool_calls.map((tool, idx) => {
@@ -175,42 +175,42 @@ export default function AssistantPage() {
                         return (
                           <div
                             key={idx}
-                            className="rounded-lg border border-slate-200 bg-white p-2 text-[11px] shadow-2xs"
+                            className="rounded-xl crm-tile p-2 text-[11px]"
                           >
                             <button
                               onClick={() => toggleToolExpand(`${msg.id}-${idx}`)}
-                              className="w-full flex items-center justify-between text-left font-semibold text-slate-700 hover:text-blue-600"
+                              className="w-full flex items-center justify-between text-left font-semibold text-[#16181c]"
                             >
                               <span className="font-mono text-blue-700">
                                 {tool.tool_name}()
                               </span>
                               <div className="flex items-center gap-2">
                                 {tool.latency_ms && (
-                                  <span className="text-[10px] text-slate-400 font-mono">
+                                  <span className="text-[10px] text-[#717885] font-mono">
                                     {tool.latency_ms}ms
                                   </span>
                                 )}
-                                <span className="px-1.5 py-0.5 rounded text-[9px] font-bold bg-emerald-100 text-emerald-700">
+                                <span className="px-1.5 py-0.5 rounded-full text-[9px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
                                   {tool.status}
                                 </span>
                                 {isExpanded ? (
-                                  <ChevronUp className="w-3 h-3 text-slate-400" />
+                                  <ChevronUp className="w-3 h-3 text-[#717885]" />
                                 ) : (
-                                  <ChevronDown className="w-3 h-3 text-slate-400" />
+                                  <ChevronDown className="w-3 h-3 text-[#717885]" />
                                 )}
                               </div>
                             </button>
 
                             {isExpanded && (
-                              <div className="mt-2 pt-2 border-t border-slate-100 space-y-1 font-mono text-[10px] bg-slate-50 p-2 rounded">
-                                <p className="text-slate-500 font-bold">Arguments:</p>
-                                <pre className="text-slate-700 overflow-x-auto">
+                              <div className="mt-2 pt-2 border-t border-[var(--crm-line)] space-y-1 font-mono text-[10px] crm-tile p-2 rounded-xl">
+                                <p className="text-[#4a4f58] font-bold">Arguments:</p>
+                                <pre className="text-[#16181c] overflow-x-auto">
                                   {JSON.stringify(tool.arguments, null, 2)}
                                 </pre>
                                 {tool.result && (
                                   <>
-                                    <p className="text-slate-500 font-bold mt-1">Output Result:</p>
-                                    <pre className="text-slate-700 overflow-x-auto max-h-36">
+                                    <p className="text-[#4a4f58] font-bold mt-1">Output Result:</p>
+                                    <pre className="text-[#16181c] overflow-x-auto max-h-36">
                                       {JSON.stringify(tool.result, null, 2)}
                                     </pre>
                                   </>
@@ -225,12 +225,12 @@ export default function AssistantPage() {
 
                   {/* Pending Approval Notice Banner */}
                   {msg.proposed_approval_id && (
-                    <div className="p-3 rounded-lg border border-amber-300 bg-amber-50 text-amber-900 text-xs flex items-center justify-between gap-3 shadow-xs">
+                    <div className="p-3 rounded-2xl crm-tile border border-amber-300 text-amber-900 text-xs flex items-center justify-between gap-3 shadow-xs">
                       <div className="flex items-center gap-2">
                         <ShieldCheck className="w-5 h-5 text-amber-600 shrink-0" />
                         <div>
                           <strong className="font-semibold">Action Created in Pending State</strong>
-                          <p className="text-[11px] text-amber-700">
+                          <p className="text-[11px] text-amber-800">
                             Proposal requires human review before execution.
                           </p>
                         </div>
@@ -247,7 +247,7 @@ export default function AssistantPage() {
                     </div>
                   )}
 
-                  <span className="block text-[10px] text-slate-400">
+                  <span className="block text-[10px] text-[#717885]">
                     {formatDateTime(msg.created_at)}
                   </span>
                 </div>
@@ -257,10 +257,10 @@ export default function AssistantPage() {
 
           {loading && (
             <div className="flex items-center gap-3">
-              <div className="w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center">
+              <div className="w-8 h-8 rounded-full bg-[#1c1f24] text-white flex items-center justify-center">
                 <Bot className="w-4 h-4" />
               </div>
-              <div className="p-3 rounded-xl bg-white border border-slate-200 text-xs text-slate-500 flex items-center gap-2">
+              <div className="p-3 rounded-2xl crm-tile text-xs text-[#4a4f58] flex items-center gap-2">
                 <div className="h-2 w-2 rounded-full bg-blue-600 animate-ping" />
                 <span>Coordinator is delegating to specialist agents...</span>
               </div>
@@ -271,13 +271,13 @@ export default function AssistantPage() {
         </div>
 
         {/* Quick Prompts Bar */}
-        <div className="p-2 border-t border-slate-200 bg-white/80 overflow-x-auto flex gap-2">
+        <div className="p-2 border-t border-[var(--crm-line)] overflow-x-auto flex gap-2">
           {quickPrompts.map((qp, i) => (
             <button
               key={i}
               onClick={() => handleSendMessage(qp)}
               disabled={loading}
-              className="text-[11px] px-2.5 py-1 rounded-full border border-slate-200 bg-slate-50 text-slate-600 hover:border-blue-500 hover:text-blue-600 transition-colors whitespace-nowrap shrink-0"
+              className="crm-pill hover:border-black/30 hover:text-[#16181c] cursor-pointer whitespace-nowrap shrink-0"
             >
               {qp}
             </button>
@@ -285,7 +285,7 @@ export default function AssistantPage() {
         </div>
 
         {/* Chat Input Bar */}
-        <div className="p-3 border-t border-slate-200 bg-white">
+        <div className="p-3 border-t border-[var(--crm-line)]">
           <form
             onSubmit={(e) => {
               e.preventDefault();
@@ -299,7 +299,7 @@ export default function AssistantPage() {
               onChange={(e) => setInputPrompt(e.target.value)}
               placeholder="Ask coordinator: e.g. Schedule a follow-up for Acme Corp next Monday..."
               disabled={loading}
-              className="flex-1 text-xs px-3 py-2.5 rounded-lg border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              className="flex-1 text-xs px-3 py-2.5 crm-input"
             />
             <Button type="submit" variant="primary" disabled={loading || !inputPrompt.trim()}>
               <Send className="w-4 h-4" />

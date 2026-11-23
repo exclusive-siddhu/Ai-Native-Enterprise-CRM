@@ -214,9 +214,9 @@ export default function CustomersPage() {
 
   const getTierBadge = (tier: CustomerTier) => {
     const map: Record<CustomerTier, { label: string; bg: string; text: string }> = {
-      standard: { label: "Standard", bg: "bg-slate-100 dark:bg-slate-800", text: "text-slate-700 dark:text-slate-300" },
-      premium: { label: "Premium", bg: "bg-blue-100 dark:bg-blue-900/60", text: "text-blue-700 dark:text-blue-300" },
-      enterprise: { label: "Enterprise", bg: "bg-purple-100 dark:bg-purple-900/60", text: "text-purple-700 dark:text-purple-300" },
+      standard: { label: "Standard", bg: "bg-white/80 border border-black/10", text: "text-slate-700" },
+      premium: { label: "Premium", bg: "bg-blue-50 border border-blue-200/60", text: "text-blue-700" },
+      enterprise: { label: "Enterprise", bg: "bg-purple-50 border border-purple-200/60", text: "text-purple-700" },
     };
     const t = map[tier] || { label: tier, bg: "bg-slate-100", text: "text-slate-700" };
     return (
@@ -231,20 +231,20 @@ export default function CustomersPage() {
     const pct = (prob * 100).toFixed(0);
     if (prob >= 0.5) {
       return (
-        <span className="inline-flex items-center gap-1 font-bold text-xs text-red-700 bg-red-100 dark:bg-red-950/60 dark:text-red-300 px-2 py-0.5 rounded-full">
+        <span className="crm-pill font-bold text-xs text-[#b4412e] bg-rose-50/90 border border-rose-200/70">
           <AlertTriangle className="w-3 h-3" /> {pct}% (High Risk)
         </span>
       );
     }
     if (prob >= 0.25) {
       return (
-        <span className="inline-flex items-center gap-1 font-semibold text-xs text-amber-700 bg-amber-100 dark:bg-amber-950/60 dark:text-amber-300 px-2 py-0.5 rounded-full">
+        <span className="crm-pill font-semibold text-xs text-[#9a6a00] bg-amber-50/90 border border-amber-200/70">
           ⚡ {pct}% (Moderate)
         </span>
       );
     }
     return (
-      <span className="inline-flex items-center gap-1 font-semibold text-xs text-emerald-700 bg-emerald-100 dark:bg-emerald-950/60 dark:text-emerald-300 px-2 py-0.5 rounded-full">
+      <span className="crm-pill font-semibold text-xs text-[#0b6b57] bg-emerald-50/90 border border-emerald-200/70">
         <CheckCircle2 className="w-3 h-3" /> {pct}% (Healthy)
       </span>
     );
@@ -256,16 +256,16 @@ export default function CustomersPage() {
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
           <div className="flex items-center gap-2">
-            <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-purple-100 text-purple-700 dark:bg-purple-900/40 dark:text-purple-300">
+            <span className="crm-pill bg-white/70 text-slate-800 border border-black/10">
               <Building2 className="w-3.5 h-3.5" />
               Three-Column 360° Profile
             </span>
             <SourceBadge source="ml_model" />
           </div>
-          <h1 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-100 mt-1">
+          <h1 className="text-2xl font-bold tracking-tight text-[#16181c] mt-1">
             Customer 360° & Support Intelligence
           </h1>
-          <p className="text-xs text-slate-500">
+          <p className="text-xs text-[#4a4f58]">
             Left bio & health radar, center live activity feed, right linked deals & contracts. All on one screen.
           </p>
         </div>
@@ -283,7 +283,7 @@ export default function CustomersPage() {
       </div>
 
       {/* Account Selector Pill Strip */}
-      <div className="flex items-center gap-3 overflow-x-auto p-2 rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm">
+      <div className="flex items-center gap-3 overflow-x-auto p-2 rounded-3xl crm-glass shadow-sm">
         <div className="relative min-w-[200px] sm:min-w-[260px]">
           <Search className="w-4 h-4 absolute left-3 top-2.5 text-slate-400" />
           <input
@@ -291,11 +291,11 @@ export default function CustomersPage() {
             placeholder="Search accounts..."
             value={search}
             onChange={(e) => setSearch(e.target.value)}
-            className="w-full pl-9 pr-3 py-1.5 text-xs rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:outline-none focus:ring-1 focus:ring-blue-500"
+            className="w-full pl-9 pr-3 py-1.5 text-xs rounded-xl crm-input focus:outline-none"
           />
         </div>
 
-        <div className="h-5 w-px bg-slate-200 dark:bg-slate-800 shrink-0" />
+        <div className="h-5 w-px bg-black/10 shrink-0" />
 
         <div className="flex items-center gap-2 overflow-x-auto py-0.5">
           {customers.map((c) => {
@@ -309,8 +309,8 @@ export default function CustomersPage() {
                 onClick={() => setSelectedCustomerId(c.id)}
                 className={`flex items-center gap-2 px-3 py-1.5 rounded-xl text-xs font-semibold shrink-0 transition ${
                   isSelected
-                    ? "bg-slate-900 text-white dark:bg-white dark:text-slate-900 shadow-sm"
-                    : "bg-slate-100 dark:bg-slate-800/80 text-slate-700 dark:text-slate-300 hover:bg-slate-200"
+                    ? "bg-[#1c1f24] text-[#f7f8fa] shadow-sm"
+                    : "crm-tile text-slate-700 hover:bg-white/80"
                 }`}
               >
                 <span>{cCompany}</span>
@@ -334,13 +334,13 @@ export default function CustomersPage() {
           {/* --------------------------------------------------------------------- */}
           <div className="lg:col-span-3 space-y-4">
             {/* Account Card */}
-            <div className="rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-sm space-y-4">
+            <div className="rounded-3xl crm-glass p-5 shadow-sm space-y-4">
               <div className="flex items-center gap-3">
-                <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-purple-600 to-indigo-600 text-white font-black text-base flex items-center justify-center shadow-md">
+                <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-slate-900 to-slate-700 text-white font-black text-base flex items-center justify-center shadow-md">
                   {custInitials}
                 </div>
                 <div>
-                  <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+                  <h3 className="text-sm font-bold text-[#16181c]">
                     {custCompany}
                   </h3>
                   {selectedCustomer.domain ? (
@@ -358,7 +358,7 @@ export default function CustomersPage() {
                 </div>
               </div>
 
-              <div className="pt-3 border-t border-slate-100 dark:border-slate-800 space-y-2.5 text-xs">
+              <div className="pt-3 border-t border-black/10 space-y-2.5 text-xs">
                 <div className="flex items-center justify-between">
                   <span className="text-slate-400">Account Tier</span>
                   {getTierBadge(custTier)}
@@ -366,21 +366,21 @@ export default function CustomersPage() {
 
                 <div className="flex items-center justify-between">
                   <span className="text-slate-400">Industry</span>
-                  <span className="font-semibold text-slate-800 dark:text-slate-200">
+                  <span className="font-semibold text-[#16181c]">
                     {selectedCustomer.industry || "Enterprise"}
                   </span>
                 </div>
 
                 <div className="flex items-center justify-between">
                   <span className="text-slate-400">Monthly Revenue (MRR)</span>
-                  <span className="font-bold text-emerald-600 dark:text-emerald-400">
+                  <span className="font-bold text-emerald-600">
                     {formatCurrency(custMrr)}/mo
                   </span>
                 </div>
 
                 <div className="flex items-center justify-between">
                   <span className="text-slate-400">Customer Since</span>
-                  <span className="font-mono text-[11px] text-slate-600 dark:text-slate-300">
+                  <span className="font-mono text-[11px] text-slate-600">
                     {formatDate(selectedCustomer.created_at)}
                   </span>
                 </div>
@@ -388,14 +388,14 @@ export default function CustomersPage() {
             </div>
 
             {/* ML Churn Radar & SHAP Drivers Card */}
-            <div className="rounded-2xl border border-red-200/80 dark:border-red-900/50 bg-gradient-to-br from-white via-red-50/20 to-amber-50/20 dark:from-slate-900 dark:to-red-950/20 p-5 shadow-sm space-y-4">
+            <div className="rounded-3xl crm-glass border-l-4 border-l-[#b4412e] p-5 shadow-sm space-y-4">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-2">
-                  <div className="p-1.5 rounded-lg bg-red-100 dark:bg-red-900/50 text-red-600">
+                  <div className="p-1.5 rounded-lg bg-red-100 text-red-600">
                     <ShieldAlert className="w-4 h-4" />
                   </div>
                   <div>
-                    <h4 className="text-xs font-bold text-slate-900 dark:text-slate-100">
+                    <h4 className="text-xs font-bold text-[#16181c]">
                       Predictive Churn Radar
                     </h4>
                     <p className="text-[10px] text-slate-400">RandomForest classifier</p>
@@ -405,7 +405,7 @@ export default function CustomersPage() {
               </div>
 
               {/* Churn Probability Gauge */}
-              <div className="p-3 rounded-xl bg-white/80 dark:bg-slate-800/80 border border-slate-100 dark:border-slate-800 flex items-center justify-between">
+              <div className="p-3 rounded-2xl crm-tile flex items-center justify-between">
                 <div>
                   <span className="text-[10px] text-slate-400 font-semibold uppercase">Risk Status</span>
                   <div className="mt-1">{getChurnRiskBadge(custRisk)}</div>
@@ -426,16 +426,16 @@ export default function CustomersPage() {
                   SHAP Explainability Drivers
                 </span>
                 <div className="mt-2 space-y-1.5">
-                  <div className="flex items-center justify-between text-xs p-2 rounded-lg bg-white/60 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800">
-                    <span className="text-slate-700 dark:text-slate-300">Contract Tenure</span>
+                  <div className="flex items-center justify-between text-xs p-2 rounded-xl crm-tile">
+                    <span className="text-slate-700">Contract Tenure</span>
                     <span className="font-semibold text-red-600">+18% Risk</span>
                   </div>
-                  <div className="flex items-center justify-between text-xs p-2 rounded-lg bg-white/60 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800">
-                    <span className="text-slate-700 dark:text-slate-300">Ticket Escalation</span>
+                  <div className="flex items-center justify-between text-xs p-2 rounded-xl crm-tile">
+                    <span className="text-slate-700">Ticket Escalation</span>
                     <span className="font-semibold text-red-600">+12% Risk</span>
                   </div>
-                  <div className="flex items-center justify-between text-xs p-2 rounded-lg bg-white/60 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800">
-                    <span className="text-slate-700 dark:text-slate-300">Quarterly Usage</span>
+                  <div className="flex items-center justify-between text-xs p-2 rounded-xl crm-tile">
+                    <span className="text-slate-700">Quarterly Usage</span>
                     <span className="font-semibold text-emerald-600">-15% Risk</span>
                   </div>
                 </div>
@@ -448,25 +448,25 @@ export default function CustomersPage() {
           {/* --------------------------------------------------------------------- */}
           <div className="lg:col-span-5 space-y-4">
             {/* AI Account Summary Banner */}
-            <div className="rounded-2xl border border-blue-200/80 dark:border-blue-900/60 bg-gradient-to-br from-blue-50/60 to-indigo-50/30 dark:from-blue-950/30 dark:to-indigo-950/20 p-4 shadow-sm space-y-2">
+            <div className="rounded-3xl crm-tile p-4 space-y-2">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-2">
                   <Sparkles className="w-4 h-4 text-blue-600" />
-                  <h4 className="text-xs font-bold text-slate-900 dark:text-slate-100">
+                  <h4 className="text-xs font-bold text-[#16181c]">
                     AI Account Executive Briefing
                   </h4>
                 </div>
                 <SourceBadge source="llm" />
               </div>
-              <p className="text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
+              <p className="text-xs text-[#16181c] leading-relaxed">
                 {custCompany} has {timeline.length} logged interactions on record. High product engagement with upcoming contract milestone. Recommended next step: Schedule executive check-in to mitigate early contract risk factors.
               </p>
             </div>
 
             {/* Quick Interaction Logger */}
-            <div className="rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-sm space-y-3">
+            <div className="rounded-3xl crm-glass p-4 shadow-sm space-y-3">
               <div className="flex items-center justify-between">
-                <span className="text-xs font-bold text-slate-900 dark:text-slate-100 flex items-center gap-1.5">
+                <span className="text-xs font-bold text-slate-900 flex items-center gap-1.5">
                   <PhoneCall className="w-3.5 h-3.5 text-blue-600" />
                   Log Communication / Support Note
                 </span>
@@ -480,8 +480,8 @@ export default function CustomersPage() {
                     onClick={() => setNewLogType(type)}
                     className={`px-2.5 py-1 rounded-lg text-[11px] font-semibold capitalize transition ${
                       newLogType === type
-                        ? "bg-blue-600 text-white shadow-xs"
-                        : "bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:bg-slate-200"
+                        ? "bg-[#1c1f24] text-[#f7f8fa] shadow-xs"
+                        : "crm-tile text-slate-600 hover:bg-white"
                     }`}
                   >
                     {type}
@@ -495,7 +495,7 @@ export default function CustomersPage() {
                   placeholder={`Record ${newLogType} notes (e.g. Discussed SLA terms, client requested 24/7 priority support add-on)...`}
                   value={newLogNotes}
                   onChange={(e) => setNewLogNotes(e.target.value)}
-                  className="w-full text-xs p-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:outline-none focus:ring-1 focus:ring-blue-500"
+                  className="w-full text-xs p-2.5 rounded-xl crm-input focus:outline-none"
                 />
                 <div className="flex justify-end">
                   <Button
@@ -512,9 +512,9 @@ export default function CustomersPage() {
             </div>
 
             {/* Interaction Feed */}
-            <div className="rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm p-4 space-y-3">
-              <div className="flex items-center justify-between pb-2 border-b border-slate-100 dark:border-slate-800">
-                <span className="text-xs font-bold text-slate-900 dark:text-slate-100">
+            <div className="rounded-3xl crm-glass shadow-sm p-4 space-y-3">
+              <div className="flex items-center justify-between pb-2 border-b border-black/10">
+                <span className="text-xs font-bold text-[#16181c]">
                   Chronological Activity Stream ({timeline.length})
                 </span>
                 <span className="text-[10px] text-slate-400 font-mono">Real-time</span>
@@ -533,10 +533,10 @@ export default function CustomersPage() {
                   {timeline.map((act) => (
                     <div
                       key={act.id}
-                      className="p-3 rounded-xl border border-slate-100 dark:border-slate-800/80 bg-slate-50/50 dark:bg-slate-800/40 space-y-1.5"
+                      className="p-3 rounded-2xl crm-tile space-y-1.5"
                     >
                       <div className="flex items-center justify-between text-xs">
-                        <span className="font-bold text-slate-900 dark:text-slate-100 uppercase tracking-wide flex items-center gap-1.5">
+                        <span className="font-bold text-slate-900 uppercase tracking-wide flex items-center gap-1.5">
                           <MessageSquare className="w-3 h-3 text-blue-600" />
                           {(act as any).type || "Call"}
                         </span>
@@ -545,12 +545,12 @@ export default function CustomersPage() {
                         </span>
                       </div>
 
-                      <p className="text-xs text-slate-700 dark:text-slate-300">
+                      <p className="text-xs text-[#4a4f58]">
                         {(act as any).raw_notes || act.content || "Interaction recorded"}
                       </p>
 
                       {((act as any).ai_summary || act.summary) && (
-                        <div className="p-2 rounded-lg bg-blue-50/50 dark:bg-blue-950/30 border border-blue-100 dark:border-blue-900/40 text-[11px] text-blue-900 dark:text-blue-300">
+                        <div className="p-2 rounded-xl bg-blue-50/70 border border-blue-200/60 text-[11px] text-blue-900">
                           <strong>AI Summary:</strong> {(act as any).ai_summary || act.summary}
                         </div>
                       )}
@@ -566,9 +566,9 @@ export default function CustomersPage() {
           {/* --------------------------------------------------------------------- */}
           <div className="lg:col-span-4 space-y-4">
             {/* Linked Deals & Opportunities */}
-            <div className="rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-sm space-y-3">
+            <div className="rounded-3xl crm-glass p-4 shadow-sm space-y-3">
               <div className="flex items-center justify-between">
-                <span className="text-xs font-bold text-slate-900 dark:text-slate-100 flex items-center gap-1.5">
+                <span className="text-xs font-bold text-slate-900 flex items-center gap-1.5">
                   <Briefcase className="w-3.5 h-3.5 text-indigo-600" />
                   Linked Opportunities ({opportunities.length})
                 </span>
@@ -582,13 +582,13 @@ export default function CustomersPage() {
                   {opportunities.map((opp) => (
                     <div
                       key={opp.id}
-                      className="p-2.5 rounded-xl border border-slate-100 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-800/40"
+                      className="p-2.5 rounded-2xl crm-tile"
                     >
                       <div className="flex items-center justify-between">
-                        <span className="text-xs font-bold text-slate-900 dark:text-slate-100 truncate">
+                        <span className="text-xs font-bold text-slate-900 truncate">
                           {opp.title}
                         </span>
-                        <span className="text-xs font-extrabold text-slate-900 dark:text-slate-100">
+                        <span className="text-xs font-extrabold text-slate-900">
                           {formatCurrency(opp.value || 0)}
                         </span>
                       </div>
@@ -605,9 +605,9 @@ export default function CustomersPage() {
             </div>
 
             {/* Pending Follow-up Tasks */}
-            <div className="rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-sm space-y-3">
+            <div className="rounded-3xl crm-glass p-4 shadow-sm space-y-3">
               <div className="flex items-center justify-between">
-                <span className="text-xs font-bold text-slate-900 dark:text-slate-100 flex items-center gap-1.5">
+                <span className="text-xs font-bold text-slate-900 flex items-center gap-1.5">
                   <Calendar className="w-3.5 h-3.5 text-amber-600" />
                   Assigned Follow-ups ({followups.length})
                 </span>
@@ -621,10 +621,10 @@ export default function CustomersPage() {
                   {followups.map((f) => (
                     <div
                       key={f.id}
-                      className="p-2.5 rounded-xl border border-slate-100 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-800/40 flex items-start justify-between gap-2"
+                      className="p-2.5 rounded-2xl crm-tile flex items-start justify-between gap-2"
                     >
                       <div>
-                        <p className={`text-xs font-semibold ${f.status === "completed" ? "line-through text-slate-400" : "text-slate-800 dark:text-slate-200"}`}>
+                        <p className={`text-xs font-semibold ${f.status === "completed" ? "line-through text-slate-400" : "text-[#16181c]"}`}>
                           {f.title}
                         </p>
                         <p className="text-[10px] text-slate-400 mt-0.5">Due: {formatDate(f.due_date)}</p>
@@ -645,9 +645,9 @@ export default function CustomersPage() {
             </div>
 
             {/* Grounded Account Knowledge (RAG) */}
-            <div className="rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-sm space-y-3">
+            <div className="rounded-3xl crm-glass p-4 shadow-sm space-y-3">
               <div className="flex items-center justify-between">
-                <span className="text-xs font-bold text-slate-900 dark:text-slate-100 flex items-center gap-1.5">
+                <span className="text-xs font-bold text-slate-900 flex items-center gap-1.5">
                   <FileText className="w-3.5 h-3.5 text-blue-600" />
                   Grounded Contract & SLA Assistant
                 </span>
@@ -661,7 +661,7 @@ export default function CustomersPage() {
                   value={ragQuery}
                   onChange={(e) => setRagQuery(e.target.value)}
                   onKeyDown={(e) => e.key === "Enter" && handleAskRAG()}
-                  className="w-full text-xs px-2.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:outline-none focus:ring-1 focus:ring-blue-500"
+                  className="w-full text-xs px-2.5 py-1.5 rounded-xl crm-input focus:outline-none"
                 />
                 <Button
                   size="sm"
@@ -675,8 +675,8 @@ export default function CustomersPage() {
               </div>
 
               {ragResult && (
-                <div className="p-3 rounded-xl bg-blue-50/50 dark:bg-blue-950/30 border border-blue-100 dark:border-blue-900/50 text-xs text-slate-800 dark:text-slate-200 leading-relaxed mt-2">
-                  <p className="font-semibold text-blue-900 dark:text-blue-300 text-[11px] mb-1">
+                <div className="p-3 rounded-2xl bg-blue-50/70 border border-blue-200/60 text-xs text-slate-800 leading-relaxed mt-2">
+                  <p className="font-semibold text-blue-900 text-[11px] mb-1">
                     Verified Citation Grounding:
                   </p>
                   {ragResult}
@@ -701,7 +701,7 @@ export default function CustomersPage() {
         <form onSubmit={handleCreateCustomer} className="space-y-4">
           <div className="grid grid-cols-2 gap-3">
             <div>
-              <label className="text-xs font-semibold text-slate-700 dark:text-slate-300">
+              <label className="text-xs font-semibold text-slate-700">
                 Primary Contact *
               </label>
               <Input
@@ -712,7 +712,7 @@ export default function CustomersPage() {
               />
             </div>
             <div>
-              <label className="text-xs font-semibold text-slate-700 dark:text-slate-300">
+              <label className="text-xs font-semibold text-slate-700">
                 Company Name *
               </label>
               <Input
@@ -726,7 +726,7 @@ export default function CustomersPage() {
 
           <div className="grid grid-cols-2 gap-3">
             <div>
-              <label className="text-xs font-semibold text-slate-700 dark:text-slate-300">
+              <label className="text-xs font-semibold text-slate-700">
                 Domain
               </label>
               <Input
@@ -736,7 +736,7 @@ export default function CustomersPage() {
               />
             </div>
             <div>
-              <label className="text-xs font-semibold text-slate-700 dark:text-slate-300">
+              <label className="text-xs font-semibold text-slate-700">
                 Industry
               </label>
               <Input
@@ -749,7 +749,7 @@ export default function CustomersPage() {
 
           <div className="grid grid-cols-2 gap-3">
             <div>
-              <label className="text-xs font-semibold text-slate-700 dark:text-slate-300">
+              <label className="text-xs font-semibold text-slate-700">
                 Account Tier
               </label>
               <Select
@@ -762,7 +762,7 @@ export default function CustomersPage() {
               </Select>
             </div>
             <div>
-              <label className="text-xs font-semibold text-slate-700 dark:text-slate-300">
+              <label className="text-xs font-semibold text-slate-700">
                 MRR ($)
               </label>
               <Input
@@ -774,7 +774,7 @@ export default function CustomersPage() {
             </div>
           </div>
 
-          <div className="flex justify-end gap-2 pt-4 border-t border-slate-100 dark:border-slate-800">
+          <div className="flex justify-end gap-2 pt-4 border-t border-slate-100">
             <Button
               type="button"
               variant="outline"

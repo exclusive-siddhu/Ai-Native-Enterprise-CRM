@@ -1,0 +1,48 @@
+[     411ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/favicon.ico:1
+[    1339ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:8000/api/v1/dashboard/metrics:1
+[    1340ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:8000/api/v1/dashboard/activities:1
+[    1341ms] [ERROR] Dashboard fetch error: ApiError: Not Found
+    at a (http://localhost:3000/_next/static/chunks/app/layout-37b80baf50104fc2.js:1:771)
+    at async Promise.all (index 0)
+    at async http://localhost:3000/_next/static/chunks/app/(app)/dashboard/page-66b60750ca589099.js:1:2173 @ http://localhost:3000/_next/static/chunks/117-0a4757f4cffd8b09.js:1
+[   28515ms] [ERROR] TypeError: Cannot read properties of undefined (reading 'substring')
+    at S (http://localhost:3000/_next/static/chunks/app/(app)/customers/page-269d9dbb6fedb0ea.js:1:6413)
+    at rE (http://localhost:3000/_next/static/chunks/fd9d1056-e070525407d48905.js:1:40341)
+    at l$ (http://localhost:3000/_next/static/chunks/fd9d1056-e070525407d48905.js:1:59316)
+    at iZ (http://localhost:3000/_next/static/chunks/fd9d1056-e070525407d48905.js:1:117923)
+    at ia (http://localhost:3000/_next/static/chunks/fd9d1056-e070525407d48905.js:1:95162)
+    at http://localhost:3000/_next/static/chunks/fd9d1056-e070525407d48905.js:1:94984
+    at il (http://localhost:3000/_next/static/chunks/fd9d1056-e070525407d48905.js:1:94991)
+    at oJ (http://localhost:3000/_next/static/chunks/fd9d1056-e070525407d48905.js:1:92347)
+    at oZ (http://localhost:3000/_next/static/chunks/fd9d1056-e070525407d48905.js:1:91766)
+    at MessagePort.M (http://localhost:3000/_next/static/chunks/117-0a4757f4cffd8b09.js:1:84770) @ http://localhost:3000/_next/static/chunks/117-0a4757f4cffd8b09.js:1
+[   31742ms] [ERROR] TypeError: Cannot read properties of undefined (reading 'substring')
+    at S (http://localhost:3000/_next/static/chunks/app/(app)/customers/page-269d9dbb6fedb0ea.js:1:6413)
+    at rE (http://localhost:3000/_next/static/chunks/fd9d1056-e070525407d48905.js:1:40341)
+    at l$ (http://localhost:3000/_next/static/chunks/fd9d1056-e070525407d48905.js:1:59316)
+    at iZ (http://localhost:3000/_next/static/chunks/fd9d1056-e070525407d48905.js:1:117923)
+    at ia (http://localhost:3000/_next/static/chunks/fd9d1056-e070525407d48905.js:1:95162)
+    at http://localhost:3000/_next/static/chunks/fd9d1056-e070525407d48905.js:1:94984
+    at il (http://localhost:3000/_next/static/chunks/fd9d1056-e070525407d48905.js:1:94991)
+    at oJ (http://localhost:3000/_next/static/chunks/fd9d1056-e070525407d48905.js:1:92347)
+    at oZ (http://localhost:3000/_next/static/chunks/fd9d1056-e070525407d48905.js:1:91766)
+    at MessagePort.M (http://localhost:3000/_next/static/chunks/117-0a4757f4cffd8b09.js:1:84770) @ http://localhost:3000/_next/static/chunks/117-0a4757f4cffd8b09.js:1
+[   39793ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:8000/api/v1/dashboard/metrics:1
+[   39797ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:8000/api/v1/dashboard/activities:1
+[   39797ms] [ERROR] Dashboard fetch error: ApiError: Not Found
+    at a (http://localhost:3000/_next/static/chunks/app/layout-37b80baf50104fc2.js:1:771)
+    at async Promise.all (index 0)
+    at async http://localhost:3000/_next/static/chunks/app/(app)/dashboard/page-66b60750ca589099.js:1:2173 @ http://localhost:3000/_next/static/chunks/117-0a4757f4cffd8b09.js:1
+[   40245ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:8000/api/v1/dashboard/metrics:1
+[   40245ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:8000/api/v1/dashboard/activities:1
+[   40248ms] [ERROR] Dashboard fetch error: ApiError: Not Found
+    at a (http://localhost:3000/_next/static/chunks/app/layout-37b80baf50104fc2.js:1:771)
+    at async Promise.all (index 0)
+    at async http://localhost:3000/_next/static/chunks/app/(app)/dashboard/page-66b60750ca589099.js:1:2173 @ http://localhost:3000/_next/static/chunks/117-0a4757f4cffd8b09.js:1
+[   45364ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:8000/api/v1/dashboard/metrics:1
+[   45364ms] [ERROR] Dashboard fetch error: ApiError: Not Found
+    at a (http://localhost:3000/_next/static/chunks/app/layout-37b80baf50104fc2.js:1:771)
+    at async Promise.all (index 0)
+    at async http://localhost:3000/_next/static/chunks/app/(app)/dashboard/page-66b60750ca589099.js:1:2173 @ http://localhost:3000/_next/static/chunks/117-0a4757f4cffd8b09.js:1
+[   45379ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:8000/api/v1/dashboard/activities:1
+[  100259ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8000/api/v1/approvals/pending/count:1

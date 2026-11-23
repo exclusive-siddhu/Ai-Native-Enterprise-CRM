@@ -1,0 +1,32 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e3]:
+    - generic [ref=f3e4]:
+      - generic [ref=f3e5]: AI
+      - heading "AI-Native Enterprise CRM" [level=1] [ref=f3e6]
+      - paragraph [ref=f3e7]: Powered by Google ADK, Gemini, scikit-learn SHAP, and pgvector RAG
+    - generic [ref=f3e8]:
+      - generic [ref=f3e9]:
+        - heading "Sign In to Workspace" [level=3] [ref=f3e10]
+        - paragraph [ref=f3e11]: Enter your corporate credentials or choose a pre-seeded demo role
+      - generic [ref=f3e12]:
+        - generic [ref=f3e13]:
+          - generic [ref=f3e14]:
+            - generic [ref=f3e15]: Corporate Email
+            - textbox "name@crm.internal" [ref=f3e16]: admin@crm.internal
+          - generic [ref=f3e17]:
+            - generic [ref=f3e18]: Password
+            - textbox "••••••••••••" [ref=f3e19]: AdminPass123!
+          - button "Sign In" [disabled] [ref=f3e20]
+        - generic [ref=f3e21]:
+          - paragraph [ref=f3e22]: "Quick-Fill Demo Credentials:"
+          - generic [ref=f3e25]:
+            - button [ref=f3e26] [cursor=pointer]:
+              - paragraph [ref=f3e27]: Admin
+              - paragraph [ref=f3e28]: Full System
+            - button [ref=f3e29] [cursor=pointer]:
+              - paragraph [ref=f3e30]: Manager
+              - paragraph [ref=f3e31]: Approvals Gate
+            - button [ref=f3e32] [cursor=pointer]:
+              - paragraph [ref=f3e33]: Sales Rep
+              - paragraph [ref=f3e34]: Scoped Pipeline
+  - alert [ref=f3e35]

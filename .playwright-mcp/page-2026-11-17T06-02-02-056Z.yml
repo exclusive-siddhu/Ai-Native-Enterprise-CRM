@@ -1,0 +1,184 @@
+- generic [active] [ref=f6e1]:
+  - generic [ref=f6e2]:
+    - complementary [ref=f6e7]:
+      - generic [ref=f6e8]:
+        - generic [ref=f6e9]: AI
+        - generic [ref=f6e10]:
+          - heading "Enterprise CRM" [level=1] [ref=f6e11]
+          - text: Agentic & Grounded
+      - navigation [ref=f6e12]:
+        - link "Dashboard" [ref=f6e13] [cursor=pointer]:
+          - /url: /dashboard
+        - link "Leads" [ref=f6e21] [cursor=pointer]:
+          - /url: /leads
+        - link "Customers" [ref=f6e27] [cursor=pointer]:
+          - /url: /customers
+        - link "Pipeline Kanban" [ref=f6e34] [cursor=pointer]:
+          - /url: /pipeline
+        - link "Interactions" [ref=f6e38] [cursor=pointer]:
+          - /url: /interactions
+        - link "Follow-ups" [ref=f6e43] [cursor=pointer]:
+          - /url: /followups
+        - link "Analytics & ML" [ref=f6e49] [cursor=pointer]:
+          - /url: /analytics
+        - link "Knowledge RAG" [ref=f6e54] [cursor=pointer]:
+          - /url: /knowledge
+        - link "AI Assistant" [ref=f6e59] [cursor=pointer]:
+          - /url: /assistant
+        - link "Agent Operations" [ref=f6e65] [cursor=pointer]:
+          - /url: /agents
+        - link "Approval Center" [ref=f6e71] [cursor=pointer]:
+          - /url: /approvals
+      - generic [ref=f6e78]:
+        - generic [ref=f6e79]:
+          - paragraph [ref=f6e80]: Sarah Administrator
+          - paragraph [ref=f6e81]: admin
+        - button "Sign Out" [ref=f6e82] [cursor=pointer]
+    - generic [ref=f6e86]:
+      - banner [ref=f6e87]:
+        - generic [ref=f6e88]:
+          - generic [ref=f6e89]: "CRM Core: Online"
+          - generic [ref=f6e91]: "ADK Multi-Agent & RAG: Ready"
+        - generic [ref=f6e94]:
+          - button "Quick Actions & Search... K" [ref=f6e95] [cursor=pointer]:
+            - generic [ref=f6e99]: Quick Actions & Search...
+            - generic [ref=f6e100]: K
+          - generic [ref=f6e104]:
+            - text: "Role:"
+            - strong [ref=f6e107]: admin
+      - main [ref=f6e108]:
+        - generic [ref=f6e109]:
+          - generic [ref=f6e110]:
+            - generic [ref=f6e111]:
+              - generic [ref=f6e112]:
+                - generic [ref=f6e113]: 📑 Master-Detail Split View
+                - 'generic "AI/ML Provenance: Generated via ML Model (scikit-learn)" [ref=f6e114]': ML Model (scikit-learn)
+              - heading "Leads Intelligence & Rapid Triage" [level=1] [ref=f6e119]
+              - paragraph [ref=f6e120]: High-volume calling and inbox triage. Compact list on left, live profile on right with zero page reloads.
+            - generic [ref=f6e121]:
+              - generic [ref=f6e122]:
+                - button "Split View" [ref=f6e123] [cursor=pointer]
+                - button "Data-Grid" [ref=f6e126] [cursor=pointer]
+              - button "Create Lead" [ref=f6e129] [cursor=pointer]
+          - generic [ref=f6e133]:
+            - textbox "Search leads by name, email, company..." [ref=f6e138]
+            - generic [ref=f6e139]:
+              - generic [ref=f6e140]:
+                - button "All (4)" [ref=f6e141] [cursor=pointer]
+                - button "Hot" [ref=f6e142] [cursor=pointer]
+                - button "Warm" [ref=f6e145] [cursor=pointer]
+                - button "Cold" [ref=f6e148] [cursor=pointer]
+              - combobox [ref=f6e164]:
+                - option "All Statuses" [selected]
+                - option "New"
+                - option "Contacted"
+                - option "Qualified"
+                - option "Unqualified"
+                - option "Converted"
+              - button "Refresh Leads" [ref=f6e165] [cursor=pointer]
+              - button "CSV" [ref=f6e171] [cursor=pointer]
+          - generic [ref=f6e175]:
+            - generic [ref=f6e176]:
+              - generic [ref=f6e177]:
+                - generic [ref=f6e178]: Inbox Triage Queue (4)
+                - generic [ref=f6e179]: Click lead to inspect
+              - generic [ref=f6e180]:
+                - generic [ref=f6e181] [cursor=pointer]:
+                  - generic [ref=f6e182]:
+                    - generic [ref=f6e183]: JB
+                    - generic [ref=f6e184]:
+                      - heading "Jordan Bell" [level=4] [ref=f6e185]
+                      - paragraph [ref=f6e186]: ApexTech Innovations
+                  - generic [ref=f6e190]:
+                    - generic [ref=f6e191]: 90 Hot
+                    - generic [ref=f6e194]: new
+                - generic [ref=f6e195] [cursor=pointer]:
+                  - generic [ref=f6e196]:
+                    - generic [ref=f6e197]: ER
+                    - generic [ref=f6e198]:
+                      - heading "Elena Rostova" [level=4] [ref=f6e199]
+                      - paragraph [ref=f6e200]: Global Capital Partners
+                  - generic [ref=f6e204]:
+                    - generic [ref=f6e205]: 75 Hot
+                    - generic [ref=f6e208]: contacted
+                - generic [ref=f6e209] [cursor=pointer]:
+                  - generic [ref=f6e210]:
+                    - generic [ref=f6e211]: MV
+                    - generic [ref=f6e212]:
+                      - heading "Marcus Vance" [level=4] [ref=f6e213]
+                      - paragraph [ref=f6e214]: RetailFlow Logistics
+                  - generic [ref=f6e218]:
+                    - generic [ref=f6e219]: 48 Warm
+                    - generic [ref=f6e222]: contacted
+                - generic [ref=f6e223] [cursor=pointer]:
+                  - generic [ref=f6e224]:
+                    - generic [ref=f6e225]: CB
+                    - generic [ref=f6e226]:
+                      - heading "Chloe Bennett" [level=4] [ref=f6e227]
+                      - paragraph [ref=f6e228]: Bennett Consulting
+                  - generic [ref=f6e232]:
+                    - generic [ref=f6e233]: 25 Cold
+                    - generic [ref=f6e247]: new
+            - generic [ref=f6e249]:
+              - generic [ref=f6e250]:
+                - generic [ref=f6e251]:
+                  - generic [ref=f6e252]: ER
+                  - generic [ref=f6e253]:
+                    - heading "Elena Rostova" [level=2] [ref=f6e334]
+                    - paragraph [ref=f6e256]:
+                      - text: Prospective Client at
+                      - strong [ref=f6e257]: Global Capital Partners
+                - combobox [ref=f6e260]:
+                  - option "New"
+                  - option "Contacted" [selected]
+                  - option "Qualified"
+                  - option "Unqualified"
+                  - option "Converted"
+              - generic [ref=f6e261]:
+                - generic [ref=f6e262]:
+                  - text: Email
+                  - link "e.rostova@globalcapital.com" [ref=f6e335] [cursor=pointer]:
+                    - /url: mailto:e.rostova@globalcapital.com
+                - generic [ref=f6e268]:
+                  - text: Phone
+                  - link "+1-555-0182" [ref=f6e336] [cursor=pointer]:
+                    - /url: tel:+1-555-0182
+                - generic [ref=f6e273]:
+                  - text: Industry
+                  - paragraph [ref=f6e274]:
+                    - generic [ref=f6e278]: finance
+              - generic [ref=f6e279]:
+                - generic [ref=f6e280]:
+                  - heading "Dual Scoring Breakdown & Propensity Factors" [level=3] [ref=f6e284]
+                  - generic [ref=f6e285]:
+                    - 'generic "AI/ML Provenance: Generated via ML Model (scikit-learn)" [ref=f6e337]': ML Model (scikit-learn)
+                    - button "Rescore" [ref=f6e290] [cursor=pointer]
+                - generic [ref=f6e296]:
+                  - generic [ref=f6e297]:
+                    - text: Composite Score
+                    - generic [ref=f6e298]:
+                      - generic [ref=f6e299]: "75"
+                      - generic [ref=f6e300]: / 100
+                  - generic [ref=f6e301]:
+                    - text: Conversion Tier
+                    - generic [ref=f6e302]: 75 Hot
+                - generic [ref=f6e306]:
+                  - text: "Identified Signal Contributors:"
+                  - generic [ref=f6e307]:
+                    - generic [ref=f6e341]:
+                      - generic [ref=f6e342]: "interaction_frequency:"
+                      - text: "{\"delta\":20,\"reason\":\"3 recorded touches\"}"
+                    - generic [ref=f6e310]:
+                      - generic [ref=f6e311]: "industry:"
+                      - text: "{\"delta\":20,\"reason\":\"Finance tier\"}"
+              - generic [ref=f6e316]:
+                - generic [ref=f6e317]: Rapid Activity Logger (No Page Reload)
+                - generic [ref=f6e323]:
+                  - button "call" [ref=f6e324] [cursor=pointer]
+                  - button "meeting" [ref=f6e325] [cursor=pointer]
+                  - button "email" [ref=f6e326] [cursor=pointer]
+                  - button "note" [ref=f6e327] [cursor=pointer]
+                - generic [ref=f6e328]:
+                  - textbox "Log call notes (e.g. Scheduled demo for next Tuesday, very interested in API)..." [ref=f6e329]
+                  - button "Log" [disabled] [ref=f6e330]
+  - alert [ref=f6e6]

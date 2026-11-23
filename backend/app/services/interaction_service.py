@@ -13,6 +13,11 @@ class InteractionService:
         data = inter_in.model_dump()
         if current_user:
             data["created_by"] = current_user.id
+
+        # Clean non-model fields
+        for extra in ["channel", "content", "subject", "direction"]:
+            data.pop(extra, None)
+
         interaction = interaction_repo.create(db, data)
         activity_service.log_activity(
             db=db,

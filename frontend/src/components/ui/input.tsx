@@ -11,21 +11,21 @@ export const Input = React.forwardRef<HTMLInputElement, InputProps>(
     return (
       <div className="w-full space-y-1">
         {label && (
-          <label className="block text-xs font-medium text-slate-700 dark:text-slate-300">
+          <label className="block text-xs font-medium text-slate-700">
             {label}
           </label>
         )}
         <input
           type={type}
           className={cn(
-            "flex h-9 w-full rounded-md border border-slate-300 bg-white px-3 py-1 text-sm shadow-sm transition-colors placeholder:text-slate-400 focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500 disabled:cursor-not-allowed disabled:opacity-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100",
-            error && "border-red-500 focus:border-red-500 focus:ring-red-500",
+            "flex h-9 w-full crm-input px-3 py-1 text-sm shadow-xs transition-colors placeholder:text-slate-400 focus:outline-none disabled:cursor-not-allowed disabled:opacity-50",
+            error && "border-[#b4412e] focus:border-[#b4412e]",
             className
           )}
           ref={ref}
           {...props}
         />
-        {error && <p className="text-xs text-red-500">{error}</p>}
+        {error && <p className="text-xs text-[#b4412e]">{error}</p>}
       </div>
     );
   }

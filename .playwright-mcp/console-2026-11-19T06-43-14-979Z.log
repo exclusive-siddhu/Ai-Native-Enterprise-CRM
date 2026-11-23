@@ -1,0 +1,46 @@
+[     187ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://clerk.example.com/npm/@clerk/ui@1/dist/ui.browser.js:1
+[     187ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://clerk.example.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js:1
+[     339ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:38560
+[     628ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://clerk.example.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js:1
+[    1029ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://clerk.example.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js:1
+[    1446ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://clerk.example.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js:1
+[    2265ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://clerk.example.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js:1
+[    3618ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://clerk.example.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js:1
+[    6620ms] [WARNING] The resource https://clerk.example.com/npm/@clerk/ui@1/dist/ui.browser.js was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://127.0.0.1:3000/sign-up:1
+[    6848ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://clerk.example.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js:1
+[    6849ms] ClerkRuntimeError: Clerk: Failed to load Clerk JS, failed to load script: https://clerk.example.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js
+
+(code="failed_to_load_clerk_js")
+
+
+    at rejectWith (webpack-internal:///(app-pages-browser)/./node_modules/@clerk/shared/dist/loadClerkJsScript.mjs:90:32)
+    at eval (webpack-internal:///(app-pages-browser)/./node_modules/@clerk/shared/dist/loadClerkJsScript.mjs:115:9)
+[    9868ms] [WARNING] The resource https://clerk.example.com/npm/@clerk/ui@1/dist/ui.browser.js was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://127.0.0.1:3000/sign-up:1
+[   15473ms] [ERROR] ClerkRuntimeError: Clerk: Failed to load Clerk JS
+
+(code="failed_to_load_clerk_js")
+
+
+    at rejectWith (webpack-internal:///(app-pages-browser)/./node_modules/@clerk/shared/dist/loadClerkJsScript.mjs:90:32)
+    at loadClerkJSScript (webpack-internal:///(app-pages-browser)/./node_modules/@clerk/shared/dist/loadClerkJsScript.mjs:108:82)
+    at IsomorphicClerk.getClerkJsEntryChunk (webpack-internal:///(app-pages-browser)/./node_modules/@clerk/react/dist/ClerkProvider-Du-oQVab.mjs:1518:182)
+    at IsomorphicClerk.getEntryChunks (webpack-internal:///(app-pages-browser)/./node_modules/@clerk/react/dist/ClerkProvider-Du-oQVab.mjs:1497:29)
+    at new IsomorphicClerk (webpack-internal:///(app-pages-browser)/./node_modules/@clerk/react/dist/ClerkProvider-Du-oQVab.mjs:1415:39)
+    at IsomorphicClerk.getOrCreateInstance (webpack-internal:///(app-pages-browser)/./node_modules/@clerk/react/dist/ClerkProvider-Du-oQVab.mjs:666:231)
+    at useLoadedIsomorphicClerk (webpack-internal:///(app-pages-browser)/./node_modules/@clerk/react/dist/ClerkProvider-Du-oQVab.mjs:1686:87)
+    at ClerkProviderBase (webpack-internal:///(app-pages-browser)/./node_modules/@clerk/react/dist/ClerkProvider-Du-oQVab.mjs:1667:43)
+    at renderWithHooks (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:11121:18)
+    at mountIndeterminateComponent (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:16869:13)
+    at beginWork$1 (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:18458:16)
+    at beginWork (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:26927:14)
+    at performUnitOfWork (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:25748:12)
+    at workLoopConcurrent (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:25734:5)
+    at renderRootConcurrent (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:25690:9)
+    at performConcurrentWorkOnRoot (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:24504:38)
+    at workLoop (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/scheduler/cjs/scheduler.development.js:256:34)
+    at flushWork (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/scheduler/cjs/scheduler.development.js:225:14)
+    at MessagePort.performWorkUntilDeadline (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/scheduler/cjs/scheduler.development.js:534:21) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:33
+[   15674ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://clerk.example.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js:1
+[   16052ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://clerk.example.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js:1
+[   16716ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://clerk.example.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js:1
+[   17847ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://clerk.example.com/npm/@clerk/clerk-js@6/dist/clerk.browser.js:1

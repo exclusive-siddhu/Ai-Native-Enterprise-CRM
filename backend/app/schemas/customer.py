@@ -1,6 +1,6 @@
 from typing import Optional, Dict, Any, List, Union
 from datetime import datetime
-from pydantic import BaseModel, EmailStr
+from pydantic import BaseModel, EmailStr, model_validator
 from app.models.customer import CustomerStatus
 
 
@@ -15,8 +15,40 @@ class CustomerBase(BaseModel):
     notes: Optional[str] = None
 
 
-class CustomerCreate(CustomerBase):
-    pass
+class CustomerCreate(BaseModel):
+    name: str
+    email: Optional[EmailStr] = None
+    phone: Optional[str] = None
+    company: Optional[str] = None
+    company_name: Optional[str] = None
+    domain: Optional[str] = None
+    industry: Optional[str] = "Technology"
+    tier: Optional[str] = "standard"
+    mrr: Optional[float] = 0.0
+    status: CustomerStatus = CustomerStatus.ACTIVE
+    owner_id: Optional[str] = None
+    notes: Optional[str] = None
+
+    @model_validator(mode="before")
+    @classmethod
+    def normalize_fields(cls, data: Any) -> Any:
+        if isinstance(data, dict):
+            # Company name fallback
+            if not data.get("company") and data.get("company_name"):
+                data["company"] = data["company_name"]
+            elif not data.get("company"):
+                data["company"] = "General Account"
+
+            # Email fallback if missing from UI
+            if not data.get("email"):
+                domain = data.get("domain") or "company.internal"
+                clean_name = str(data.get("name", "contact")).lower().replace(" ", ".")
+                data["email"] = f"{clean_name}@{domain}"
+
+            # Industry fallback
+            if not data.get("industry"):
+                data["industry"] = "Technology"
+        return data
 
 
 class CustomerUpdate(BaseModel):

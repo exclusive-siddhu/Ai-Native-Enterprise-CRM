@@ -11,14 +11,14 @@ export const Select = React.forwardRef<HTMLSelectElement, SelectProps>(
     return (
       <div className="w-full space-y-1">
         {label && (
-          <label className="block text-xs font-medium text-slate-700 dark:text-slate-300">
+          <label className="block text-xs font-medium text-slate-700">
             {label}
           </label>
         )}
         <select
           className={cn(
-            "flex h-9 w-full rounded-md border border-slate-300 bg-white px-3 py-1 text-sm shadow-sm transition-colors focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500 disabled:cursor-not-allowed disabled:opacity-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100",
-            error && "border-red-500 focus:border-red-500 focus:ring-red-500",
+            "flex h-9 w-full crm-input px-3 py-1 text-sm shadow-xs transition-colors focus:outline-none disabled:cursor-not-allowed disabled:opacity-50",
+            error && "border-[#b4412e] focus:border-[#b4412e]",
             className
           )}
           ref={ref}
@@ -26,7 +26,7 @@ export const Select = React.forwardRef<HTMLSelectElement, SelectProps>(
         >
           {children}
         </select>
-        {error && <p className="text-xs text-red-500">{error}</p>}
+        {error && <p className="text-xs text-[#b4412e]">{error}</p>}
       </div>
     );
   }
