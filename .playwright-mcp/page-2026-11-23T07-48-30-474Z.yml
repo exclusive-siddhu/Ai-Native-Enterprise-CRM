@@ -1,0 +1,299 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - complementary [ref=f1e6]:
+      - generic [ref=f1e7]:
+        - generic [ref=f1e8]: AI
+        - generic [ref=f1e9]:
+          - heading "Enterprise CRM" [level=1] [ref=f1e10]
+          - text: Agentic & Grounded
+      - navigation [ref=f1e11]:
+        - link "Dashboard" [ref=f1e12] [cursor=pointer]:
+          - /url: /dashboard
+        - link "Leads" [ref=f1e20] [cursor=pointer]:
+          - /url: /leads
+        - link "Customers" [ref=f1e26] [cursor=pointer]:
+          - /url: /customers
+        - link "Pipeline Kanban" [ref=f1e33] [cursor=pointer]:
+          - /url: /pipeline
+        - link "Interactions" [ref=f1e37] [cursor=pointer]:
+          - /url: /interactions
+        - link "Follow-ups" [ref=f1e42] [cursor=pointer]:
+          - /url: /followups
+        - link "Analytics & ML" [ref=f1e48] [cursor=pointer]:
+          - /url: /analytics
+        - link "Knowledge RAG" [ref=f1e53] [cursor=pointer]:
+          - /url: /knowledge
+        - link "Agent Operations" [ref=f1e58] [cursor=pointer]:
+          - /url: /agents
+        - link "Approval Center 3" [ref=f1e64] [cursor=pointer]:
+          - /url: /approvals
+          - generic [ref=f1e65]: Approval Center
+          - generic [ref=f1e70]: "3"
+      - generic [ref=f1e72]:
+        - generic [ref=f1e73]:
+          - paragraph [ref=f1e74]: Sarah Administrator
+          - paragraph [ref=f1e75]: admin
+        - button "Sign Out" [ref=f1e76] [cursor=pointer]
+    - generic [ref=f1e80]:
+      - banner [ref=f1e81]:
+        - generic [ref=f1e82]:
+          - generic [ref=f1e83]: "CRM Core: Online"
+          - generic [ref=f1e85]: "ADK Multi-Agent & RAG: Ready"
+        - generic [ref=f1e88]:
+          - button "Quick Actions & Search... K" [ref=f1e89] [cursor=pointer]:
+            - generic [ref=f1e93]: Quick Actions & Search...
+            - generic [ref=f1e94]: K
+          - link "AI Assistant" [ref=f1e97] [cursor=pointer]:
+            - /url: /assistant
+          - generic [ref=f1e102]:
+            - text: "Role:"
+            - strong [ref=f1e105]: admin
+      - main [ref=f1e106]:
+        - generic [ref=f1e107]:
+          - generic [ref=f1e108]:
+            - generic [ref=f1e109]:
+              - generic [ref=f1e110]:
+                - generic [ref=f1e111]: Bento Executive Grid
+                - 'generic "AI/ML Provenance: Generated via Statistical" [ref=f1e113]': Statistical
+              - heading "Enterprise Command Center" [level=1] [ref=f1e117]
+              - paragraph [ref=f1e118]: Real-time pipeline economics, ML churn radar, and strict human-in-the-loop governance
+            - generic [ref=f1e119]:
+              - button "Search / Actions Ctrl K" [ref=f1e120] [cursor=pointer]:
+                - generic [ref=f1e123]: Search / Actions
+                - generic [ref=f1e124]: Ctrl K
+              - link [ref=f1e125] [cursor=pointer]:
+                - /url: /approvals
+                - button "Approvals (3)" [ref=f1e126]
+          - generic [ref=f1e130]:
+            - generic [ref=f1e131]:
+              - generic [ref=f1e132]:
+                - generic [ref=f1e133]:
+                  - generic [ref=f1e139]:
+                    - heading "Pipeline Economics & Revenue Funnel" [level=2] [ref=f1e140]
+                    - paragraph [ref=f1e141]: Live opportunity stages & conversion health
+                  - 'generic "AI/ML Provenance: Generated via Statistical" [ref=f1e142]': Statistical
+                - generic [ref=f1e146]:
+                  - generic [ref=f1e147]:
+                    - paragraph [ref=f1e148]: Total Pipeline
+                    - heading "$204,005" [level=3] [ref=f1e149]
+                    - paragraph [ref=f1e150]: +14.8% vs last month
+                  - generic [ref=f1e154]:
+                    - paragraph [ref=f1e155]: Weighted Forecast
+                    - heading "$91,802" [level=3] [ref=f1e156]
+                    - paragraph [ref=f1e157]: Probability adjusted
+                  - generic [ref=f1e158]:
+                    - paragraph [ref=f1e159]: Lead Conversion
+                    - heading "0%" [level=3] [ref=f1e160]
+                    - paragraph [ref=f1e161]: 0 of 5 qualified
+                  - generic [ref=f1e162]:
+                    - paragraph [ref=f1e163]: Active MRR
+                    - heading "$0" [level=3] [ref=f1e164]
+                    - paragraph [ref=f1e165]: 7 active accounts
+                - generic [ref=f1e166]:
+                  - generic [ref=f1e167]:
+                    - generic [ref=f1e168]: Stage Velocity & Distribution
+                    - link "Open Kanban" [ref=f1e169] [cursor=pointer]:
+                      - /url: /pipeline
+                  - generic [ref=f1e172]:
+                    - generic [ref=f1e173]:
+                      - generic [ref=f1e174]:
+                        - generic [ref=f1e175]: Discovery
+                        - generic [ref=f1e176]: "4"
+                      - generic [ref=f1e177]: $45,000
+                    - generic [ref=f1e180]:
+                      - generic [ref=f1e181]:
+                        - generic [ref=f1e182]: Proposal
+                        - generic [ref=f1e183]: "2"
+                      - generic [ref=f1e184]: $35,000
+                    - generic [ref=f1e187]:
+                      - generic [ref=f1e188]:
+                        - generic [ref=f1e189]: Negotiation
+                        - generic [ref=f1e190]: "2"
+                      - generic [ref=f1e191]: $30,000
+                    - generic [ref=f1e194]:
+                      - generic [ref=f1e195]:
+                        - generic [ref=f1e196]: Closed Won
+                        - generic [ref=f1e197]: "1"
+                      - generic [ref=f1e198]: $15,000
+                    - generic [ref=f1e201]:
+                      - generic [ref=f1e202]:
+                        - generic [ref=f1e203]: Lost
+                        - generic [ref=f1e204]: "0"
+                      - generic [ref=f1e205]: $0
+                - generic [ref=f1e208]:
+                  - generic [ref=f1e209]: Weighted Revenue Trajectory Projection
+                  - generic [ref=f1e213]: +22.4% projected Q4
+              - generic [ref=f1e217]:
+                - generic [ref=f1e218]: "Automated deal velocity tracking: Proposal stages closing 2.4 days faster"
+                - link "Deep Analytics →" [ref=f1e221] [cursor=pointer]:
+                  - /url: /analytics
+            - generic [ref=f1e222]:
+              - generic [ref=f1e223]:
+                - generic [ref=f1e224]:
+                  - generic [ref=f1e234]:
+                    - heading "ML Churn Radar" [level=2] [ref=f1e235]
+                    - paragraph [ref=f1e236]: RandomForest classifier (p > 0.50)
+                  - 'generic "AI/ML Provenance: Generated via ML Model (scikit-learn)" [ref=f1e237]': ML Model (scikit-learn)
+                - generic [ref=f1e242]:
+                  - generic [ref=f1e247]:
+                    - generic [ref=f1e248]: "0"
+                    - generic [ref=f1e249]: Alert
+                  - generic [ref=f1e250]:
+                    - paragraph [ref=f1e251]: Accounts Requiring Intervention
+                    - paragraph [ref=f1e252]: High churn propensity detected based on support ticket spikes & contract age.
+                - generic [ref=f1e253]:
+                  - paragraph [ref=f1e254]: Top Model Risk Factors
+                  - generic [ref=f1e255]:
+                    - generic [ref=f1e256]:
+                      - generic [ref=f1e257]: Contract Tenure < 6 mos
+                      - generic [ref=f1e258]: +32% Risk
+                    - generic [ref=f1e259]:
+                      - generic [ref=f1e260]: Open Urgent Tickets > 2
+                      - generic [ref=f1e261]: +18% Risk
+                    - generic [ref=f1e262]:
+                      - generic [ref=f1e263]: Portal Inactivity > 14 days
+                      - generic [ref=f1e264]: +14% Risk
+              - link [ref=f1e266] [cursor=pointer]:
+                - /url: /customers
+                - button "Inspect High-Risk Accounts" [ref=f1e267]
+            - generic [ref=f1e270]:
+              - generic [ref=f1e271]:
+                - generic [ref=f1e272]:
+                  - generic [ref=f1e278]:
+                    - heading "Human-in-the-Loop Gate" [level=2] [ref=f1e279]
+                    - paragraph [ref=f1e280]: Strict zero-direct-write safety policy
+                  - 'generic "AI/ML Provenance: Generated via Rule-Based" [ref=f1e281]': Rule-Based
+                - generic [ref=f1e285]:
+                  - generic [ref=f1e286]:
+                    - generic [ref=f1e287]: Pending AI Actions
+                    - generic [ref=f1e288]: "3"
+                  - paragraph [ref=f1e289]: Autonomous agents cannot mutate DB records directly. Every high-stakes proposal enters this queue for human sign-off.
+                - generic [ref=f1e290]:
+                  - generic [ref=f1e291]: Audit logging with cryptographic IDs
+                  - generic [ref=f1e296]: Role-based execution approval gate
+                  - generic [ref=f1e301]: One-click approve or reject with rationale
+              - link [ref=f1e307] [cursor=pointer]:
+                - /url: /approvals
+                - button "Review & Authorize (3)" [ref=f1e308]
+            - generic [ref=f1e312]:
+              - generic [ref=f1e313]:
+                - generic [ref=f1e314]:
+                  - generic [ref=f1e320]:
+                    - heading "Google ADK Autonomous Multi-Agent Hierarchy" [level=2] [ref=f1e321]
+                    - paragraph [ref=f1e322]: Coordinated specialist constellation
+                  - generic [ref=f1e323]: 4 Specialists Active
+                - generic [ref=f1e326]:
+                  - generic [ref=f1e327]:
+                    - generic [ref=f1e328]:
+                      - generic [ref=f1e329]: Coordinator Agent
+                      - generic [ref=f1e331]: Root
+                    - paragraph [ref=f1e332]: Routes intents, aggregates specialist analyses, drafts human approval payloads.
+                  - generic [ref=f1e333]:
+                    - generic [ref=f1e334]:
+                      - generic [ref=f1e335]: Lead Intelligence
+                      - generic [ref=f1e337]: Specialist
+                    - paragraph [ref=f1e338]: Dual rule + ML propensity scoring, firmographic enrichment, qualification rules.
+                  - generic [ref=f1e339]:
+                    - generic [ref=f1e340]:
+                      - generic [ref=f1e341]: Customer Health
+                      - generic [ref=f1e343]: RandomForest + SHAP
+                    - paragraph [ref=f1e344]: Predictive churn scoring, SHAP explainability factors, and sentiment monitoring.
+                  - generic [ref=f1e345]:
+                    - generic [ref=f1e346]:
+                      - generic [ref=f1e347]: Knowledge Agent
+                      - generic [ref=f1e349]: pgvector 768-dim
+                    - paragraph [ref=f1e350]: Cosine similarity search, strict source citations, anti-injection prompt barrier.
+              - generic [ref=f1e351]:
+                - generic [ref=f1e352]: Connected to Supabase PostgreSQL + pgvector
+                - link [ref=f1e357] [cursor=pointer]:
+                  - /url: /assistant
+                  - button "Open Assistant" [ref=f1e358]
+            - generic [ref=f1e361]:
+              - generic [ref=f1e362]:
+                - generic [ref=f1e368]:
+                  - heading "Quick Operations" [level=2] [ref=f1e369]
+                  - paragraph [ref=f1e370]: 1-click navigation & logging
+                - generic [ref=f1e371]:
+                  - link [ref=f1e372] [cursor=pointer]:
+                    - /url: /leads
+                    - button [ref=f1e373]:
+                      - paragraph [ref=f1e378]: Leads Triage
+                      - paragraph [ref=f1e379]: Master-detail & grid
+                  - link [ref=f1e380] [cursor=pointer]:
+                    - /url: /pipeline
+                    - button [ref=f1e381]:
+                      - paragraph [ref=f1e386]: Deal Pipeline
+                      - paragraph [ref=f1e387]: Kanban stage board
+                  - link [ref=f1e388] [cursor=pointer]:
+                    - /url: /customers
+                    - button [ref=f1e389]:
+                      - paragraph [ref=f1e393]: 360° Accounts
+                      - paragraph [ref=f1e394]: 3-column profile
+                  - link [ref=f1e395] [cursor=pointer]:
+                    - /url: /knowledge
+                    - button [ref=f1e396]:
+                      - paragraph [ref=f1e400]: Grounded RAG
+                      - paragraph [ref=f1e401]: pgvector similarity
+              - button "Open Command Palette (Ctrl+K)" [ref=f1e403] [cursor=pointer]
+            - generic [ref=f1e407]:
+              - generic [ref=f1e408]:
+                - generic [ref=f1e413]:
+                  - heading "Real-Time Audit Trail & Provenance Stream" [level=2] [ref=f1e414]
+                  - paragraph [ref=f1e415]: Every AI and human action is immutably timestamped
+                - generic [ref=f1e416]: Live Socket Active
+              - generic [ref=f1e419]:
+                - generic [ref=f1e420]:
+                  - generic [ref=f1e421]:
+                    - generic [ref=f1e422]:
+                      - generic [ref=f1e423]: approval executed
+                      - 'generic "AI/ML Provenance: Generated via Statistical" [ref=f1e424]': Statistical
+                    - paragraph [ref=f1e428]: "{\"action_type\":\"create_followup\",\"result\":{\"followup_id\":\"15cd4170-c319-4297-98df-68c0c3f938ba\",\"title\":\"Executive Follow-up: Jordan Bell\",\"due_date\":\"2026-11-22\"}}"
+                  - generic [ref=f1e429]:
+                    - generic [ref=f1e430]: Nov 23, 01:12 PM
+                    - generic [ref=f1e434]: "Actor: user"
+                - generic [ref=f1e435]:
+                  - generic [ref=f1e436]:
+                    - generic [ref=f1e437]:
+                      - generic [ref=f1e438]: followup created
+                      - 'generic "AI/ML Provenance: Generated via Statistical" [ref=f1e439]': Statistical
+                    - paragraph [ref=f1e443]: "{\"title\":\"Executive Follow-up: Jordan Bell\",\"due_date\":\"2026-11-22\",\"created_by_type\":\"agent\"}"
+                  - generic [ref=f1e444]:
+                    - generic [ref=f1e445]: Nov 23, 01:12 PM
+                    - generic [ref=f1e449]: "Actor: user"
+                - generic [ref=f1e450]:
+                  - generic [ref=f1e451]:
+                    - generic [ref=f1e452]:
+                      - generic [ref=f1e453]: approval executed
+                      - 'generic "AI/ML Provenance: Generated via Statistical" [ref=f1e454]': Statistical
+                    - paragraph [ref=f1e458]: "{\"action_type\":\"create_followup\",\"result\":{\"followup_id\":\"bea37a9b-5e13-44fe-b8f9-8243b4d37859\",\"title\":\"Executive Follow-up: Jordan Bell\",\"due_date\":\"2026-11-23\"}}"
+                  - generic [ref=f1e459]:
+                    - generic [ref=f1e460]: Nov 23, 01:12 PM
+                    - generic [ref=f1e464]: "Actor: user"
+                - generic [ref=f1e465]:
+                  - generic [ref=f1e466]:
+                    - generic [ref=f1e467]:
+                      - generic [ref=f1e468]: followup created
+                      - 'generic "AI/ML Provenance: Generated via Statistical" [ref=f1e469]': Statistical
+                    - paragraph [ref=f1e473]: "{\"title\":\"Executive Follow-up: Jordan Bell\",\"due_date\":\"2026-11-23\",\"created_by_type\":\"agent\"}"
+                  - generic [ref=f1e474]:
+                    - generic [ref=f1e475]: Nov 23, 01:12 PM
+                    - generic [ref=f1e479]: "Actor: user"
+                - generic [ref=f1e480]:
+                  - generic [ref=f1e481]:
+                    - generic [ref=f1e482]:
+                      - generic [ref=f1e483]: approval executed
+                      - 'generic "AI/ML Provenance: Generated via Statistical" [ref=f1e484]': Statistical
+                    - paragraph [ref=f1e488]: "{\"action_type\":\"create_followup\",\"result\":{\"followup_id\":\"0763993e-b310-4984-baff-abd46113bc5b\",\"title\":\"Executive Follow-up: Jordan Bell\",\"due_date\":\"2026-11-23\"}}"
+                  - generic [ref=f1e489]:
+                    - generic [ref=f1e490]: Nov 23, 01:12 PM
+                    - generic [ref=f1e494]: "Actor: user"
+                - generic [ref=f1e495]:
+                  - generic [ref=f1e496]:
+                    - generic [ref=f1e497]:
+                      - generic [ref=f1e498]: followup created
+                      - 'generic "AI/ML Provenance: Generated via Statistical" [ref=f1e499]': Statistical
+                    - paragraph [ref=f1e503]: "{\"title\":\"Executive Follow-up: Jordan Bell\",\"due_date\":\"2026-11-23\",\"created_by_type\":\"agent\"}"
+                  - generic [ref=f1e504]:
+                    - generic [ref=f1e505]: Nov 23, 01:12 PM
+                    - generic [ref=f1e509]: "Actor: user"
+  - alert [ref=f1e510]

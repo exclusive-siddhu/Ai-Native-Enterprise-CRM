@@ -1,0 +1,72 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]: AI
+        - generic [ref=e7]:
+          - generic [ref=e8]:
+            - heading "AI-Native Enterprise CRM" [level=1] [ref=e9]
+            - generic [ref=e10]: v1.0.0 · Supabase
+          - paragraph [ref=e11]: Google ADK Multi-Agent Orchestration · pgvector RAG · SHAP Explainability
+      - generic [ref=e12]: Systems Operational
+    - generic [ref=e15]:
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - generic [ref=e18]: Next-Generation Enterprise Architecture
+          - heading "Autonomous Agents with Deterministic Governance" [level=2] [ref=e21]
+          - paragraph [ref=e22]: "Experience an AI CRM built from first principles: specialized Google ADK agents, transparent rule + ML propensity scoring, and a mandatory human approval barrier for high-stakes decisions."
+        - generic [ref=e23]:
+          - generic [ref=e24]:
+            - generic [ref=e25]: ADK Multi-Agent Team
+            - paragraph [ref=e30]: Coordinator, Lead Intelligence, Customer Health, and RAG specialists orchestrating customer lifecycles.
+          - generic [ref=e31]:
+            - generic [ref=e32]: ML Propensity & SHAP
+            - paragraph [ref=e44]: Transparent feature weights explain every churn probability and lead score with zero black-box mystery.
+          - generic [ref=e45]:
+            - generic [ref=e46]: Zero Direct-Write Gate
+            - paragraph [ref=e51]: Strict human-in-the-loop gatekeeper. Agents draft actions; authorized managers review and approve.
+          - generic [ref=e52]:
+            - generic [ref=e53]: Grounded pgvector RAG
+            - paragraph [ref=e59]: 768-dim embeddings in Supabase PostgreSQL deliver 100% cited answers without hallucination.
+        - generic [ref=e60]:
+          - generic [ref=e61]: Live on Supabase Pooler (Port 5432)
+          - generic [ref=e65]: FastAPI · Next.js 14
+      - generic [ref=e66]:
+        - generic [ref=e67]:
+          - generic [ref=e69]:
+            - heading "Sign In to Workspace" [level=3] [ref=e70]
+            - paragraph [ref=e71]: Enter credentials or choose a pre-seeded demo role
+          - generic [ref=e76]:
+            - generic [ref=e77]:
+              - generic [ref=e78]: Corporate Email
+              - textbox "name@crm.internal" [ref=e79]: rep@crm.internal
+            - generic [ref=e80]:
+              - generic [ref=e81]: Password
+              - textbox "••••••••••••" [ref=e82]: RepPass123!
+            - button "Authenticate & Enter Workspace" [ref=e83] [cursor=pointer]
+        - generic [ref=e87]:
+          - paragraph [ref=e88]: "1-Click Pre-Seeded Roles:"
+          - generic [ref=e91]:
+            - button [ref=e92] [cursor=pointer]:
+              - paragraph [ref=e93]: Admin
+              - paragraph [ref=e94]: Full System
+            - button [ref=e95] [cursor=pointer]:
+              - paragraph [ref=e96]: Manager
+              - paragraph [ref=e97]: Approvals
+            - button [ref=e98] [cursor=pointer]:
+              - paragraph [ref=e99]: Sales Rep
+              - paragraph [ref=e100]: Pipeline
+      - generic [ref=e102]:
+        - generic [ref=e103]:
+          - paragraph [ref=e104]: 100% Citation Grounding
+          - paragraph [ref=e105]: Strict chunk verification & anti-injection
+        - generic [ref=e106]:
+          - paragraph [ref=e107]: Zero Direct DB Writes
+          - paragraph [ref=e108]: Autonomous actions require human sign-off
+        - generic [ref=e109]:
+          - paragraph [ref=e110]: RandomForest + SHAP
+          - paragraph [ref=e111]: Explainable churn risk factor analysis
+        - generic [ref=e112]:
+          - paragraph [ref=e113]: Enterprise PostgreSQL
+          - paragraph [ref=e114]: Multi-tenant RLS & immutable audit logs
+  - alert [ref=e115]

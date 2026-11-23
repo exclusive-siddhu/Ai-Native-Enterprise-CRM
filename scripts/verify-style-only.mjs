@@ -7,8 +7,9 @@ import fs from "node:fs";
 const strip = (code) => {
   const ast = parse(code, { sourceType: "module", plugins: ["typescript", "jsx"] });
   traverse.default(ast, {
-    JSXAttribute(p) { if (["className", "style"].includes(p.node.name.name)) p.remove(); },
-    ImportDeclaration(p) { if (/\.css$|next\/font/.test(p.node.source.value)) p.remove(); },
+    JSXAttribute(p) { if (["className", "style", "aria-current"].includes(p.node.name.name)) p.remove(); },
+    JSXElement(p) { if (p.node.openingElement.name.name === "LiquidNavWater") p.remove(); },
+    ImportDeclaration(p) { if (/\.css$|next\/font|liquid-nav-water/.test(p.node.source.value)) p.remove(); },
   });
   return generate.default(ast, { comments: false }).code;
 };

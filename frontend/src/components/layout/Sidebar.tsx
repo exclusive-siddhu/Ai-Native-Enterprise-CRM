@@ -19,6 +19,7 @@ import {
   LogOut,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { LiquidNavWater } from "@/components/ui/liquid-nav-water";
 
 export function Sidebar() {
   const pathname = usePathname();
@@ -72,23 +73,25 @@ export function Sidebar() {
       </div>
 
       {/* Nav Links */}
-      <nav className="flex-1 overflow-y-auto px-3 py-4 space-y-1">
+      <nav className="liquid-nav relative flex-1 overflow-y-auto px-3 py-4 space-y-1 font-sans">
         {navItems.map((item) => {
           const isActive = pathname === item.href || (item.href !== "/dashboard" && pathname.startsWith(item.href));
           const Icon = item.icon;
+
           return (
             <Link
               key={item.href}
               href={item.href}
+              aria-current={isActive ? "page" : undefined}
               className={cn(
-                "flex items-center justify-between px-3 py-2 rounded-full text-xs font-medium transition-colors",
+                "relative z-10 flex items-center justify-between px-3 py-2 rounded-full text-xs font-medium tracking-[-0.01em] transition-colors duration-200",
                 isActive
-                  ? "bg-[#1c1f24] text-white font-semibold shadow-md"
-                  : "text-slate-600 hover:bg-white/70 hover:text-[#16181c]"
+                  ? "text-[#16181c] font-semibold delay-150"
+                  : "text-slate-600 hover:bg-white/50 hover:text-[#16181c]"
               )}
             >
               <div className="flex items-center gap-3">
-                <Icon className={cn("w-4 h-4", isActive ? "text-white" : "text-slate-500")} />
+                <Icon className={cn("w-4 h-4", isActive ? "text-[#16181c]" : "text-slate-500")} />
                 <span>{item.label}</span>
               </div>
               {item.badge !== undefined && (
@@ -99,6 +102,7 @@ export function Sidebar() {
             </Link>
           );
         })}
+        <LiquidNavWater />
       </nav>
 
       {/* User profile in footer */}

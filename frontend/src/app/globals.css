@@ -3,6 +3,7 @@
 @tailwind utilities;
 
 :root {
+  --font-ui: "Space Grotesk", var(--font-manrope), system-ui, sans-serif;
   --background: #f8fafc;
   --foreground: #0f172a;
   --border: #e2e8f0;
@@ -86,6 +87,7 @@ body {
   background: var(--crm-inner); border: 1px solid var(--crm-line); color: var(--crm-muted);
 }
 * { scrollbar-width: thin; scrollbar-color: var(--crm-line) transparent; }
+.font-sans { font-family: var(--font-ui), var(--font-manrope), "Space Grotesk", system-ui, sans-serif; }
 @media (prefers-reduced-transparency: reduce) {
   .crm-glass, .crm-glass-strong { background: #eceef1; backdrop-filter: none; -webkit-backdrop-filter: none; }
 }
