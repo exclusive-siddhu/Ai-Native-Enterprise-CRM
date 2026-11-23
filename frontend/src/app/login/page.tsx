@@ -60,9 +60,7 @@ export default function LoginPage() {
         {/* Top Header Strip */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-3 pb-2 border-b border-[var(--crm-line)]">
           <div className="flex items-center gap-3">
-            <div className="h-10 w-10 rounded-2xl bg-[#1c1f24] flex items-center justify-center font-black text-white shadow-md">
-              AI
-            </div>
+            <img src="/logo.svg" alt="AI-Native Enterprise CRM" className="h-10 w-10 shrink-0" />
             <div>
               <div className="flex items-center gap-2">
                 <h1 className="text-lg font-bold tracking-tight text-[#16181c]">

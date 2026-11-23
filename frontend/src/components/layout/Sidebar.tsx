@@ -63,9 +63,7 @@ export function Sidebar() {
     <aside className="w-64 shrink-0 flex flex-col h-[calc(100vh-1.5rem)] m-3 mr-0 rounded-[28px] crm-glass text-slate-600 overflow-hidden">
       {/* Brand Header */}
       <div className="h-16 flex items-center px-6 border-b border-black/10 gap-3">
-        <div className="w-8 h-8 rounded-full bg-[#1c1f24] flex items-center justify-center text-white font-bold shadow-md">
-          AI
-        </div>
+        <img src="/logo.svg" alt="AI-Native Enterprise CRM" className="h-9 w-9 shrink-0" />
         <div>
           <h1 className="text-sm font-semibold text-[#16181c] tracking-wide">Enterprise CRM</h1>
           <span className="text-[10px] text-slate-500 font-mono">Agentic & Grounded</span>

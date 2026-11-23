@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Manrope } from "next/font/google";
 import "./globals.css";
 import { AuthProvider } from "@/lib/auth";
+import { IntroSplash } from "@/components/intro-splash";
 
 const manrope = Manrope({ subsets: ["latin"], variable: "--font-manrope" });
 
@@ -18,6 +19,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${manrope.variable} min-h-screen text-slate-900 antialiased`}>
+        <IntroSplash />
         <AuthProvider>{children}</AuthProvider>
       </body>
     </html>
