@@ -8,6 +8,7 @@ from app.db.base import Base, TimestampMixin
 class UserRole(str, enum.Enum):
     ADMIN = "admin"
     MANAGER = "manager"
+    SALES_MANAGER = "sales_manager"
     SALES_REP = "sales_rep"
 
 

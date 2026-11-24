@@ -1,0 +1,55 @@
+- generic [active] [ref=f5e1]:
+  - generic [ref=f5e5]:
+    - complementary [ref=f5e10]:
+      - generic [ref=f5e11]:
+        - img "AI-Native Enterprise CRM" [ref=f5e12]
+        - generic [ref=f5e13]:
+          - heading "Enterprise CRM" [level=1] [ref=f5e14]
+          - text: Agentic & Grounded
+      - navigation [ref=f5e15]:
+        - link "Dashboard" [ref=f5e16] [cursor=pointer]:
+          - /url: /dashboard
+        - link "Customers" [ref=f5e24] [cursor=pointer]:
+          - /url: /customers
+        - link "Analytics & ML" [ref=f5e31] [cursor=pointer]:
+          - /url: /analytics
+        - link "Knowledge RAG" [ref=f5e36] [cursor=pointer]:
+          - /url: /knowledge
+      - generic [ref=f5e42]:
+        - generic [ref=f5e43]:
+          - paragraph [ref=f5e44]: Alice Analyst
+          - paragraph [ref=f5e45]: analyst
+        - button "Sign Out" [ref=f5e46] [cursor=pointer]
+    - generic [ref=f5e50]:
+      - banner [ref=f5e51]:
+        - generic [ref=f5e52]:
+          - generic [ref=f5e53]: "CRM Core: Online"
+          - generic [ref=f5e55]: "ADK Multi-Agent & RAG: Ready"
+        - generic [ref=f5e58]:
+          - button "Quick Actions & Search... K" [ref=f5e59] [cursor=pointer]:
+            - generic [ref=f5e63]: Quick Actions & Search...
+            - generic [ref=f5e64]: K
+          - link "AI Assistant" [ref=f5e67] [cursor=pointer]:
+            - /url: /assistant
+          - generic [ref=f5e72]:
+            - text: "Role:"
+            - strong [ref=f5e75]: analyst
+      - main [ref=f5e76]:
+        - generic [ref=f5e78]:
+          - generic [ref=f5e82]:
+            - heading "Access Denied" [level=1] [ref=f5e83]
+            - paragraph [ref=f5e84]: Your current account role (analyst) does not have authorization to view this section.
+          - generic [ref=f5e85]:
+            - paragraph [ref=f5e86]: "Role Permission Boundary:"
+            - list [ref=f5e87]:
+              - listitem [ref=f5e88]: "Admin & Manager: Full operations, agent routing & human approvals."
+              - listitem [ref=f5e89]: "Sales Rep: Dedicated customer pipelines, leads & interaction tracking."
+              - listitem [ref=f5e90]: "Analyst: Deep ML customer health & grounded RAG insights."
+          - generic [ref=f5e91]:
+            - link [ref=f5e92] [cursor=pointer]:
+              - /url: /dashboard
+              - button "Return to Dashboard" [ref=f5e93]
+            - link [ref=f5e100] [cursor=pointer]:
+              - /url: /login
+              - button "Switch Account" [ref=f5e101]
+  - alert [ref=f5e9]

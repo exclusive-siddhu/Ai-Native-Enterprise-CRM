@@ -1,4 +1,4 @@
-from typing import Generator, Optional, List
+from typing import Generator, Optional, List, Any
 from fastapi import Depends, HTTPException, status, Request, Header
 from sqlalchemy.orm import Session
 from app.db.session import get_db
@@ -14,8 +14,10 @@ def get_current_user(
 ) -> User:
     """Extract authenticated user from httpOnly cookie or Authorization Bearer header."""
     token = None
-    # 1. Check httpOnly cookie first
-    if settings.COOKIE_NAME in request.cookies:
+    # 1. Check httpOnly cookie first (both 'token' and COOKIE_NAME)
+    if "token" in request.cookies:
+        token = request.cookies.get("token")
+    elif settings.COOKIE_NAME in request.cookies:
         token = request.cookies.get(settings.COOKIE_NAME)
     
     # 2. Check Authorization Bearer header fallback
@@ -56,13 +58,23 @@ def get_current_user(
     return user
 
 
-def require_role(allowed_roles: List[UserRole]):
+def require_role(allowed_roles: List[Any]):
     """Role-based access control dependency guard."""
     def role_checker(current_user: User = Depends(get_current_user)) -> User:
-        if current_user.role not in allowed_roles:
+        allowed_values = set()
+        for r in allowed_roles:
+            val = r.value if hasattr(r, "value") else str(r)
+            allowed_values.add(val)
+            if val == "manager":
+                allowed_values.add("sales_manager")
+            elif val == "sales_manager":
+                allowed_values.add("manager")
+
+        user_val = current_user.role.value if hasattr(current_user.role, "value") else str(current_user.role)
+        if user_val not in allowed_values:
             raise HTTPException(
                 status_code=status.HTTP_403_FORBIDDEN,
-                detail=f"Access forbidden: requires one of {allowed_roles}",
+                detail="Forbidden: role not permitted",
             )
         return current_user
     return role_checker

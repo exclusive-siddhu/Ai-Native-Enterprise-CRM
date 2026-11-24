@@ -41,23 +41,33 @@ export function Sidebar() {
     return () => clearInterval(interval);
   }, []);
 
-  const navItems = [
-    { label: "Dashboard", href: "/dashboard", icon: LayoutDashboard },
-    { label: "Leads", href: "/leads", icon: UserPlus },
-    { label: "Customers", href: "/customers", icon: Building2 },
-    { label: "Pipeline Kanban", href: "/pipeline", icon: Kanban },
-    { label: "Interactions", href: "/interactions", icon: MessageSquare },
-    { label: "Follow-ups", href: "/followups", icon: CalendarCheck },
-    { label: "Analytics & ML", href: "/analytics", icon: BarChart3 },
-    { label: "Knowledge RAG", href: "/knowledge", icon: BookOpen },
-    { label: "Agent Operations", href: "/agents", icon: Cpu },
+  const userRole = (user?.role || "sales_rep").toLowerCase();
+
+  const allNavItems = [
+    { label: "Dashboard", href: "/dashboard", icon: LayoutDashboard, roles: ["admin", "manager", "sales_manager", "sales_rep"] },
+    { label: "Leads", href: "/leads", icon: UserPlus, roles: ["admin", "manager", "sales_manager", "sales_rep"] },
+    { label: "Customers", href: "/customers", icon: Building2, roles: ["admin", "manager", "sales_manager", "sales_rep"] },
+    { label: "Pipeline Kanban", href: "/pipeline", icon: Kanban, roles: ["admin", "manager", "sales_manager", "sales_rep"] },
+    { label: "Interactions", href: "/interactions", icon: MessageSquare, roles: ["admin", "manager", "sales_manager", "sales_rep"] },
+    { label: "Follow-ups", href: "/followups", icon: CalendarCheck, roles: ["admin", "manager", "sales_manager", "sales_rep"] },
+    { label: "Analytics & ML", href: "/analytics", icon: BarChart3, roles: ["admin", "manager", "sales_manager"] },
+    { label: "Knowledge RAG", href: "/knowledge", icon: BookOpen, roles: ["admin", "manager", "sales_manager", "sales_rep"] },
+    { label: "Agent Operations", href: "/agents", icon: Cpu, roles: ["admin", "manager", "sales_manager"] },
     {
       label: "Approval Center",
       href: "/approvals",
       icon: ShieldCheck,
       badge: pendingApprovalsCount > 0 ? pendingApprovalsCount : undefined,
+      roles: ["admin", "manager", "sales_manager"],
     },
   ];
+
+  const navItems = allNavItems.filter((item) => {
+    if (!item.roles) return true;
+    if (userRole === "manager" && item.roles.includes("sales_manager")) return true;
+    if (userRole === "sales_manager" && item.roles.includes("manager")) return true;
+    return item.roles.includes(userRole);
+  });
 
   return (
     <aside className="w-64 shrink-0 flex flex-col h-[calc(100vh-1.5rem)] m-3 mr-0 rounded-[28px] crm-glass text-slate-600 overflow-hidden">

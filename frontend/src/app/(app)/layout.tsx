@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect } from "react";
-import { useRouter } from "next/navigation";
+import { useRouter, usePathname } from "next/navigation";
 import { useAuth } from "@/lib/auth";
 import { Sidebar } from "@/components/layout/Sidebar";
 import { Topbar } from "@/components/layout/Topbar";
@@ -9,12 +9,27 @@ import { Topbar } from "@/components/layout/Topbar";
 export default function AppLayout({ children }: { children: React.ReactNode }) {
   const { user, loading } = useAuth();
   const router = useRouter();
+  const pathname = usePathname();
 
   useEffect(() => {
     if (!loading && !user) {
       router.push("/login");
+      return;
     }
-  }, [user, loading, router]);
+
+    if (!loading && user) {
+      const role = (user.role || "").toLowerCase();
+      // Route access boundaries:
+      // Approval Center and Agent Operations require Admin or Manager
+      const managerOnly = ["/approvals", "/agents"];
+      if (managerOnly.some((p) => pathname.startsWith(p))) {
+        if (!["admin", "manager", "sales_manager"].includes(role)) {
+          router.push("/access-denied");
+          return;
+        }
+      }
+    }
+  }, [user, loading, router, pathname]);
 
   if (loading) {
     return (

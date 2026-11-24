@@ -7,9 +7,29 @@ from app.services.approval_service import approval_service
 from app.repositories.approval_repo import approval_repo
 from app.models.approval import Approval, ApprovalStatus
 from app.models.user import User, UserRole
-from app.schemas.approval import ApprovalResponse, ApprovalActionRequest
+from app.schemas.approval import ApprovalResponse, ApprovalActionRequest, ApprovalCreateRequest
 
 router = APIRouter(prefix="/approvals", tags=["Human Approval Workflows"])
+
+
+@router.post("", response_model=ApprovalResponse, status_code=status.HTTP_201_CREATED)
+def propose_action(
+    request: ApprovalCreateRequest,
+    db: Session = Depends(get_db),
+    current_user: User = Depends(get_current_user),
+):
+    """
+    Submit an action proposal from an AI agent or workflow for human supervisor approval.
+    Whitelists and schema-validates payload; creates PENDING approval row.
+    """
+    try:
+        return approval_service.propose_action(
+            db=db,
+            request=request,
+            current_user=current_user,
+        )
+    except ValueError as exc:
+        raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail=str(exc))
 
 
 @router.get("", response_model=List[ApprovalResponse])

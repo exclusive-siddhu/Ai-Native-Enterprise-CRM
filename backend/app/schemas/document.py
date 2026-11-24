@@ -1,6 +1,6 @@
-from typing import Optional, List
+from typing import Optional, List, Any
 from datetime import datetime
-from pydantic import BaseModel
+from pydantic import BaseModel, model_validator
 from app.models.document import DocumentStatus
 
 
@@ -42,6 +42,14 @@ class KnowledgeQueryRequest(BaseModel):
     query: str
     customer_id: Optional[str] = None
     top_k: int = 4
+
+    @model_validator(mode="before")
+    @classmethod
+    def normalize_query_field(cls, data: Any) -> Any:
+        if isinstance(data, dict):
+            if "query" not in data and "question" in data:
+                data["query"] = data["question"]
+        return data
 
 
 class KnowledgeQueryResponse(BaseModel):

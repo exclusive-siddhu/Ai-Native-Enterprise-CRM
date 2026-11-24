@@ -55,5 +55,9 @@ def health_check():
     }
 
 
+# Mount auth router under /api as well as /api/v1
+from app.api.v1.auth import router as auth_router
+app.include_router(auth_router, prefix="/api")
+
 # Mount API v1 router
 app.include_router(api_router)

@@ -40,9 +40,14 @@ class CustomerCreate(BaseModel):
                 data["company"] = "General Account"
 
             # Email fallback if missing from UI
-            if not data.get("email"):
-                domain = data.get("domain") or "company.internal"
-                clean_name = str(data.get("name", "contact")).lower().replace(" ", ".")
+            if not data.get("email") or "@" not in str(data.get("email")):
+                raw_domain = str(data.get("domain") or "").strip()
+                domain = raw_domain if raw_domain and "." in raw_domain else "company.internal"
+                raw_name = str(data.get("name") or "").strip()
+                import re
+                clean_name = re.sub(r"[^a-zA-Z0-9]+", ".", raw_name).strip(".").lower()
+                if not clean_name:
+                    clean_name = "contact"
                 data["email"] = f"{clean_name}@{domain}"
 
             # Industry fallback

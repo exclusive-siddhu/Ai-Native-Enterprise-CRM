@@ -1,0 +1,55 @@
+- generic [active] [ref=e1]:
+  - img [ref=e3] [cursor=pointer]
+  - main [ref=e5]:
+    - generic [ref=e6]: Systems Operational
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - img [aria-hidden]:
+          - generic:
+            - generic: Approval gate
+            - generic: Awaiting human review
+            - generic: Approve
+            - generic: Reject
+            - generic: Agent activity
+            - generic: Lead scored
+            - generic: Follow-up drafted
+            - generic: Sent for approval
+            - generic: ML
+            - generic: Churn radar
+            - generic: Explainable
+        - generic [ref=e11]:
+          - heading "AI-Native Enterprise CRM" [level=1] [ref=e12]: AI-NativeEnterprise CRM
+          - paragraph [ref=e13]: AI agents that act. You stay in control.
+        - list [ref=e14]:
+          - listitem [ref=e15]: Multi-agent team
+          - listitem [ref=e19]: Explainable ML
+          - listitem [ref=e22]: Human approval
+      - generic [ref=e26]:
+        - generic [ref=e29]:
+          - heading "Create Account" [level=2] [ref=e30]
+          - paragraph [ref=e31]: Join the AI-Native Enterprise CRM workspace
+        - generic [ref=e36]:
+          - generic [ref=e37]:
+            - generic [ref=e38]: Full Name
+            - textbox "Sarah Administrator" [ref=e39]
+          - generic [ref=e40]:
+            - generic [ref=e41]: Corporate Email
+            - textbox "name@crm.internal" [ref=e42]: yuvaraj1237@gmail.com
+          - generic [ref=e43]:
+            - generic [ref=e44]: Role
+            - combobox [ref=e45]:
+              - option "Sales Rep" [selected]
+              - option "Analyst"
+              - option "Sales Manager (invite code)"
+              - option "Admin (invite code)"
+          - generic [ref=e46]:
+            - generic [ref=e47]: Password (min 8 characters)
+            - textbox "••••••••••••" [ref=e48]: "12345678"
+          - generic [ref=e49]:
+            - generic [ref=e50]: Confirm Password
+            - textbox "••••••••••••" [ref=e51]
+          - button "Create Account" [ref=e52] [cursor=pointer]
+        - generic [ref=e56]: Already registered?
+        - link "Already have an account? Sign in" [ref=e57] [cursor=pointer]:
+          - /url: /login
+  - alert [ref=e61]

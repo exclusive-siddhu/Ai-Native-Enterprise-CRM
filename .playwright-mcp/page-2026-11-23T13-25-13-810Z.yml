@@ -1,0 +1,53 @@
+- generic [active] [ref=f17e1]:
+  - img [ref=f17e3] [cursor=pointer]
+  - main [ref=f17e5]:
+    - generic [ref=f17e6]: Systems Operational
+    - generic [ref=f17e9]:
+      - generic [ref=f17e10]:
+        - img [aria-hidden]:
+          - generic: Approval gate
+          - generic: Awaiting human review
+          - generic: Approve
+          - generic: Reject
+          - generic: Agent activity
+          - generic: Lead scored
+          - generic: Follow-up drafted
+          - generic: Sent for approval
+          - generic: ML
+          - generic: Churn radar
+          - generic: Explainable
+        - generic [ref=f17e11]:
+          - heading "AI-Native Enterprise CRM" [level=1] [ref=f17e12]: AI-NativeEnterprise CRM
+          - paragraph [ref=f17e13]: AI agents that act. You stay in control.
+        - list [ref=f17e14]:
+          - listitem [ref=f17e15]: Multi-agent team
+          - listitem [ref=f17e19]: Explainable ML
+          - listitem [ref=f17e22]: Human approval
+      - generic [ref=f17e26]:
+        - generic [ref=f17e29]:
+          - heading "Sign In to Workspace" [level=2] [ref=f17e30]
+          - paragraph [ref=f17e31]: Enter credentials or choose a pre-seeded demo role
+        - generic [ref=f17e36]:
+          - generic [ref=f17e37]:
+            - generic [ref=f17e38]: Corporate Email
+            - textbox "name@crm.internal" [ref=f17e39]: rep@crm.internal
+          - generic [ref=f17e40]:
+            - generic [ref=f17e41]: Password
+            - textbox "••••••••••••" [ref=f17e42]: RepPass123!
+          - button "Authenticate & Enter Workspace" [ref=f17e43] [cursor=pointer]
+        - generic [ref=f17e47]: New here?
+        - link "Create an account" [ref=f17e48] [cursor=pointer]:
+          - /url: /register
+        - generic [ref=f17e49]:
+          - paragraph [ref=f17e50]: "1-Click Pre-Seeded Roles:"
+          - generic [ref=f17e53]:
+            - button [ref=f17e54] [cursor=pointer]:
+              - paragraph [ref=f17e55]: Admin
+              - paragraph [ref=f17e56]: Full System
+            - button [ref=f17e57] [cursor=pointer]:
+              - paragraph [ref=f17e58]: Manager
+              - paragraph [ref=f17e59]: Approvals
+            - button [ref=f17e60] [cursor=pointer]:
+              - paragraph [ref=f17e61]: Sales Rep
+              - paragraph [ref=f17e62]: Pipeline
+  - alert [ref=f17e63]

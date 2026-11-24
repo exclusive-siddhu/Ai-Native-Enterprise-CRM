@@ -31,10 +31,23 @@ body {
   color: var(--crm-ink);
   font-family: var(--font-manrope), system-ui, sans-serif;
   font-variant-numeric: tabular-nums;
-  background: #e9ecf0 url("/bg-chrome-wave.jpg") center 55% / cover no-repeat fixed;
+  background-color: #e9ecf0;
 }
 
-/* Frosted glass surface: sidebar, top bar, cards, panels */
+/* Hardware-accelerated fixed background canvas for silky 60/120fps refresh rate */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: #e9ecf0 url("/bg-chrome-wave.jpg") center 55% / cover no-repeat;
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
+  pointer-events: none;
+  will-change: transform;
+}
+
+/* Frosted glass surface: sidebar, top bar, cards, panels - GPU composited */
 .crm-glass {
   border: 1px solid var(--crm-rim);
   background:
@@ -46,8 +59,10 @@ body {
     0 8px 24px rgb(var(--crm-shadow) / 12%);
   backdrop-filter: blur(16px) saturate(1.3);
   -webkit-backdrop-filter: blur(16px) saturate(1.3);
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
 }
-/* Stronger glass: modals, command palette, dropdowns */
+/* Stronger glass: modals, command palette, dropdowns - GPU composited */
 .crm-glass-strong {
   border: 1px solid var(--crm-rim);
   background: var(--crm-raised);
@@ -56,6 +71,15 @@ body {
     0 24px 70px rgb(var(--crm-shadow) / 28%);
   backdrop-filter: blur(24px) saturate(1.3);
   -webkit-backdrop-filter: blur(24px) saturate(1.3);
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
+}
+
+/* Optimized high-refresh-rate scrolling container */
+main {
+  overscroll-behavior-y: contain;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
 }
 /* Inner tiles inside cards */
 .crm-tile {
@@ -91,3 +115,24 @@ body {
 @media (prefers-reduced-transparency: reduce) {
   .crm-glass, .crm-glass-strong { background: #eceef1; backdrop-filter: none; -webkit-backdrop-filter: none; }
 }
+
+/* the floating cards: Approval gate, Churn radar, Agent activity */
+.brand-art-cards {
+  filter: blur(6px);
+  opacity: 0.55;
+  pointer-events: none;
+  user-select: none;
+  z-index: 0;
+}
+
+/* headline + tagline always on top and readable */
+.brand-headline,
+.brand-tagline {
+  position: relative;
+  z-index: 2;
+}
+
+.brand-headline {
+  text-shadow: 0 2px 24px rgba(255, 255, 255, 0.8);
+}
+

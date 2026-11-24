@@ -1,0 +1,53 @@
+- generic [active] [ref=f18e1]:
+  - alert [ref=f18e63]
+  - generic [ref=f18e65]:
+    - complementary [ref=f18e66]:
+      - generic [ref=f18e67]:
+        - img "AI-Native Enterprise CRM" [ref=f18e68]
+        - generic [ref=f18e69]:
+          - heading "Enterprise CRM" [level=1] [ref=f18e70]
+          - text: Agentic & Grounded
+      - navigation [ref=f18e71]:
+        - link "Dashboard" [ref=f18e72] [cursor=pointer]:
+          - /url: /dashboard
+        - link "Leads" [ref=f18e80] [cursor=pointer]:
+          - /url: /leads
+        - link "Customers" [ref=f18e86] [cursor=pointer]:
+          - /url: /customers
+        - link "Pipeline Kanban" [ref=f18e93] [cursor=pointer]:
+          - /url: /pipeline
+        - link "Interactions" [ref=f18e97] [cursor=pointer]:
+          - /url: /interactions
+        - link "Follow-ups" [ref=f18e102] [cursor=pointer]:
+          - /url: /followups
+        - link "Analytics & ML" [ref=f18e108] [cursor=pointer]:
+          - /url: /analytics
+        - link "Knowledge RAG" [ref=f18e113] [cursor=pointer]:
+          - /url: /knowledge
+        - link "Agent Operations" [ref=f18e118] [cursor=pointer]:
+          - /url: /agents
+        - link "Approval Center 3" [ref=f18e124] [cursor=pointer]:
+          - /url: /approvals
+          - generic [ref=f18e125]: Approval Center
+          - generic [ref=f18e130]: "3"
+      - generic [ref=f18e132]:
+        - generic [ref=f18e133]:
+          - paragraph [ref=f18e134]: Sarah Administrator
+          - paragraph [ref=f18e135]: admin
+        - button "Sign Out" [ref=f18e136] [cursor=pointer]
+    - generic [ref=f18e140]:
+      - banner [ref=f18e141]:
+        - generic [ref=f18e142]:
+          - generic [ref=f18e143]: "CRM Core: Online"
+          - generic [ref=f18e145]: "ADK Multi-Agent & RAG: Ready"
+        - generic [ref=f18e148]:
+          - button "Quick Actions & Search... K" [ref=f18e149] [cursor=pointer]:
+            - generic [ref=f18e153]: Quick Actions & Search...
+            - generic [ref=f18e154]: K
+          - link "AI Assistant" [ref=f18e157] [cursor=pointer]:
+            - /url: /assistant
+          - generic [ref=f18e162]:
+            - text: "Role:"
+            - strong [ref=f18e165]: admin
+      - main [ref=f18e166]:
+        - paragraph [ref=f18e170]: Loading Bento Command Center...

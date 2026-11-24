@@ -1,0 +1,4 @@
+- generic [active] [ref=f5e1]:
+  - img [ref=f5e3] [cursor=pointer]
+  - paragraph [ref=f5e8]: Verifying CRM session...
+  - alert [ref=f5e9]

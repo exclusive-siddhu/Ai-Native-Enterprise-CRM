@@ -1,7 +1,7 @@
 from typing import List, Tuple, Optional
 import numpy as np
 from sqlalchemy.orm import Session
-from sqlalchemy import select
+from sqlalchemy import select, or_
 from app.models.document import Document, DocumentChunk
 from app.models.document import HAS_PGVECTOR
 from app.core.config import settings
@@ -35,7 +35,7 @@ def search_similar_chunks(
                 .join(Document, DocumentChunk.document_id == Document.id)
             )
             if customer_id:
-                stmt = stmt.where(Document.customer_id == customer_id)
+                stmt = stmt.where(or_(Document.customer_id == customer_id, Document.customer_id.is_(None)))
             stmt = stmt.order_by(DocumentChunk.embedding.cosine_distance(query_vector)).limit(top_k)
             
             results = db.execute(stmt).all()
@@ -46,7 +46,7 @@ def search_similar_chunks(
     # In-memory evaluation fallback (for SQLite, testing, or mock mode)
     stmt = select(DocumentChunk, Document).join(Document, DocumentChunk.document_id == Document.id)
     if customer_id:
-        stmt = stmt.where(Document.customer_id == customer_id)
+        stmt = stmt.where(or_(Document.customer_id == customer_id, Document.customer_id.is_(None)))
     
     rows = db.execute(stmt).all()
     scored = []

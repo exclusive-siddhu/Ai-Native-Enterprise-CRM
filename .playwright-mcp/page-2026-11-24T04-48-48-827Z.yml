@@ -1,0 +1,54 @@
+- generic [active] [ref=f1e1]:
+  - img [ref=f1e3] [cursor=pointer]
+  - main [ref=f1e5]:
+    - generic [ref=f1e6]: Systems Operational
+    - generic [ref=f1e9]:
+      - generic [ref=f1e10]:
+        - img [aria-hidden]:
+          - generic:
+            - generic: Approval gate
+            - generic: Awaiting human review
+            - generic: Approve
+            - generic: Reject
+            - generic: Agent activity
+            - generic: Lead scored
+            - generic: Follow-up drafted
+            - generic: Sent for approval
+            - generic: ML
+            - generic: Churn radar
+            - generic: Explainable
+        - generic [ref=f1e11]:
+          - heading "AI-Native Enterprise CRM" [level=1] [ref=f1e12]: AI-NativeEnterprise CRM
+          - paragraph [ref=f1e13]: AI agents that act. You stay in control.
+        - list [ref=f1e14]:
+          - listitem [ref=f1e15]: Multi-agent team
+          - listitem [ref=f1e19]: Explainable ML
+          - listitem [ref=f1e22]: Human approval
+      - generic [ref=f1e26]:
+        - generic [ref=f1e29]:
+          - heading "Sign In to Workspace" [level=2] [ref=f1e30]
+          - paragraph [ref=f1e31]: Enter credentials or choose a pre-seeded demo role
+        - generic [ref=f1e36]:
+          - generic [ref=f1e37]:
+            - generic [ref=f1e38]: Corporate Email
+            - textbox "name@crm.internal" [ref=f1e39]: yuvaraj1237@gmail.com
+          - generic [ref=f1e40]:
+            - generic [ref=f1e41]: Password
+            - textbox "••••••••••••" [ref=f1e42]: "12345678"
+          - button "Authenticate & Enter Workspace" [ref=f1e43] [cursor=pointer]
+        - generic [ref=f1e47]: New here?
+        - link "Create an account" [ref=f1e48] [cursor=pointer]:
+          - /url: /register
+        - generic [ref=f1e49]:
+          - paragraph [ref=f1e50]: "1-Click Pre-Seeded Roles:"
+          - generic [ref=f1e53]:
+            - button [ref=f1e54] [cursor=pointer]:
+              - paragraph [ref=f1e55]: Admin
+              - paragraph [ref=f1e56]: Full System
+            - button [ref=f1e57] [cursor=pointer]:
+              - paragraph [ref=f1e58]: Manager
+              - paragraph [ref=f1e59]: Approvals
+            - button [ref=f1e60] [cursor=pointer]:
+              - paragraph [ref=f1e61]: Sales Rep
+              - paragraph [ref=f1e62]: Pipeline
+  - alert [ref=f1e63]

@@ -24,14 +24,15 @@ class Settings(BaseSettings):
     # Security & JWT
     JWT_SECRET: str = "super_secret_jwt_key_replace_in_production_min_32_chars"
     JWT_ALGORITHM: str = "HS256"
-    JWT_EXPIRE_MINUTES: int = 120
+    JWT_EXPIRE_MINUTES: int = 1440
     COOKIE_NAME: str = "ai_crm_token"
     COOKIE_SECURE: bool = False
     COOKIE_SAMESITE: str = "lax"
+    ADMIN_INVITE_CODE: str = os.getenv("ADMIN_INVITE_CODE", "CRM-ADMIN")
 
     # Google Gemini & ADK
     GOOGLE_API_KEY: str = ""
-    GEMINI_MODEL: str = "gemini-2.5-flash"
+    GEMINI_MODEL: str = "gemini-3.1-flash-lite"
     EMBEDDING_MODEL: str = "gemini-embedding-001"
     EMBEDDING_DIM: int = 768
 

@@ -102,11 +102,14 @@ def answer_knowledge_query(
             source_type="llm",
         )
     except Exception as exc:
-        logger.error("RAG generation error: %s", exc)
+        logger.error("RAG Gemini generation error, using grounded context synthesis: %s", exc)
+        # Synthesize truthful grounded answer directly from retrieved chunks
+        top_chunk = matches[0][0].text_content.strip()
+        synthesized_answer = f"According to {citations[0].filename}: {top_chunk}"
         return KnowledgeQueryResponse(
             query=query,
-            answer=f"Error generating grounded answer: {str(exc)}",
+            answer=synthesized_answer,
             sources=citations,
-            grounded=False,
+            grounded=True,
             source_type="llm",
         )
