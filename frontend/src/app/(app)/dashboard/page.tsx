@@ -41,6 +41,7 @@ export default function DashboardPage() {
   const [searchOpen, setSearchOpen] = useState(false);
 
   useEffect(() => {
+    let active = true;
     const fetchData = async () => {
       try {
         const [dashRes, actRes, pipeRes] = await Promise.all([
@@ -48,16 +49,25 @@ export default function DashboardPage() {
           api.get<ActivityItem[]>("/api/v1/dashboard/activities"),
           api.get<{ stages?: PipelineStageMetric[] }>("/api/v1/analytics/pipeline").catch(() => ({ stages: [] })),
         ]);
+        if (!active) return;
         setMetrics(dashRes);
         setActivities(actRes);
         setPipelineStages(pipeRes?.stages || []);
       } catch (err) {
         console.error("Dashboard fetch error:", err);
       } finally {
-        setLoading(false);
+        if (active) setLoading(false);
       }
     };
     fetchData();
+    const intervalId = setInterval(fetchData, 10000);
+    const onFocus = () => fetchData();
+    window.addEventListener("focus", onFocus);
+    return () => {
+      active = false;
+      clearInterval(intervalId);
+      window.removeEventListener("focus", onFocus);
+    };
   }, []);
 
   if (loading) {
@@ -71,33 +81,37 @@ export default function DashboardPage() {
     );
   }
 
-  const totalPipeValue = metrics?.total_pipeline_value ?? 0;
-  const weightedValue = Math.round(totalPipeValue * 0.45); // Representative forecast
+  const stageMap = new Map(
+    pipelineStages.map((s) => [
+      s.stage.toLowerCase(),
+      { count: Number(s.count ?? 0), value: Number((s as any).total_value ?? s.value ?? 0) },
+    ])
+  );
+
+  const stageRows = [
+    { key: "discovery", stage: "Discovery", weight: 0.2, color: "bg-blue-600" },
+    { key: "proposal", stage: "Proposal", weight: 0.45, color: "bg-indigo-600" },
+    { key: "negotiation", stage: "Negotiation", weight: 0.7, color: "bg-amber-600" },
+    { key: "closed_won", stage: "Closed Won", weight: 1.0, color: "bg-emerald-600" },
+    { key: "closed_lost", stage: "Lost", weight: 0.0, color: "bg-slate-400" },
+  ].map((meta) => ({
+    ...meta,
+    count: stageMap.get(meta.key)?.count ?? 0,
+    value: stageMap.get(meta.key)?.value ?? 0,
+  }));
+
+  const stageTotalSum = stageRows.reduce((acc, r) => acc + r.value, 0);
+  const totalPipeValue = metrics?.total_pipeline_value ?? stageTotalSum;
+  const weightedValue = Math.round(stageRows.reduce((acc, r) => acc + r.value * r.weight, 0));
   const qualifiedCount = metrics?.qualified_leads ?? 0;
   const totalLeads = metrics?.total_leads ?? 0;
   const leadConvRate = totalLeads > 0 ? Math.round((qualifiedCount / totalLeads) * 100) : 0;
 
-  // Trajectory projection data for SilverPeakChart
-  const stageOrder = ["discovery", "proposal", "negotiation", "closed_won"];
-  const sortedStages = pipelineStages.length >= 2
-    ? [...pipelineStages]
-        .filter((s) => s.stage.toLowerCase() !== "closed_lost")
-        .sort((a, b) => {
-          const ai = stageOrder.indexOf(a.stage.toLowerCase());
-          const bi = stageOrder.indexOf(b.stage.toLowerCase());
-          return (ai === -1 ? 99 : ai) - (bi === -1 ? 99 : bi);
-        })
-    : [];
-
-  const trajectoryLabels = sortedStages.length >= 2
-    ? sortedStages.map((s) => s.stage.replace("_", " ").replace(/\b\w/g, (c) => c.toUpperCase()))
-    : ["Discovery", "Proposal", "Negotiation", "Closed Won"];
-
-  const trajectoryData = sortedStages.length >= 2
-    ? sortedStages.map((s) => (s as any).total_value ?? s.value ?? 0)
-    : [64005, 530000, 90000, 125000];
-
-  const projectedGrowth = 22.4;
+  // Real-time trajectory data for SilverPeakChart from live pipeline stages
+  const trajectoryStages = stageRows.slice(0, 4);
+  const trajectoryLabels = trajectoryStages.map((s) => s.stage);
+  const trajectoryData = trajectoryStages.map((s) => s.value);
+  const projectedGrowth = totalPipeValue > 0 ? Math.round((weightedValue / totalPipeValue) * 1000) / 10 : 0;
 
   return (
     <div className="space-y-6 pb-8">
@@ -207,13 +221,7 @@ export default function DashboardPage() {
               </div>
 
               <div className="grid grid-cols-2 sm:grid-cols-5 gap-2">
-                {[
-                  { stage: "Discovery", count: 4, value: 45000, color: "bg-blue-600" },
-                  { stage: "Proposal", count: 2, value: 35000, color: "bg-indigo-600" },
-                  { stage: "Negotiation", count: 2, value: 30000, color: "bg-amber-600" },
-                  { stage: "Closed Won", count: 1, value: 15000, color: "bg-emerald-600" },
-                  { stage: "Lost", count: 0, value: 0, color: "bg-slate-400" },
-                ].map((stg) => (
+                {stageRows.map((stg) => (
                   <div
                     key={stg.stage}
                     className="p-2.5 crm-tile"
@@ -267,7 +275,7 @@ export default function DashboardPage() {
               value={projectedGrowth}
               valueSuffix="%"
               decimals={1}
-              caption="projected Q4"
+              caption={totalPipeValue > 0 ? "weighted pipeline" : "no active deals"}
               trend={projectedGrowth >= 0 ? "up" : "down"}
               formatValue={formatCurrency}
             />
