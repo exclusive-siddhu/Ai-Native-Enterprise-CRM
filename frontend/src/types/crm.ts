@@ -72,15 +72,15 @@ export interface Interaction {
   id: string;
   lead_id?: string | null;
   customer_id?: string | null;
-  user_id?: string | null;
-  channel: InteractionChannel;
-  direction: "inbound" | "outbound" | "internal";
-  subject: string;
-  content: string;
-  summary?: string | null;
+  type: InteractionChannel;
+  raw_notes: string;
+  occurred_at?: string | null;
+  ai_summary?: string | null;
   action_items?: string[] | null;
-  source_type?: SourceType | null;
+  summary_source: SourceType;
+  created_by?: string | null;
   created_at: string;
+  updated_at: string;
 }
 
 export type FollowupStatus = "pending" | "completed" | "cancelled";
@@ -107,6 +107,19 @@ export interface Approval {
   status: ApprovalStatus;
   requested_by_user_id?: string | null;
   requested_by_agent?: string | null;
+  requested_via?: string | null;
+  requested_by_name?: string | null;
+  requested_by_role?: string | null;
+  reviewed_by?: string | null;
+  reviewed_at?: string | null;
+  review_notes?: string | null;
+  decided_by_user_id?: string | null;
+  decided_by_name?: string | null;
+  decided_by_role?: string | null;
+  decided_at?: string | null;
+  decision?: string | null;
+  decision_note?: string | null;
+  summary?: string | null;
   reviewed_by_user_id?: string | null;
   rejection_reason?: string | null;
   error_message?: string | null;

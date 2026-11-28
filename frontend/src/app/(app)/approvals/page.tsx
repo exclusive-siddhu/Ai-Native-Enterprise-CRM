@@ -27,6 +27,7 @@ export default function ApprovalsPage() {
   const [approvals, setApprovals] = useState<Approval[]>([]);
   const [loading, setLoading] = useState(true);
   const [activeTab, setActiveTab] = useState<"pending" | "approved" | "rejected" | "all">("pending");
+  const [ownershipFilter, setOwnershipFilter] = useState<"all" | "needs_my_decision" | "requested_by_me">("all");
 
   // Inspection & Action Modals
   const [selectedApproval, setSelectedApproval] = useState<Approval | null>(null);
@@ -34,6 +35,7 @@ export default function ApprovalsPage() {
   const [rejectOpen, setRejectOpen] = useState(false);
   const [rejectReason, setRejectReason] = useState("");
   const [actionLoading, setActionLoading] = useState(false);
+  const [toast, setToast] = useState<{ type: "error" | "success"; text: string } | null>(null);
 
   const fetchApprovals = async () => {
     try {
@@ -55,16 +57,19 @@ export default function ApprovalsPage() {
 
   const handleApprove = async (approvalId: string) => {
     if (!canApprove) {
-      alert("Permission Denied: Only Sales Managers and Admins can approve actions.");
+      setToast({ type: "error", text: "Permission Denied: Only Sales Managers and Admins can approve actions." });
       return;
     }
 
     try {
       setActionLoading(true);
+      setToast(null);
       await api.post(`/api/v1/approvals/${approvalId}/approve`);
+      window.dispatchEvent(new Event("approvals-updated"));
+      setToast({ type: "success", text: "Request approved and executed." });
       fetchApprovals();
     } catch (err: any) {
-      alert("Approval execution failed: " + err.message);
+      setToast({ type: "error", text: err?.message || "Approval execution failed." });
     } finally {
       setActionLoading(false);
     }
@@ -76,25 +81,43 @@ export default function ApprovalsPage() {
 
     try {
       setActionLoading(true);
+      setToast(null);
+      const note = rejectReason.trim();
       await api.post(`/api/v1/approvals/${selectedApproval.id}/reject`, {
-        reason: rejectReason.trim() || "Rejected by supervisor.",
+        reason: note || undefined,
+        decision_note: note || undefined,
       });
+      window.dispatchEvent(new Event("approvals-updated"));
       setRejectOpen(false);
       setRejectReason("");
       setSelectedApproval(null);
+      setToast({ type: "success", text: "Request rejected." });
       fetchApprovals();
     } catch (err: any) {
-      alert("Rejection failed: " + err.message);
+      setToast({ type: "error", text: err?.message || "Rejection failed." });
     } finally {
       setActionLoading(false);
     }
   };
 
   const filteredApprovals = approvals.filter((appr) => {
-    if (activeTab === "all") return true;
-    if (activeTab === "pending") return appr.status === "pending";
-    if (activeTab === "approved") return appr.status === "approved" || appr.status === "executed";
-    if (activeTab === "rejected") return appr.status === "rejected";
+    const tabMatch =
+      activeTab === "all"
+        ? true
+        : activeTab === "pending"
+        ? appr.status === "pending"
+        : activeTab === "approved"
+        ? appr.status === "approved" || appr.status === "executed"
+        : activeTab === "rejected"
+        ? appr.status === "rejected"
+        : true;
+    if (!tabMatch) return false;
+    if (ownershipFilter === "requested_by_me") {
+      return Boolean(user?.id && appr.requested_by_user_id === user.id);
+    }
+    if (ownershipFilter === "needs_my_decision") {
+      return appr.status === "pending" && (!user?.id || appr.requested_by_user_id !== user.id);
+    }
     return true;
   });
 
@@ -132,6 +155,26 @@ export default function ApprovalsPage() {
         </div>
       </div>
 
+      {/* Toast feedback banner */}
+      {toast && (
+        <div
+          className={`p-3 rounded-2xl crm-tile border text-xs flex items-center justify-between gap-3 ${
+            toast.type === "error"
+              ? "border-red-300 text-red-900 bg-red-50/70"
+              : "border-emerald-300 text-emerald-900 bg-emerald-50/70"
+          }`}
+        >
+          <span>{toast.text}</span>
+          <button
+            type="button"
+            onClick={() => setToast(null)}
+            className="text-[11px] underline hover:no-underline shrink-0"
+          >
+            Dismiss
+          </button>
+        </div>
+      )}
+
       {/* Role notice banner if sales rep */}
       {!canApprove && (
         <div className="p-3 rounded-2xl crm-tile border border-amber-300 flex items-center gap-3 text-xs text-amber-900">
@@ -142,36 +185,65 @@ export default function ApprovalsPage() {
         </div>
       )}
 
-      {/* Tab filters */}
-      <div className="flex items-center gap-2">
-        <Button
-          variant={activeTab === "pending" ? "primary" : "secondary"}
-          size="sm"
-          onClick={() => setActiveTab("pending")}
-        >
-          Pending ({approvals.filter((a) => a.status === "pending").length})
-        </Button>
-        <Button
-          variant={activeTab === "approved" ? "primary" : "secondary"}
-          size="sm"
-          onClick={() => setActiveTab("approved")}
-        >
-          Executed ({approvals.filter((a) => a.status === "approved" || a.status === "executed").length})
-        </Button>
-        <Button
-          variant={activeTab === "rejected" ? "primary" : "secondary"}
-          size="sm"
-          onClick={() => setActiveTab("rejected")}
-        >
-          Rejected ({approvals.filter((a) => a.status === "rejected").length})
-        </Button>
-        <Button
-          variant={activeTab === "all" ? "primary" : "secondary"}
-          size="sm"
-          onClick={() => setActiveTab("all")}
-        >
-          All ({approvals.length})
-        </Button>
+      {/* Tab & Ownership filters */}
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div className="flex items-center gap-2">
+          <Button
+            variant={activeTab === "pending" ? "primary" : "secondary"}
+            size="sm"
+            onClick={() => setActiveTab("pending")}
+          >
+            Pending ({approvals.filter((a) => a.status === "pending").length})
+          </Button>
+          <Button
+            variant={activeTab === "approved" ? "primary" : "secondary"}
+            size="sm"
+            onClick={() => setActiveTab("approved")}
+          >
+            Executed ({approvals.filter((a) => a.status === "approved" || a.status === "executed").length})
+          </Button>
+          <Button
+            variant={activeTab === "rejected" ? "primary" : "secondary"}
+            size="sm"
+            onClick={() => setActiveTab("rejected")}
+          >
+            Rejected ({approvals.filter((a) => a.status === "rejected").length})
+          </Button>
+          <Button
+            variant={activeTab === "all" ? "primary" : "secondary"}
+            size="sm"
+            onClick={() => setActiveTab("all")}
+          >
+            All ({approvals.length})
+          </Button>
+        </div>
+
+        <div className="flex items-center gap-2">
+          <Button
+            variant={ownershipFilter === "all" ? "primary" : "outline"}
+            size="sm"
+            onClick={() => setOwnershipFilter("all")}
+          >
+            All requests
+          </Button>
+          <Button
+            variant={ownershipFilter === "needs_my_decision" ? "primary" : "outline"}
+            size="sm"
+            onClick={() => {
+              setOwnershipFilter("needs_my_decision");
+              setActiveTab("pending");
+            }}
+          >
+            Needs my decision ({approvals.filter((a) => a.status === "pending" && (!user?.id || a.requested_by_user_id !== user.id)).length})
+          </Button>
+          <Button
+            variant={ownershipFilter === "requested_by_me" ? "primary" : "outline"}
+            size="sm"
+            onClick={() => setOwnershipFilter("requested_by_me")}
+          >
+            Requested by me ({approvals.filter((a) => Boolean(user?.id && a.requested_by_user_id === user.id)).length})
+          </Button>
+        </div>
       </div>
 
       <Card>
@@ -189,79 +261,121 @@ export default function ApprovalsPage() {
               <TableHeader>
                 <TableRow>
                   <TableHead>Proposed Action</TableHead>
-                  <TableHead>Agent / Creator</TableHead>
+                  <TableHead>Requested by</TableHead>
                   <TableHead>Status</TableHead>
                   <TableHead>Created</TableHead>
-                  <TableHead>Payload Preview</TableHead>
+                  <TableHead>Summary</TableHead>
                   <TableHead className="text-right">Decision</TableHead>
                 </TableRow>
               </TableHeader>
               <TableBody>
-                {filteredApprovals.map((appr) => (
-                  <TableRow key={appr.id}>
-                    <TableCell>
-                      <span className="font-mono text-xs font-semibold text-[#16181c] capitalize">
-                        {appr.action_type.replace(/_/g, " ")}
-                      </span>
-                    </TableCell>
-                    <TableCell>
-                      <div className="flex items-center gap-1.5 text-xs text-[#16181c]">
-                        <Bot className="w-3.5 h-3.5 text-blue-600" />
-                        <span>{appr.requested_by_agent || "crm_coordinator"}</span>
-                      </div>
-                    </TableCell>
-                    <TableCell>{getStatusBadge(appr.status)}</TableCell>
-                    <TableCell className="text-xs text-[#717885]">
-                      {formatDateTime(appr.created_at)}
-                    </TableCell>
-                    <TableCell>
-                      <Button
-                        variant="ghost"
-                        size="sm"
-                        onClick={() => {
-                          setSelectedApproval(appr);
-                          setPayloadOpen(true);
-                        }}
-                        className="text-xs text-[#4a4f58] gap-1"
-                      >
-                        <Code className="w-3.5 h-3.5" /> Inspect Payload
-                      </Button>
-                    </TableCell>
-                    <TableCell className="text-right space-x-2">
-                      {appr.status === "pending" ? (
-                        <>
+                {filteredApprovals.map((appr) => {
+                  const isOwnRequest = Boolean(appr.requested_by_user_id && user?.id && appr.requested_by_user_id === user.id);
+                  const approveDisabled = !canApprove || actionLoading || isOwnRequest;
+                  const rejectDisabled = !canApprove || actionLoading;
+                  const decidedTime = appr.decided_at || appr.reviewed_at || appr.executed_at;
+                  const decidedNote = appr.decision_note || appr.review_notes || appr.rejection_reason;
+                  const sourceLabel =
+                    appr.requested_via === "Manual" || appr.requested_by_agent === "user"
+                      ? "manual"
+                      : `via ${appr.requested_by_agent || "crm_coordinator"}`;
+
+                  return (
+                    <TableRow key={appr.id}>
+                      <TableCell>
+                        <span className="font-mono text-xs font-semibold text-[#16181c] capitalize">
+                          {appr.action_type.replace(/_/g, " ")}
+                        </span>
+                      </TableCell>
+                      <TableCell>
+                        <div className="text-xs text-[#16181c] space-y-0.5">
+                          <div className="flex items-center gap-1.5 flex-wrap">
+                            <span className="font-medium">
+                              {appr.requested_by_name || "Unknown (before tracking)"}
+                            </span>
+                            {appr.requested_by_role && (
+                              <Badge variant="secondary" className="text-[10px] px-1.5 py-0">
+                                {appr.requested_by_role}
+                              </Badge>
+                            )}
+                          </div>
+                          <div className="text-[11px] text-[#717885]">{sourceLabel}</div>
+                        </div>
+                      </TableCell>
+                      <TableCell>{getStatusBadge(appr.status)}</TableCell>
+                      <TableCell className="text-xs text-[#717885]">
+                        {formatDateTime(appr.created_at)}
+                      </TableCell>
+                      <TableCell>
+                        <div className="space-y-1 max-w-xs">
+                          <p className="text-xs text-[#16181c]">
+                            {appr.summary || `${appr.action_type.replace(/_/g, " ")} (see payload)`}
+                          </p>
                           <Button
-                            variant="primary"
+                            variant="ghost"
                             size="sm"
-                            disabled={!canApprove || actionLoading}
-                            onClick={() => handleApprove(appr.id)}
-                            className="text-xs gap-1 bg-emerald-600 hover:bg-emerald-700"
-                          >
-                            <CheckCircle className="w-3.5 h-3.5" /> Approve
-                          </Button>
-                          <Button
-                            variant="outline"
-                            size="sm"
-                            disabled={!canApprove || actionLoading}
                             onClick={() => {
                               setSelectedApproval(appr);
-                              setRejectOpen(true);
+                              setPayloadOpen(true);
                             }}
-                            className="text-xs gap-1 text-[#b4412e] border-[#b4412e]/30 hover:bg-[#b4412e]/10"
+                            className="text-[11px] text-[#4a4f58] gap-1 px-1.5 h-6"
                           >
-                            <XCircle className="w-3.5 h-3.5" /> Reject
+                            <Code className="w-3 h-3" /> Inspect Payload
                           </Button>
-                        </>
-                      ) : (
-                        <span className="text-xs text-[#717885] italic font-mono">
-                          {appr.status === "rejected"
-                            ? `Reason: ${appr.rejection_reason || "Declined"}`
-                            : `Executed at ${formatDateTime(appr.executed_at)}`}
-                        </span>
-                      )}
-                    </TableCell>
-                  </TableRow>
-                ))}
+                        </div>
+                      </TableCell>
+                      <TableCell className="text-right space-y-1">
+                        {appr.status === "pending" ? (
+                          <div className="flex flex-col items-end gap-1">
+                            <div className="flex items-center gap-2 flex-wrap justify-end">
+                              <Button
+                                variant="primary"
+                                size="sm"
+                                disabled={approveDisabled}
+                                title={isOwnRequest ? "You can't approve your own request" : undefined}
+                                onClick={() => handleApprove(appr.id)}
+                                className="text-xs gap-1 bg-emerald-600 hover:bg-emerald-700 disabled:opacity-50"
+                              >
+                                <CheckCircle className="w-3.5 h-3.5" /> Approve
+                              </Button>
+                              <Button
+                                variant="outline"
+                                size="sm"
+                                disabled={rejectDisabled}
+                                onClick={() => {
+                                  setSelectedApproval(appr);
+                                  setRejectOpen(true);
+                                }}
+                                className="text-xs gap-1 text-[#b4412e] border-[#b4412e]/30 hover:bg-[#b4412e]/10 disabled:opacity-50"
+                              >
+                                <XCircle className="w-3.5 h-3.5" /> {isOwnRequest ? "Withdraw" : "Reject"}
+                              </Button>
+                            </div>
+                            {isOwnRequest ? (
+                              <Badge variant="warning" className="text-[10px]">
+                                Your request, needs another approver
+                              </Badge>
+                            ) : (
+                              <span className="text-[11px] text-[#717885]">Awaiting review</span>
+                            )}
+                          </div>
+                        ) : (
+                          <div className="text-xs text-[#16181c] space-y-0.5 text-right">
+                            <div>
+                              {appr.status === "rejected" ? "Rejected by " : "Approved by "}
+                              {appr.decided_by_name || "Unknown"}
+                              {appr.decided_by_role ? ` (${appr.decided_by_role})` : ""}
+                              {decidedTime ? ` on ${formatDateTime(decidedTime)}` : ""}
+                            </div>
+                            {decidedNote && (
+                              <div className="text-[11px] text-[#717885]">Note: {decidedNote}</div>
+                            )}
+                          </div>
+                        )}
+                      </TableCell>
+                    </TableRow>
+                  );
+                })}
               </TableBody>
             </Table>
           )}
@@ -297,14 +411,13 @@ export default function ApprovalsPage() {
       >
         <form onSubmit={handleReject} className="space-y-4">
           <div className="space-y-1">
-            <label className="block text-xs font-medium text-[#16181c]">Rejection Reason</label>
+            <label className="block text-xs font-medium text-[#16181c]">Rejection Reason (optional)</label>
             <textarea
-              required
               rows={3}
               value={rejectReason}
               onChange={(e) => setRejectReason(e.target.value)}
               className="w-full text-xs p-2 rounded-xl crm-input"
-              placeholder="e.g. Client requested no further outreach until Q2..."
+              placeholder="Optional reason, e.g. Client requested no further outreach until Q2..."
             />
           </div>
           <div className="flex justify-end gap-2 pt-2 border-t border-[var(--crm-line)]">

@@ -14,6 +14,7 @@ from app.core.config import settings
 
 # Force mock mode and testing settings
 settings.MOCK_LLM = True
+settings.ALLOW_FAKE_EMBEDDINGS = True
 settings.ENVIRONMENT = "test"
 
 # Use in-memory SQLite with StaticPool so all connections share the same memory DB without file locking

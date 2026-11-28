@@ -64,7 +64,7 @@ export function Dialog({
       {/* Modal Dialog */}
       <div
         className={cn(
-          "relative z-50 w-full rounded-3xl crm-glass-strong p-6 shadow-2xl transition-all border border-white/60",
+          "relative z-50 w-full rounded-3xl crm-glass-strong p-6 shadow-2xl transition-[transform,opacity,background-color,box-shadow] duration-150 border border-white/60",
           widthStyles[maxWidth]
         )}
       >

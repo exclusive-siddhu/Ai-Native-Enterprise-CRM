@@ -4,13 +4,15 @@ from fastapi import APIRouter, Depends, HTTPException, UploadFile, File, Form, s
 from sqlalchemy.orm import Session
 from app.db.session import get_db
 from app.core.deps import get_current_user
+from app.core.rate_limit import rate_limit_ai
 from app.core.config import settings
 from app.repositories.document_repo import document_repo, document_chunk_repo
 from app.models.document import Document, DocumentChunk, DocumentStatus
 from app.models.user import User
 from app.schemas.document import DocumentResponse, KnowledgeQueryRequest, KnowledgeQueryResponse
-from app.rag.loaders import load_document_text
-from app.rag.chunker import split_text_into_chunks
+from app.schemas.common import MessageResponse
+from app.rag.loaders import load_document_pages
+from app.rag.chunker import split_pages_into_chunks
 from app.rag.embeddings import generate_embedding
 from app.rag.qa import answer_knowledge_query
 from app.core.logging import logger
@@ -64,9 +66,9 @@ async def upload_document(
     )
 
     try:
-        # Extract text & chunk
-        text = load_document_text(dest_path, filename)
-        chunks = split_text_into_chunks(text)
+        # Extract text per page & chunk (~650 chars, 100 overlap)
+        pages = load_document_pages(dest_path, filename)
+        chunks = split_pages_into_chunks(pages)
 
         for chunk_data in chunks:
             emb = generate_embedding(chunk_data["text"])
@@ -77,6 +79,7 @@ async def upload_document(
                     "chunk_index": chunk_data["chunk_index"],
                     "text_content": chunk_data["text"],
                     "embedding": emb,
+                    "metadata_info": chunk_data.get("metadata_info"),
                 },
             )
 
@@ -102,12 +105,13 @@ def list_documents(
     db: Session = Depends(get_db),
     current_user: User = Depends(get_current_user),
 ):
-    """List uploaded customer and business documents."""
+    """List documents uploaded by the currently logged-in user."""
     if customer_id:
         docs = document_repo.get_by_customer(db, customer_id)
     else:
         docs = document_repo.get_multi(db)
-    
+    docs = [d for d in docs if d.uploaded_by == current_user.id]
+
     res = []
     for d in docs:
         r = DocumentResponse.model_validate(d)
@@ -120,15 +124,39 @@ def list_documents(
 def query_knowledge_base(
     query_req: KnowledgeQueryRequest,
     db: Session = Depends(get_db),
-    current_user: User = Depends(get_current_user),
+    current_user: User = Depends(rate_limit_ai),
 ):
     """
-    Execute grounded RAG search with citations and anti-hallucination defense.
-    Returns source references or 'Information not found in available documents'.
+    Execute grounded RAG search scoped to the current user's uploaded documents.
     """
     return answer_knowledge_query(
         db=db,
         query=query_req.query,
         customer_id=query_req.customer_id,
+        uploaded_by=current_user.id,
         top_k=query_req.top_k,
     )
+
+
+@router.delete("/documents/{doc_id}", response_model=MessageResponse)
+def delete_document(
+    doc_id: str,
+    db: Session = Depends(get_db),
+    current_user: User = Depends(get_current_user),
+):
+    """Delete an indexed RAG document and its associated vector chunks."""
+    doc = document_repo.get(db, doc_id)
+    if not doc:
+        raise HTTPException(status_code=404, detail="Document not found")
+
+    if doc.uploaded_by != current_user.id:
+        raise HTTPException(status_code=403, detail="Forbidden: not permitted to delete another user's document")
+
+    if doc.file_path and os.path.exists(doc.file_path):
+        try:
+            os.remove(doc.file_path)
+        except OSError as exc:
+            logger.warning("Could not remove file from disk (%s): %s", doc.filename, exc)
+
+    document_repo.remove(db, doc_id)
+    return MessageResponse(message="Document deleted successfully")

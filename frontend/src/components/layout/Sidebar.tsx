@@ -16,6 +16,8 @@ import {
   BookOpen,
   Cpu,
   ShieldCheck,
+  Shield,
+  KeyRound,
   LogOut,
   ChevronLeft,
 } from "lucide-react";
@@ -40,8 +42,13 @@ export function Sidebar() {
     };
 
     fetchPendingCount();
+    const onUpdated = () => fetchPendingCount();
+    window.addEventListener("approvals-updated", onUpdated);
     const interval = setInterval(fetchPendingCount, 15000); // Check every 15s
-    return () => clearInterval(interval);
+    return () => {
+      clearInterval(interval);
+      window.removeEventListener("approvals-updated", onUpdated);
+    };
   }, []);
 
   const userRole = (user?.role || "sales_rep").toLowerCase();
@@ -128,10 +135,38 @@ export function Sidebar() {
         <LiquidNavWater />
       </nav>
 
-      {/* User profile in footer */}
+      {/* User profile & security in footer */}
       {user && (
-        <div className="p-3 border-t border-black/10 bg-white/30">
-          <div className="flex items-center justify-between">
+        <div className="p-3 border-t border-black/10 bg-white/30 space-y-2">
+          {/* App & Security Full Page Link */}
+          <Link
+            href="/security"
+            title={collapsed ? "App & Security" : undefined}
+            aria-current={pathname === "/security" ? "page" : undefined}
+            className={cn(
+              "sb-item relative z-10 w-full flex items-center rounded-2xl text-xs font-medium transition-[transform,opacity,background-color,box-shadow] duration-150 group",
+              pathname === "/security"
+                ? "bg-white/80 text-[#16181c] font-semibold shadow-sm border border-black/10"
+                : "text-slate-700 hover:text-[#16181c] bg-white/40 hover:bg-white/70 border border-black/5 hover:border-black/10",
+              collapsed ? "justify-center p-2" : "justify-between px-3 py-2"
+            )}
+          >
+            <div className="flex items-center">
+              <Shield
+                className={cn(
+                  "w-4 h-4 shrink-0 transition-colors",
+                  pathname === "/security" ? "text-blue-600" : "text-slate-600 group-hover:text-blue-600"
+                )}
+              />
+              <span className="sb-label font-medium">App & Security</span>
+            </div>
+            {!collapsed && (
+              <KeyRound className="w-3.5 h-3.5 text-slate-400 group-hover:text-slate-600 shrink-0" />
+            )}
+          </Link>
+
+          {/* User profile row with logout button */}
+          <div className={cn("flex items-center pt-0.5", collapsed ? "justify-center" : "justify-between")}>
             <div className="sb-label overflow-hidden mr-2">
               <p className="text-xs font-medium text-[#16181c] truncate">{user.full_name}</p>
               <p className="text-[10px] text-slate-500 truncate capitalize">{user.role.replace("_", " ")}</p>

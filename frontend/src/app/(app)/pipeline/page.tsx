@@ -2,6 +2,7 @@
 
 import React, { useEffect, useState } from "react";
 import { api } from "@/lib/api";
+import { useAuth } from "@/lib/auth";
 import { Opportunity, OpportunityStage } from "@/types/crm";
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -26,6 +27,8 @@ import {
   Zap,
   Building,
   GripVertical,
+  Trash2,
+  X,
 } from "lucide-react";
 
 interface StageConfig {
@@ -75,9 +78,22 @@ const STAGES: StageConfig[] = [
 ];
 
 export default function PipelinePage() {
+  const { user } = useAuth();
+  const userRole = (user?.role || "").toLowerCase();
+  const canDelete = ["admin", "manager", "sales_manager"].includes(userRole);
+
   const [opportunities, setOpportunities] = useState<Opportunity[]>([]);
   const [loading, setLoading] = useState(true);
   const [draggedOppId, setDraggedOppId] = useState<string | null>(null);
+  const [deletingId, setDeletingId] = useState<string | null>(null);
+  const [confirmDeleteOpp, setConfirmDeleteOpp] = useState<Opportunity | null>(null);
+  const [toast, setToast] = useState<{ type: "success" | "error"; message: string } | null>(null);
+
+  useEffect(() => {
+    if (!toast) return;
+    const timer = setTimeout(() => setToast(null), 3500);
+    return () => clearTimeout(timer);
+  }, [toast]);
 
   // Quick Inline Add Deal per stage
   const [activeInlineStage, setActiveInlineStage] = useState<string | null>(null);
@@ -100,7 +116,7 @@ export default function PipelinePage() {
       setLoading(true);
       const data = await api.get<Opportunity[]>("/api/v1/opportunities");
       // Normalize stages if any are labeled 'new' or 'qualified' to map into discovery
-      const normalized = data.map((o) => {
+      const normalized = data.map((o: Opportunity) => {
         let s = (o.stage as string).toLowerCase();
         if (s === "new" || s === "qualified") s = "discovery";
         return { ...o, stage: s as OpportunityStage };
@@ -155,7 +171,10 @@ export default function PipelinePage() {
       });
       fetchOpportunities();
     } catch (err) {
-      alert("Failed to create deal: " + err);
+      setToast({
+        type: "error",
+        message: "Failed to create deal: " + (err instanceof Error ? err.message : String(err)),
+      });
     } finally {
       setCreating(false);
     }
@@ -175,7 +194,31 @@ export default function PipelinePage() {
       setActiveInlineStage(null);
       fetchOpportunities();
     } catch (err) {
-      alert("Failed to add deal: " + err);
+      setToast({
+        type: "error",
+        message: "Failed to add deal: " + (err instanceof Error ? err.message : String(err)),
+      });
+    }
+  };
+
+  const handleDelete = async () => {
+    if (!canDelete || !confirmDeleteOpp) return;
+    const target = confirmDeleteOpp;
+    try {
+      setDeletingId(target.id);
+      await api.delete(`/api/v1/opportunities/${target.id}`);
+      setOpportunities((prev) => prev.filter((o) => o.id !== target.id));
+      setConfirmDeleteOpp(null);
+      setToast({ type: "success", message: `Removed "${target.title}" from pipeline.` });
+    } catch (err) {
+      console.error("Failed to delete opportunity:", err);
+      setToast({
+        type: "error",
+        message: "Failed to remove deal: " + (err instanceof Error ? err.message : String(err)),
+      });
+      fetchOpportunities();
+    } finally {
+      setDeletingId(null);
     }
   };
 
@@ -325,7 +368,7 @@ export default function PipelinePage() {
                           e.dataTransfer.setData("text/plain", opp.id);
                           setDraggedOppId(opp.id);
                         }}
-                        className={`group relative rounded-2xl crm-tile p-3.5 shadow-sm hover:shadow-md cursor-grab active:cursor-grabbing transition-all ${
+                        className={`group relative rounded-2xl crm-tile p-3.5 shadow-sm hover:shadow-md cursor-grab active:cursor-grabbing transition-[transform,opacity,background-color,box-shadow] duration-150 ${
                           isStagnant
                             ? "border-amber-400 bg-amber-500/10"
                             : ""
@@ -382,10 +425,11 @@ export default function PipelinePage() {
                           )}
                         </div>
 
-                        {/* Quick Action Controls (Left / Right Arrow) */}
-                        <div className="opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-between mt-2 pt-2 border-t border-[var(--crm-line)] text-[10px]">
+                        {/* Quick Action Controls (Left / Right Arrow & Role-gated Remove) */}
+                        <div className="opacity-0 group-hover:opacity-100 transition-opacity flex flex-wrap items-center justify-between gap-1 mt-2 pt-2 border-t border-[var(--crm-line)] text-[10px]">
                           {stgIdx > 0 ? (
                             <button
+                              type="button"
                               onClick={() => handleStageChange(opp.id, STAGES[stgIdx - 1].key)}
                               className="px-2 py-0.5 rounded-full bg-black/5 hover:bg-black/10 text-[#4a4f58] flex items-center gap-1"
                               title={`Move back to ${STAGES[stgIdx - 1].label}`}
@@ -394,15 +438,34 @@ export default function PipelinePage() {
                             </button>
                           ) : <div />}
 
-                          {stgIdx < STAGES.length - 1 && (
-                            <button
-                              onClick={() => handleStageChange(opp.id, STAGES[stgIdx + 1].key)}
-                              className="px-2 py-0.5 rounded-full bg-blue-50 hover:bg-blue-100 text-blue-700 border border-blue-200 font-medium flex items-center gap-1"
-                              title={`Advance to ${STAGES[stgIdx + 1].label}`}
-                            >
-                              Advance <ArrowRight className="w-2.5 h-2.5" />
-                            </button>
-                          )}
+                          <div className="flex items-center gap-1">
+                            {canDelete && (
+                              <button
+                                type="button"
+                                disabled={deletingId === opp.id}
+                                onClick={(e) => {
+                                  e.stopPropagation();
+                                  setConfirmDeleteOpp(opp);
+                                }}
+                                className="px-2 py-0.5 rounded-full bg-red-50 hover:bg-red-100 text-red-700 border border-red-200 font-medium flex items-center gap-1 disabled:opacity-50"
+                                title="Remove deal"
+                              >
+                                <Trash2 className="w-2.5 h-2.5" />
+                                {deletingId === opp.id ? "..." : "Remove"}
+                              </button>
+                            )}
+
+                            {stgIdx < STAGES.length - 1 && (
+                              <button
+                                type="button"
+                                onClick={() => handleStageChange(opp.id, STAGES[stgIdx + 1].key)}
+                                className="px-2 py-0.5 rounded-full bg-blue-50 hover:bg-blue-100 text-blue-700 border border-blue-200 font-medium flex items-center gap-1"
+                                title={`Advance to ${STAGES[stgIdx + 1].label}`}
+                              >
+                                Advance <ArrowRight className="w-2.5 h-2.5" />
+                              </button>
+                            )}
+                          </div>
                         </div>
                       </div>
                     );
@@ -555,6 +618,92 @@ export default function PipelinePage() {
           </div>
         </form>
       </Dialog>
+
+      {/* Themed Confirm Removal Popup Card */}
+      <Dialog
+        open={Boolean(confirmDeleteOpp)}
+        onClose={() => {
+          if (!deletingId) setConfirmDeleteOpp(null);
+        }}
+        title="Remove Deal"
+        description="This action cannot be undone."
+        maxWidth="sm"
+      >
+        {confirmDeleteOpp && (
+          <div className="space-y-4">
+            <div className="rounded-2xl crm-tile p-3.5 border border-red-200/70 bg-red-50/40">
+              <div className="flex items-start gap-2.5">
+                <div className="p-2 rounded-xl bg-red-100 text-red-700 shrink-0">
+                  <AlertTriangle className="w-4 h-4" />
+                </div>
+                <div className="min-w-0">
+                  <p className="text-xs font-semibold text-[#16181c] truncate">
+                    {confirmDeleteOpp.title}
+                  </p>
+                  <p className="text-[11px] text-[#4a4f58] mt-0.5">
+                    Value: <strong className="text-[#16181c]">{formatCurrency(confirmDeleteOpp.value || 0)}</strong>
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <p className="text-xs text-[#4a4f58] leading-relaxed">
+              Are you sure you want to remove this deal from the sales pipeline?
+            </p>
+
+            <div className="flex justify-end gap-2 pt-3 border-t border-[var(--crm-line)]">
+              <Button
+                type="button"
+                variant="outline"
+                disabled={Boolean(deletingId)}
+                onClick={() => setConfirmDeleteOpp(null)}
+              >
+                Cancel
+              </Button>
+              <Button
+                type="button"
+                variant="danger"
+                isLoading={deletingId === confirmDeleteOpp.id}
+                onClick={handleDelete}
+              >
+                <Trash2 className="w-3.5 h-3.5" />
+                {deletingId === confirmDeleteOpp.id ? "Removing..." : "Remove Deal"}
+              </Button>
+            </div>
+          </div>
+        )}
+      </Dialog>
+
+      {/* Themed Floating Notification Card */}
+      {toast && (
+        <div
+          role="status"
+          className="fixed bottom-5 right-5 z-50 max-w-sm rounded-2xl crm-glass-strong border border-white/75 px-4 py-3 shadow-2xl flex items-center gap-3 animate-in fade-in slide-in-from-bottom-2 duration-200"
+        >
+          <div
+            className={`p-1.5 rounded-full shrink-0 ${
+              toast.type === "success"
+                ? "bg-emerald-100 text-emerald-700"
+                : "bg-red-100 text-red-700"
+            }`}
+          >
+            {toast.type === "success" ? (
+              <CheckCircle2 className="w-4 h-4" />
+            ) : (
+              <AlertTriangle className="w-4 h-4" />
+            )}
+          </div>
+          <p className="text-xs font-medium text-[#16181c] flex-1">{toast.message}</p>
+          <button
+            type="button"
+            onClick={() => setToast(null)}
+            className="rounded-full p-1 text-[#717885] hover:bg-black/5 hover:text-[#16181c]"
+            aria-label="Dismiss notification"
+          >
+            <X className="w-3.5 h-3.5" />
+          </button>
+        </div>
+      )}
     </div>
   );
 }

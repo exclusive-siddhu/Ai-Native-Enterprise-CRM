@@ -7,6 +7,7 @@ import { Card, CardHeader, CardTitle, CardDescription, CardContent } from "@/com
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
+import { Dialog } from "@/components/ui/dialog";
 import { Table, TableHeader, TableBody, TableRow, TableHead, TableCell } from "@/components/ui/table";
 import { SourceBadge } from "@/components/layout/SourceBadge";
 import { formatDate } from "@/lib/utils";
@@ -20,6 +21,10 @@ import {
   ExternalLink,
   RefreshCw,
   AlertCircle,
+  Trash2,
+  AlertTriangle,
+  CheckCircle2,
+  X,
 } from "lucide-react";
 
 export default function KnowledgePage() {
@@ -32,6 +37,17 @@ export default function KnowledgePage() {
   const [query, setQuery] = useState("");
   const [querying, setQuerying] = useState(false);
   const [qaResult, setQaResult] = useState<KnowledgeQueryResponse | null>(null);
+
+  // Delete confirmation & notification state
+  const [confirmDeleteDoc, setConfirmDeleteDoc] = useState<DocumentItem | null>(null);
+  const [deleting, setDeleting] = useState(false);
+  const [toast, setToast] = useState<{ type: "success" | "error"; message: string } | null>(null);
+
+  useEffect(() => {
+    if (!toast) return;
+    const timer = setTimeout(() => setToast(null), 3500);
+    return () => clearTimeout(timer);
+  }, [toast]);
 
   const fetchDocuments = async () => {
     try {
@@ -93,6 +109,25 @@ export default function KnowledgePage() {
     }
   };
 
+  const handleConfirmDelete = async () => {
+    if (!confirmDeleteDoc) return;
+    const target = confirmDeleteDoc;
+    try {
+      setDeleting(true);
+      await api.delete(`/api/v1/knowledge/documents/${target.id}`);
+      setDocuments((prev) => prev.filter((d) => d.id !== target.id));
+      setConfirmDeleteDoc(null);
+      setToast({ type: "success", message: `Removed "${target.filename}" from Knowledge Base.` });
+    } catch (err: any) {
+      setToast({
+        type: "error",
+        message: "Failed to delete document: " + (err?.message || "Unknown error"),
+      });
+    } finally {
+      setDeleting(false);
+    }
+  };
+
   return (
     <div className="space-y-6">
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
@@ -128,13 +163,13 @@ export default function KnowledgePage() {
         <CardContent>
           <form onSubmit={handleQuery} className="flex gap-2">
             <div className="relative flex-1">
-              <Search className="w-4 h-4 absolute left-3 top-3 text-[#717885]" />
+              <Search className="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none text-[#717885]" />
               <input
                 type="text"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="e.g. What is the standard uptime guarantee and severity-1 SLA in enterprise contracts?"
-                className="w-full pl-9 pr-4 py-2 text-sm rounded-xl crm-input shadow-xs"
+                className="w-full pl-10 pr-4 py-2 text-sm rounded-xl crm-input shadow-xs"
               />
             </div>
             <Button type="submit" variant="primary" isLoading={querying} className="px-5">
@@ -276,6 +311,7 @@ export default function KnowledgePage() {
                       <TableHead>Size</TableHead>
                       <TableHead>Status</TableHead>
                       <TableHead>Uploaded</TableHead>
+                      <TableHead className="text-right">Action</TableHead>
                     </TableRow>
                   </TableHeader>
                   <TableBody>
@@ -309,6 +345,17 @@ export default function KnowledgePage() {
                         <TableCell className="text-xs text-[#717885]">
                           {formatDate(doc.created_at)}
                         </TableCell>
+                        <TableCell className="text-right">
+                          <button
+                            type="button"
+                            onClick={() => setConfirmDeleteDoc(doc)}
+                            className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-medium bg-red-50 hover:bg-red-100 text-red-700 border border-red-200 transition-colors"
+                            title={`Remove ${doc.filename}`}
+                          >
+                            <Trash2 className="w-3.5 h-3.5" />
+                            Remove
+                          </button>
+                        </TableCell>
                       </TableRow>
                     ))}
                   </TableBody>
@@ -318,6 +365,91 @@ export default function KnowledgePage() {
           </Card>
         </div>
       </div>
+      {/* Confirm Delete Document Popup Card */}
+      <Dialog
+        open={Boolean(confirmDeleteDoc)}
+        onClose={() => {
+          if (!deleting) setConfirmDeleteDoc(null);
+        }}
+        title="Remove Document"
+        description="This will remove the document and its indexed vector chunks."
+        maxWidth="sm"
+      >
+        {confirmDeleteDoc && (
+          <div className="space-y-4">
+            <div className="rounded-2xl crm-tile p-3.5 border border-red-200/70 bg-red-50/40">
+              <div className="flex items-start gap-2.5">
+                <div className="p-2 rounded-xl bg-red-100 text-red-700 shrink-0">
+                  <AlertTriangle className="w-4 h-4" />
+                </div>
+                <div className="min-w-0">
+                  <p className="text-xs font-semibold text-[#16181c] truncate">
+                    {confirmDeleteDoc.filename}
+                  </p>
+                  <p className="text-[11px] text-[#4a4f58] mt-0.5">
+                    Size: <strong className="text-[#16181c]">{(confirmDeleteDoc.file_size_bytes / 1024).toFixed(1)} KB</strong> · Status: {confirmDeleteDoc.status}
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <p className="text-xs text-[#4a4f58] leading-relaxed">
+              Are you sure you want to permanently delete this document from the Knowledge Base?
+            </p>
+
+            <div className="flex justify-end gap-2 pt-3 border-t border-[var(--crm-line)]">
+              <Button
+                type="button"
+                variant="outline"
+                disabled={deleting}
+                onClick={() => setConfirmDeleteDoc(null)}
+              >
+                Cancel
+              </Button>
+              <Button
+                type="button"
+                variant="danger"
+                isLoading={deleting}
+                onClick={handleConfirmDelete}
+              >
+                <Trash2 className="w-3.5 h-3.5" />
+                {deleting ? "Removing..." : "Confirm Delete"}
+              </Button>
+            </div>
+          </div>
+        )}
+      </Dialog>
+
+      {/* Themed Floating Notification Card */}
+      {toast && (
+        <div
+          role="status"
+          className="fixed bottom-5 right-5 z-50 max-w-sm rounded-2xl crm-glass-strong border border-white/75 px-4 py-3 shadow-2xl flex items-center gap-3"
+        >
+          <div
+            className={`p-1.5 rounded-full shrink-0 ${
+              toast.type === "success"
+                ? "bg-emerald-100 text-emerald-700"
+                : "bg-red-100 text-red-700"
+            }`}
+          >
+            {toast.type === "success" ? (
+              <CheckCircle2 className="w-4 h-4" />
+            ) : (
+              <AlertTriangle className="w-4 h-4" />
+            )}
+          </div>
+          <p className="text-xs font-medium text-[#16181c] flex-1">{toast.message}</p>
+          <button
+            type="button"
+            onClick={() => setToast(null)}
+            className="rounded-full p-1 text-[#717885] hover:bg-black/5 hover:text-[#16181c]"
+            aria-label="Dismiss notification"
+          >
+            <X className="w-3.5 h-3.5" />
+          </button>
+        </div>
+      )}
     </div>
   );
 }

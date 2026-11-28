@@ -317,7 +317,7 @@ export default function AnalyticsPage() {
                           <div className="h-2 w-full bg-black/5 rounded-full overflow-hidden flex">
                             <div
                               style={{ width: `${Math.max(pctImpact, 8)}%` }}
-                              className={`h-full rounded-full transition-all ${
+                              className={`h-full rounded-full transition-[transform,opacity,background-color,box-shadow] duration-150 ${
                                 isRisk ? "bg-[#b4412e] ml-auto" : "bg-emerald-600 mr-auto"
                               }`}
                             />

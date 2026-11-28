@@ -103,9 +103,12 @@ export function CommandPalette({ isOpen, onClose }: CommandPaletteProps) {
     .slice(0, 4);
 
   return (
-    <div className="fixed inset-0 z-50 flex items-start justify-center pt-20 bg-slate-900/30 backdrop-blur-md p-4 animate-in fade-in duration-150">
+    <div
+      onClick={onClose}
+      className="fixed inset-0 z-50 flex items-start justify-center pt-20 bg-slate-900/30 backdrop-blur-md p-4 animate-in fade-in duration-150 cursor-pointer"
+    >
       <div
-        className="w-full max-w-2xl crm-glass-strong rounded-3xl overflow-hidden shadow-2xl"
+        className="w-full max-w-2xl crm-glass-strong rounded-3xl overflow-hidden shadow-2xl cursor-default"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Search Input Bar */}
@@ -122,14 +125,20 @@ export function CommandPalette({ isOpen, onClose }: CommandPaletteProps) {
           {query && (
             <button
               onClick={() => setQuery("")}
-              className="p-1 rounded-md text-slate-400 hover:text-slate-600"
+              className="p-1 rounded-md text-slate-400 hover:text-slate-600 mr-1"
             >
               <X className="w-4 h-4" />
             </button>
           )}
-          <kbd className="hidden sm:inline-block ml-2 px-2 py-0.5 text-[10px] font-mono text-slate-500 bg-white border border-slate-200 rounded shadow-sm">
-            ESC
-          </kbd>
+          <button
+            type="button"
+            onClick={onClose}
+            aria-label="Close dialog"
+            className="ml-2 flex items-center gap-1.5 px-2.5 py-1 text-xs font-semibold text-slate-700 hover:text-[#16181c] bg-white/80 hover:bg-white rounded-lg border border-black/10 shadow-sm transition cursor-pointer"
+          >
+            <X className="w-3.5 h-3.5 text-slate-600" />
+            <span>Close</span>
+          </button>
         </div>
 
         {/* Results List */}

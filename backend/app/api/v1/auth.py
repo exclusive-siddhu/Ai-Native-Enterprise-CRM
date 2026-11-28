@@ -3,10 +3,18 @@ from sqlalchemy.orm import Session
 from app.db.session import get_db
 from app.core.deps import get_current_user
 from app.core.config import settings
-from app.core.security import hash_password
+from app.core.security import hash_password, verify_password
 from app.repositories.user_repo import user_repo
 from app.services.auth_service import auth_service
-from app.schemas.auth import LoginRequest, RegisterRequest, TokenResponse, UserMeResponse
+from app.schemas.auth import (
+    LoginRequest,
+    RegisterRequest,
+    TokenResponse,
+    UserMeResponse,
+    ChangePasswordRequest,
+    UsersStatsResponse,
+    UserAccountItem,
+)
 from app.schemas.common import MessageResponse
 from app.models.user import User, UserRole
 
@@ -109,8 +117,8 @@ def login(login_data: LoginRequest, response: Response, db: Session = Depends(ge
 @router.post("/logout", response_model=MessageResponse)
 def logout(response: Response):
     """Log out current user by clearing httpOnly authentication cookie."""
-    response.delete_cookie(key=settings.COOKIE_NAME)
-    response.delete_cookie(key="token")
+    response.delete_cookie(key=settings.COOKIE_NAME, path="/")
+    response.delete_cookie(key="token", path="/")
     return MessageResponse(message="Logged out")
 
 
@@ -132,3 +140,98 @@ def get_current_user_profile(current_user: User = Depends(get_current_user)):
             "role": role_val,
         },
     )
+
+
+@router.post("/change-password", response_model=MessageResponse)
+def change_password(
+    data: ChangePasswordRequest,
+    db: Session = Depends(get_db),
+    current_user: User = Depends(get_current_user),
+):
+    """Change authenticated user password."""
+    cur_pass = data.get_current_password()
+    new_pass = data.get_new_password()
+    confirm_pass = data.get_confirm_password()
+
+    if not cur_pass or not new_pass or not confirm_pass:
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail="Current password, new password, and confirmation are required",
+        )
+
+    if not verify_password(cur_pass, current_user.password_hash):
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail="Current password is incorrect",
+        )
+
+    if len(new_pass) < 8:
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail="New password must be at least 8 characters long",
+        )
+
+    if new_pass != confirm_pass:
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail="New password and confirmation do not match",
+        )
+
+    if cur_pass == new_pass:
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail="New password cannot be the same as the current password",
+        )
+
+    current_user.password_hash = hash_password(new_pass)
+    db.commit()
+    return MessageResponse(message="Password updated successfully")
+
+
+@router.get("/users-stats", response_model=UsersStatsResponse)
+def get_users_stats(
+    db: Session = Depends(get_db),
+    current_user: User = Depends(get_current_user),
+):
+    """Get active users statistics (restricted to manager and admin roles)."""
+    user_role_val = (
+        current_user.role.value
+        if hasattr(current_user.role, "value")
+        else str(current_user.role)
+    ).lower()
+
+    if user_role_val not in ["admin", "manager", "sales_manager"]:
+        raise HTTPException(
+            status_code=status.HTTP_403_FORBIDDEN,
+            detail="Access restricted to managers and administrators",
+        )
+
+    all_users = db.query(User).all()
+    by_role: dict[str, int] = {}
+    users_list: list[UserAccountItem] = []
+    active_count = 0
+
+    for u in all_users:
+        r_val = u.role.value if hasattr(u.role, "value") else str(u.role)
+        by_role[r_val] = by_role.get(r_val, 0) + 1
+        if u.is_active:
+            active_count += 1
+        created_str = u.created_at.isoformat() if hasattr(u, "created_at") and u.created_at else None
+        users_list.append(
+            UserAccountItem(
+                id=u.id,
+                email=u.email,
+                full_name=u.full_name,
+                role=r_val,
+                is_active=u.is_active,
+                created_at=created_str,
+            )
+        )
+
+    return UsersStatsResponse(
+        total_users=len(all_users),
+        active_users=active_count,
+        by_role=by_role,
+        users=users_list,
+    )
+

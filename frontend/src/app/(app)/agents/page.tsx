@@ -243,7 +243,7 @@ export default function AgentsOpsPage() {
                       </span>
                     </TableCell>
                     <TableCell className="max-w-xs truncate text-xs text-[#16181c]">
-                      {run.prompt}
+                      {run.prompt || run.input_prompt || "—"}
                     </TableCell>
                     <TableCell>{getStatusBadge(run.status)}</TableCell>
                     <TableCell>
@@ -286,8 +286,17 @@ export default function AgentsOpsPage() {
         <div className="space-y-4">
           <div className="p-3 crm-tile text-xs space-y-1">
             <p className="font-bold text-[#16181c]">Instruction Prompt:</p>
-            <p className="text-[#4a4f58] italic">{selectedRun?.prompt}</p>
+            <p className="text-[#4a4f58] italic">{selectedRun?.prompt || selectedRun?.input_prompt || "No prompt recorded"}</p>
           </div>
+
+          {(selectedRun?.response || selectedRun?.output_result) && (
+            <div className="p-3 crm-tile text-xs space-y-1">
+              <p className="font-bold text-[#16181c]">Agent Response:</p>
+              <div className="text-[#4a4f58] whitespace-pre-wrap max-h-48 overflow-y-auto">
+                {selectedRun?.response || selectedRun?.output_result}
+              </div>
+            </div>
+          )}
 
           <div className="space-y-2">
             <h4 className="text-xs font-semibold text-[#16181c] uppercase tracking-wider">
@@ -303,7 +312,7 @@ export default function AgentsOpsPage() {
                     <div className="flex items-center justify-between border-b border-[var(--crm-line)] pb-1 font-sans">
                       <span className="font-bold text-blue-700">{tc.tool_name}()</span>
                       <span className="text-[10px] text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-full font-bold">
-                        {tc.status} · {tc.latency_ms || 12}ms
+                        {tc.status} · {tc.latency_ms ?? tc.duration_ms ?? 12}ms
                       </span>
                     </div>
                     <div>
@@ -312,11 +321,13 @@ export default function AgentsOpsPage() {
                         {JSON.stringify(tc.arguments, null, 2)}
                       </pre>
                     </div>
-                    {tc.result && (
+                    {(tc.result || tc.result_summary) && (
                       <div>
                         <p className="text-[#4a4f58] font-bold">Return Result:</p>
-                        <pre className="text-[#16181c] bg-black/5 p-2 rounded-xl overflow-x-auto text-[10px]">
-                          {JSON.stringify(tc.result, null, 2)}
+                        <pre className="text-[#16181c] bg-black/5 p-2 rounded-xl overflow-x-auto text-[10px] whitespace-pre-wrap">
+                          {typeof (tc.result ?? tc.result_summary) === "string"
+                            ? (tc.result ?? tc.result_summary)
+                            : JSON.stringify(tc.result ?? tc.result_summary, null, 2)}
                         </pre>
                       </div>
                     )}

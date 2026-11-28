@@ -327,12 +327,28 @@ export default function CustomersPage() {
       {/* THREE-COLUMN 360° PROFILE LAYOUT                                          */}
       {/* ========================================================================= */}
       {selectedCustomer ? (
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+        <div className="space-y-4">
+          {/* AI Account Summary Banner (Full-Width Frosted) */}
+          <div className="rounded-3xl crm-glass p-4 shadow-sm space-y-2">
+            <div className="flex items-center justify-between">
+              <div className="flex items-center gap-2">
+                <Sparkles className="w-4 h-4 text-blue-600" />
+                <h4 className="text-xs font-bold text-[#16181c]">
+                  AI Account Executive Briefing
+                </h4>
+              </div>
+              <SourceBadge source="llm" />
+            </div>
+            <p className="text-xs text-[#16181c] leading-relaxed">
+              {custCompany} has {timeline.length} logged interactions on record. High product engagement with upcoming contract milestone. Recommended next step: Schedule executive check-in to mitigate early contract risk factors.
+            </p>
+          </div>
 
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
           {/* --------------------------------------------------------------------- */}
-          {/* COLUMN 1 (LEFT ~28%): Bio, Health Radar & ML Churn Driver Factors     */}
+          {/* COLUMN 1 (LEFT): Bio, Health Radar & ML Churn Driver Factors          */}
           {/* --------------------------------------------------------------------- */}
-          <div className="lg:col-span-3 space-y-4">
+          <div className="lg:col-span-4 space-y-4">
             {/* Account Card */}
             <div className="rounded-3xl crm-glass p-5 shadow-sm space-y-4">
               <div className="flex items-center gap-3">
@@ -444,24 +460,9 @@ export default function CustomersPage() {
           </div>
 
           {/* --------------------------------------------------------------------- */}
-          {/* COLUMN 2 (CENTER ~44%): Live Activity Feed & Interaction Timeline     */}
+          {/* COLUMN 2 (CENTER): Live Activity Feed & Interaction Timeline          */}
           {/* --------------------------------------------------------------------- */}
-          <div className="lg:col-span-5 space-y-4">
-            {/* AI Account Summary Banner */}
-            <div className="rounded-3xl crm-tile p-4 space-y-2">
-              <div className="flex items-center justify-between">
-                <div className="flex items-center gap-2">
-                  <Sparkles className="w-4 h-4 text-blue-600" />
-                  <h4 className="text-xs font-bold text-[#16181c]">
-                    AI Account Executive Briefing
-                  </h4>
-                </div>
-                <SourceBadge source="llm" />
-              </div>
-              <p className="text-xs text-[#16181c] leading-relaxed">
-                {custCompany} has {timeline.length} logged interactions on record. High product engagement with upcoming contract milestone. Recommended next step: Schedule executive check-in to mitigate early contract risk factors.
-              </p>
-            </div>
+          <div className="lg:col-span-4 space-y-4">
 
             {/* Quick Interaction Logger */}
             <div className="rounded-3xl crm-glass p-4 shadow-sm space-y-3">
@@ -538,7 +539,7 @@ export default function CustomersPage() {
                       <div className="flex items-center justify-between text-xs">
                         <span className="font-bold text-slate-900 uppercase tracking-wide flex items-center gap-1.5">
                           <MessageSquare className="w-3 h-3 text-blue-600" />
-                          {(act as any).type || "Call"}
+                          {act.type || "Call"}
                         </span>
                         <span className="text-[10px] text-slate-400 font-mono">
                           {formatDateTime(act.created_at)}
@@ -546,12 +547,12 @@ export default function CustomersPage() {
                       </div>
 
                       <p className="text-xs text-[#4a4f58]">
-                        {(act as any).raw_notes || act.content || "Interaction recorded"}
+                        {act.raw_notes || "Interaction recorded"}
                       </p>
 
-                      {((act as any).ai_summary || act.summary) && (
+                      {act.ai_summary && (
                         <div className="p-2 rounded-xl bg-blue-50/70 border border-blue-200/60 text-[11px] text-blue-900">
-                          <strong>AI Summary:</strong> {(act as any).ai_summary || act.summary}
+                          <strong>AI Summary:</strong> {act.ai_summary}
                         </div>
                       )}
                     </div>
@@ -684,7 +685,7 @@ export default function CustomersPage() {
               )}
             </div>
           </div>
-
+          </div>
         </div>
       ) : (
         <div className="p-12 text-center text-slate-400 text-sm">

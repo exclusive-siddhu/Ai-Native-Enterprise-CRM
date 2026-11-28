@@ -34,6 +34,7 @@ class CitationSource(BaseModel):
     document_id: str
     filename: str
     chunk_index: int
+    page_number: Optional[int] = None
     similarity_score: float
     snippet: str
 
@@ -58,3 +59,4 @@ class KnowledgeQueryResponse(BaseModel):
     sources: List[CitationSource]
     grounded: bool
     source_type: str = "llm"
+    timings_ms: Optional[dict[str, float]] = None

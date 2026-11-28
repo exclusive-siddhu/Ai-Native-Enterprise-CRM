@@ -30,6 +30,14 @@ class AgentRun(Base, TimestampMixin):
     user = relationship("User", foreign_keys=[user_id])
     tool_calls = relationship("ToolCall", back_populates="agent_run", cascade="all, delete-orphan", order_by="ToolCall.created_at")
 
+    @property
+    def prompt(self) -> str:
+        return self.input_prompt
+
+    @property
+    def response(self) -> Optional[str]:
+        return self.output_result
+
 
 class ToolCall(Base, TimestampMixin):
     __tablename__ = "tool_calls"
@@ -44,3 +52,12 @@ class ToolCall(Base, TimestampMixin):
 
     # Relationships
     agent_run = relationship("AgentRun", back_populates="tool_calls")
+
+    @property
+    def latency_ms(self) -> int:
+        return self.duration_ms
+
+    @property
+    def result(self) -> Optional[str]:
+        return self.result_summary
+

@@ -13,6 +13,10 @@ class ApprovalRepository(BaseRepository[Approval]):
         stmt = select(Approval).where(Approval.status == ApprovalStatus.PENDING).order_by(Approval.created_at.desc()).limit(limit)
         return list(db.execute(stmt).scalars().all())
 
+    def get_by_status(self, db: Session, status: ApprovalStatus, limit: int = 100) -> List[Approval]:
+        stmt = select(Approval).where(Approval.status == status).order_by(Approval.created_at.desc()).limit(limit)
+        return list(db.execute(stmt).scalars().all())
+
     def get_for_update(self, db: Session, approval_id: str) -> Optional[Approval]:
         """Fetch approval record with a row-level lock (FOR UPDATE) on PostgreSQL."""
         stmt = select(Approval).where(Approval.id == approval_id)

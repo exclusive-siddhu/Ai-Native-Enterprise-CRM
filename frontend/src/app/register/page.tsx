@@ -20,7 +20,7 @@ import { useAuth } from "@/lib/auth";
 const ROLE_OPTIONS = [
   { value: "sales_rep", label: "Sales Representative" },
   { value: "sales_manager", label: "Sales Manager (invite code required)" },
-  { value: "admin", label: "System Administrator (invite code required)" },
+  { value: "admin", label: "Admin (invite code required)" },
 ];
 
 const INVITE_ONLY_ROLES = ["admin", "sales_manager"];
@@ -66,12 +66,12 @@ export default function RegisterPage() {
     setLoading(true);
     try {
       await register({
-        fullName: form.fullName,
-        email: form.email,
+        fullName: form.fullName.trim(),
+        email: form.email.trim().toLowerCase(),
         password: form.password,
         confirmPassword: form.confirmPassword,
         role: form.role,
-        inviteCode: form.inviteCode,
+        inviteCode: form.inviteCode.trim(),
       });
       router.push("/login?registered=1");
     } catch (err: any) {

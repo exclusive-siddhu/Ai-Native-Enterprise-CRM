@@ -39,6 +39,7 @@ def propose_followup(
             action_type="create_followup",
             payload=payload,
             requested_by_agent=agent_name,
+            requested_via="AI Assistant",
         ),
         current_user=user,
     )

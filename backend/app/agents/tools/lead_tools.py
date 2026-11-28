@@ -41,6 +41,7 @@ def get_leads(
             "score": lead.score,
             "priority": lead.priority.value,
             "score_source": lead.score_source,
+            "score_factors": lead.score_factors,
         }
         for lead in leads
     ]

@@ -63,3 +63,38 @@ class UserResponse(BaseModel):
 
     class Config:
         from_attributes = True
+
+
+class ChangePasswordRequest(BaseModel):
+    current_password: Optional[str] = None
+    currentPassword: Optional[str] = None
+    new_password: Optional[str] = None
+    newPassword: Optional[str] = None
+    confirm_password: Optional[str] = None
+    confirmPassword: Optional[str] = None
+
+    def get_current_password(self) -> str:
+        return (self.current_password or self.currentPassword or "").strip()
+
+    def get_new_password(self) -> str:
+        return (self.new_password or self.newPassword or "").strip()
+
+    def get_confirm_password(self) -> str:
+        return (self.confirm_password or self.confirmPassword or "").strip()
+
+
+class UserAccountItem(BaseModel):
+    id: str
+    email: str
+    full_name: str
+    role: str
+    is_active: bool
+    created_at: Optional[str] = None
+
+
+class UsersStatsResponse(BaseModel):
+    total_users: int
+    active_users: int
+    by_role: dict[str, int]
+    users: list[UserAccountItem]
+

@@ -8,6 +8,8 @@ import { formatCurrency, formatDateTime } from "@/lib/utils";
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { SourceBadge } from "@/components/layout/SourceBadge";
+import { SilverPeakChart } from "@/components/ui/silver-peak-chart";
+import { CommandPalette } from "@/components/layout/CommandPalette";
 import {
   Users,
   Target,
@@ -36,6 +38,7 @@ export default function DashboardPage() {
   const [activities, setActivities] = useState<ActivityItem[]>([]);
   const [pipelineStages, setPipelineStages] = useState<PipelineStageMetric[]>([]);
   const [loading, setLoading] = useState(true);
+  const [searchOpen, setSearchOpen] = useState(false);
 
   useEffect(() => {
     const fetchData = async () => {
@@ -74,19 +77,34 @@ export default function DashboardPage() {
   const totalLeads = metrics?.total_leads ?? 0;
   const leadConvRate = totalLeads > 0 ? Math.round((qualifiedCount / totalLeads) * 100) : 0;
 
+  // Trajectory projection data for SilverPeakChart
+  const stageOrder = ["discovery", "proposal", "negotiation", "closed_won"];
+  const sortedStages = pipelineStages.length >= 2
+    ? [...pipelineStages]
+        .filter((s) => s.stage.toLowerCase() !== "closed_lost")
+        .sort((a, b) => {
+          const ai = stageOrder.indexOf(a.stage.toLowerCase());
+          const bi = stageOrder.indexOf(b.stage.toLowerCase());
+          return (ai === -1 ? 99 : ai) - (bi === -1 ? 99 : bi);
+        })
+    : [];
+
+  const trajectoryLabels = sortedStages.length >= 2
+    ? sortedStages.map((s) => s.stage.replace("_", " ").replace(/\b\w/g, (c) => c.toUpperCase()))
+    : ["Discovery", "Proposal", "Negotiation", "Closed Won"];
+
+  const trajectoryData = sortedStages.length >= 2
+    ? sortedStages.map((s) => (s as any).total_value ?? s.value ?? 0)
+    : [64005, 530000, 90000, 125000];
+
+  const projectedGrowth = 22.4;
+
   return (
     <div className="space-y-6 pb-8">
       {/* Top Header */}
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
-          <div className="flex items-center gap-2">
-            <span className="crm-pill">
-              <span className="w-1.5 h-1.5 rounded-full bg-blue-600 animate-pulse" />
-              Bento Executive Grid
-            </span>
-            <SourceBadge source={metrics?.source_type || "statistical"} />
-          </div>
-          <h1 className="text-2xl font-bold tracking-tight text-[#16181c] mt-1">
+          <h1 className="text-2xl font-bold tracking-tight text-[#16181c]">
             Enterprise Command Center
           </h1>
           <p className="text-xs text-[#4a4f58]">
@@ -96,17 +114,12 @@ export default function DashboardPage() {
 
         <div className="flex items-center gap-2.5">
           <button
-            onClick={() => {
-              window.dispatchEvent(new KeyboardEvent("keydown", { key: "k", ctrlKey: true, bubbles: true }));
-            }}
-            className="crm-btn-secondary"
-            title="Press Ctrl+K"
+            type="button"
+            onClick={() => setSearchOpen(true)}
+            className="crm-btn-secondary cursor-pointer"
           >
             <Command className="w-3.5 h-3.5 text-blue-600" />
             <span>Search / Actions</span>
-            <kbd className="px-1.5 py-0.5 text-[10px] font-mono bg-black/5 text-[#4a4f58] rounded border border-black/10">
-              Ctrl K
-            </kbd>
           </button>
 
           <Link href="/approvals">
@@ -124,9 +137,9 @@ export default function DashboardPage() {
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-5">
 
         {/* ----------------------------------------------------------------------- */}
-        {/* TILE 1: Pipeline Economics & Funnel (8 cols, high priority hero)        */}
+        {/* TILE 1: Pipeline Economics & Funnel (Hero Card)                         */}
         {/* ----------------------------------------------------------------------- */}
-        <div className="lg:col-span-8 crm-glass rounded-3xl p-6 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+        <div className="col-span-12 md:col-span-7 xl:col-span-8 crm-glass rounded-3xl p-6 shadow-sm hover:shadow-md transition-[transform,opacity,background-color,box-shadow] duration-150 flex flex-col justify-between">
           <div>
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2">
@@ -228,26 +241,6 @@ export default function DashboardPage() {
                 ))}
               </div>
             </div>
-            {/* Sparkline Revenue Trajectory Area Graph */}
-            <div className="mt-4 p-3.5 crm-tile">
-              <div className="flex items-center justify-between text-[11px] font-semibold text-[#4a4f58] mb-1">
-                <span className="flex items-center gap-1.5">
-                  <TrendingUp className="w-3.5 h-3.5 text-[#16181c]" />
-                  Weighted Revenue Trajectory Projection
-                </span>
-                <span className="font-mono text-emerald-700 font-bold">+22.4% projected Q4</span>
-              </div>
-              <svg viewBox="0 0 500 65" className="w-full h-14 stroke-[#2c3037]">
-                <defs>
-                  <linearGradient id="pipeBentoGrad" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stopColor="#2c3037" stopOpacity="0.25" />
-                    <stop offset="100%" stopColor="#2c3037" stopOpacity="0.0" />
-                  </linearGradient>
-                </defs>
-                <path d="M0,50 C70,46 130,40 190,32 C250,24 310,28 370,16 C430,10 470,8 500,4 L500,65 L0,65 Z" fill="url(#pipeBentoGrad)" />
-                <path d="M0,50 C70,46 130,40 190,32 C250,24 310,28 370,16 C430,10 470,8 500,4" fill="none" strokeWidth="2.5" strokeLinecap="round" />
-              </svg>
-            </div>
           </div>
 
           <div className="mt-4 pt-3 border-t border-[var(--crm-line)] flex items-center justify-between text-[11px] text-[#4a4f58]">
@@ -262,9 +255,29 @@ export default function DashboardPage() {
         </div>
 
         {/* ----------------------------------------------------------------------- */}
-        {/* TILE 2: ML Churn Radar (4 cols, modular rounded tile)                   */}
+        {/* TILE: Weighted Revenue Trajectory Projection (Square Card)              */}
         {/* ----------------------------------------------------------------------- */}
-        <div className="lg:col-span-4 crm-glass rounded-3xl border-l-4 border-l-[#b4412e] p-5 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+        {trajectoryData.length >= 2 && (
+          <div className="col-span-12 md:col-span-5 xl:col-span-4 aspect-square min-h-[400px] w-full">
+            <SilverPeakChart
+              height={420}
+              data={trajectoryData}
+              labels={trajectoryLabels}
+              title="Weighted Revenue Trajectory Projection"
+              value={projectedGrowth}
+              valueSuffix="%"
+              decimals={1}
+              caption="projected Q4"
+              trend={projectedGrowth >= 0 ? "up" : "down"}
+              formatValue={formatCurrency}
+            />
+          </div>
+        )}
+
+        {/* ----------------------------------------------------------------------- */}
+        {/* TILE 2: ML Churn Radar (Modular Rounded Tile)                           */}
+        {/* ----------------------------------------------------------------------- */}
+        <div className="col-span-12 md:col-span-6 lg:col-span-6 crm-glass rounded-3xl border-l-4 border-l-[#b4412e] p-5 shadow-sm hover:shadow-md transition-[transform,opacity,background-color,box-shadow] duration-150 flex flex-col justify-between">
           <div>
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2">
@@ -352,9 +365,9 @@ export default function DashboardPage() {
         </div>
 
         {/* ----------------------------------------------------------------------- */}
-        {/* TILE 3: Human-in-the-Loop Gatekeeper (4 cols, security / compliance)     */}
+        {/* TILE 3: Human-in-the-Loop Gatekeeper (Security / Compliance)            */}
         {/* ----------------------------------------------------------------------- */}
-        <div className="lg:col-span-4 crm-glass rounded-3xl border-l-4 border-l-amber-500 p-5 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+        <div className="col-span-12 md:col-span-6 lg:col-span-6 crm-glass rounded-3xl border-l-4 border-l-amber-500 p-5 shadow-sm hover:shadow-md transition-[transform,opacity,background-color,box-shadow] duration-150 flex flex-col justify-between">
           <div>
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2">
@@ -412,9 +425,9 @@ export default function DashboardPage() {
         </div>
 
         {/* ----------------------------------------------------------------------- */}
-        {/* TILE 4: Google ADK Autonomous Multi-Agent Hierarchy (8 cols)             */}
+        {/* TILE 4: Google ADK Autonomous Multi-Agent Hierarchy (Full Row)          */}
         {/* ----------------------------------------------------------------------- */}
-        <div className="lg:col-span-8 crm-glass rounded-3xl p-5 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+        <div className="col-span-12 crm-glass rounded-3xl p-5 shadow-sm hover:shadow-md transition-[transform,opacity,background-color,box-shadow] duration-150 flex flex-col justify-between">
           <div>
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2">
@@ -435,7 +448,7 @@ export default function DashboardPage() {
             </div>
 
             {/* 4 Agent Pills */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mt-4">
               <div className="p-3 crm-tile space-y-1">
                 <div className="flex items-center justify-between">
                   <span className="font-bold text-xs text-[#16181c] flex items-center gap-1.5">
@@ -512,76 +525,9 @@ export default function DashboardPage() {
         </div>
 
         {/* ----------------------------------------------------------------------- */}
-        {/* TILE 5: Quick Action Launcher (4 cols)                                  */}
+        {/* TILE 5: Real-Time Provenance & Audit Trail (Full 12 cols)                */}
         {/* ----------------------------------------------------------------------- */}
-        <div className="lg:col-span-4 crm-glass rounded-3xl p-5 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
-          <div>
-            <div className="flex items-center justify-between">
-              <div className="flex items-center gap-2">
-                <div className="p-2 rounded-xl bg-[#1c1f24] text-white">
-                  <Zap className="w-4 h-4 text-amber-400" />
-                </div>
-                <div>
-                  <h2 className="text-sm font-bold text-[#16181c]">
-                    Quick Operations
-                  </h2>
-                  <p className="text-[11px] text-[#4a4f58]">1-click navigation & logging</p>
-                </div>
-              </div>
-            </div>
-
-            <div className="grid grid-cols-2 gap-2.5 mt-4">
-              <Link href="/leads">
-                <button className="w-full text-left p-3 crm-tile hover:border-black/20 hover:bg-white/60 transition group">
-                  <Target className="w-4 h-4 text-blue-600 group-hover:scale-110 transition" />
-                  <p className="text-xs font-bold text-[#16181c] mt-2">Leads Triage</p>
-                  <p className="text-[10px] text-[#717885]">Master-detail & grid</p>
-                </button>
-              </Link>
-
-              <Link href="/pipeline">
-                <button className="w-full text-left p-3 crm-tile hover:border-black/20 hover:bg-white/60 transition group">
-                  <Layers className="w-4 h-4 text-indigo-600 group-hover:scale-110 transition" />
-                  <p className="text-xs font-bold text-[#16181c] mt-2">Deal Pipeline</p>
-                  <p className="text-[10px] text-[#717885]">Kanban stage board</p>
-                </button>
-              </Link>
-
-              <Link href="/customers">
-                <button className="w-full text-left p-3 crm-tile hover:border-black/20 hover:bg-white/60 transition group">
-                  <Building className="w-4 h-4 text-emerald-600 group-hover:scale-110 transition" />
-                  <p className="text-xs font-bold text-[#16181c] mt-2">360° Accounts</p>
-                  <p className="text-[10px] text-[#717885]">3-column profile</p>
-                </button>
-              </Link>
-
-              <Link href="/knowledge">
-                <button className="w-full text-left p-3 crm-tile hover:border-black/20 hover:bg-white/60 transition group">
-                  <Search className="w-4 h-4 text-amber-600 group-hover:scale-110 transition" />
-                  <p className="text-xs font-bold text-[#16181c] mt-2">Grounded RAG</p>
-                  <p className="text-[10px] text-[#717885]">pgvector similarity</p>
-                </button>
-              </Link>
-            </div>
-          </div>
-
-          <div className="mt-4 pt-3 border-t border-[var(--crm-line)]">
-            <button
-              onClick={() => {
-                window.dispatchEvent(new KeyboardEvent("keydown", { key: "k", ctrlKey: true, bubbles: true }));
-              }}
-              className="w-full py-2 px-3 text-xs font-semibold crm-btn-secondary rounded-xl flex items-center justify-center gap-2 transition"
-            >
-              <Command className="w-3.5 h-3.5 text-blue-600" />
-              <span>Open Command Palette (Ctrl+K)</span>
-            </button>
-          </div>
-        </div>
-
-        {/* ----------------------------------------------------------------------- */}
-        {/* TILE 6: Real-Time Provenance & Audit Trail (Full 12 cols)                */}
-        {/* ----------------------------------------------------------------------- */}
-        <div className="lg:col-span-12 crm-glass rounded-3xl p-5 shadow-sm hover:shadow-md transition-all">
+        <div className="col-span-12 crm-glass rounded-3xl p-5 shadow-sm hover:shadow-md transition-[transform,opacity,background-color,box-shadow] duration-150">
           <div className="flex items-center justify-between pb-3 border-b border-[var(--crm-line)]">
             <div className="flex items-center gap-2">
               <div className="p-2 rounded-xl bg-black/5 text-[#16181c]">
@@ -648,6 +594,9 @@ export default function DashboardPage() {
         </div>
 
       </div>
+
+      {/* Global Command & Search Palette Modal */}
+      <CommandPalette isOpen={searchOpen} onClose={() => setSearchOpen(false)} />
     </div>
   );
 }

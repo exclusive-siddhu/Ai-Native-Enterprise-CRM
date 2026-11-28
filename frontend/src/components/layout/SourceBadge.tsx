@@ -5,10 +5,11 @@ import { cn } from "@/lib/utils";
 
 interface SourceBadgeProps {
   source?: SourceType | null;
+  modelName?: string | null;
   className?: string;
 }
 
-export function SourceBadge({ source, className }: SourceBadgeProps) {
+export function SourceBadge({ source, modelName, className }: SourceBadgeProps) {
   if (!source) return null;
 
   const configs: Record<SourceType, { label: string; icon: React.ReactNode; bg: string; text: string; border: string }> = {
@@ -34,7 +35,7 @@ export function SourceBadge({ source, className }: SourceBadgeProps) {
       border: "border-violet-800/20",
     },
     llm: {
-      label: "LLM (Gemini 2.5)",
+      label: modelName ? `LLM (${modelName})` : "LLM (gemini-3.1-flash-lite)",
       icon: <Brain className="w-3 h-3" />,
       bg: "bg-sky-700/10",
       text: "text-sky-900",

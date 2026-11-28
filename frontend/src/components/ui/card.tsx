@@ -5,7 +5,7 @@ export function Card({ className, children, ...props }: React.HTMLAttributes<HTM
   return (
     <div
       className={cn(
-        "crm-glass rounded-3xl p-6 shadow-sm",
+        "crm-card-surface rounded-3xl p-6 shadow-sm",
         className
       )}
       {...props}

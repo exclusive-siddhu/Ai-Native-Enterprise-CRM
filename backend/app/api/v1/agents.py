@@ -3,6 +3,7 @@ from fastapi import APIRouter, Depends, HTTPException, Query
 from sqlalchemy.orm import Session
 from app.db.session import get_db
 from app.core.deps import get_current_user
+from app.core.rate_limit import rate_limit_ai
 from app.agents.runner import agent_runner
 from app.repositories.agent_repo import agent_run_repo, agent_session_repo
 from app.schemas.agent import (
@@ -69,7 +70,7 @@ def list_available_agents(
 def submit_agent_task(
     task_req: AgentTaskRequest,
     db: Session = Depends(get_db),
-    current_user: User = Depends(get_current_user),
+    current_user: User = Depends(rate_limit_ai),
 ):
     """Module 9: Submit task to AI agent with tool execution tracking and telemetry."""
     return agent_runner.run_task(db=db, current_user=current_user, request=task_req)
@@ -79,7 +80,7 @@ def submit_agent_task(
 def chat_with_agent(
     chat_req: ChatRequest,
     db: Session = Depends(get_db),
-    current_user: User = Depends(get_current_user),
+    current_user: User = Depends(rate_limit_ai),
 ):
     """Module 9: Chat directly with CRM Coordinator agent."""
     task_req = AgentTaskRequest(

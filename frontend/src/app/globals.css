@@ -38,13 +38,26 @@ body {
 body::before {
   content: "";
   position: fixed;
-  inset: 0;
+  top: -40px;
+  bottom: -40px;
+  left: -14vw;
+  width: 128vw;
   z-index: -1;
-  background: #e9ecf0 url("/bg-chrome-wave.jpg") center 55% / cover no-repeat;
-  transform: translateZ(0);
-  -webkit-transform: translateZ(0);
+  background: #e9ecf0 url("/bg-chrome-wave.webp") center 55% / cover no-repeat;
+  background-size: cover;
+  background-position: center;
   pointer-events: none;
   will-change: transform;
+  animation: crm-bg-flow 38s ease-in-out infinite alternate;
+}
+
+@keyframes crm-bg-flow {
+  from { transform: translate3d(-6vw, 0, 0) scale(1.02); }
+  to   { transform: translate3d( 6vw, 0, 0) scale(1.06); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body::before { animation: none; transform: none; }
 }
 
 /* Frosted glass surface: sidebar, top bar, cards, panels - GPU composited */
@@ -57,10 +70,19 @@ body::before {
     inset 1px 1px 1px var(--crm-edge-light),
     inset -1px -1px 1px var(--crm-edge-shade),
     0 8px 24px rgb(var(--crm-shadow) / 12%);
-  backdrop-filter: blur(16px) saturate(1.3);
-  -webkit-backdrop-filter: blur(16px) saturate(1.3);
+  backdrop-filter: blur(14px) saturate(1.25);
+  -webkit-backdrop-filter: blur(14px) saturate(1.25);
   transform: translateZ(0);
   -webkit-transform: translateZ(0);
+}
+/* Semi-opaque surface without backdrop-filter for repeated cards, rows, chips & buttons */
+.crm-card-surface {
+  border: 1px solid var(--crm-rim);
+  background: rgba(248, 250, 252, 0.88);
+  box-shadow:
+    inset 1px 1px 1px var(--crm-edge-light),
+    inset -1px -1px 1px var(--crm-edge-shade),
+    0 6px 20px rgb(var(--crm-shadow) / 10%);
 }
 /* Stronger glass: modals, command palette, dropdowns - GPU composited */
 .crm-glass-strong {
@@ -98,9 +120,11 @@ main {
 .crm-btn-secondary { background: var(--crm-raised); color: var(--crm-ink); border-color: var(--crm-rim); }
 .crm-btn-secondary:hover { background: #fff; }
 .crm-btn-primary:disabled, .crm-btn-secondary:disabled { opacity: .5; cursor: not-allowed; }
-.crm-input {
-  background: var(--crm-inner); border: 1px solid var(--crm-line); border-radius: 12px;
-  color: var(--crm-ink); padding: .5rem .75rem; font-size: .8rem;
+@layer components {
+  .crm-input {
+    background: var(--crm-inner); border: 1px solid var(--crm-line); border-radius: 12px;
+    color: var(--crm-ink); padding: .5rem .75rem; font-size: .8rem;
+  }
 }
 .crm-input::placeholder { color: var(--crm-muted); opacity: 1; }
 .crm-input:focus-visible, .crm-glass :focus-visible { outline: 2px solid var(--crm-focus); outline-offset: 2px; }

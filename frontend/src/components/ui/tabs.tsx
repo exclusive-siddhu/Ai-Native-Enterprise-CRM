@@ -76,7 +76,7 @@ export function TabsTrigger({
       type="button"
       onClick={() => context.setActiveTab(value)}
       className={cn(
-        "inline-flex items-center justify-center whitespace-nowrap rounded-full px-3 py-1 text-xs font-medium transition-all focus-visible:outline-none disabled:pointer-events-none disabled:opacity-50",
+        "inline-flex items-center justify-center whitespace-nowrap rounded-full px-3 py-1 text-xs font-medium transition-[transform,opacity,background-color,box-shadow] duration-150 focus-visible:outline-none disabled:pointer-events-none disabled:opacity-50",
         isActive
           ? "bg-[#1c1f24] text-white shadow-sm"
           : "text-slate-600 hover:bg-white/70 hover:text-[#16181c]",

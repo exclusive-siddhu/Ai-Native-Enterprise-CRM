@@ -3,6 +3,7 @@ from fastapi import APIRouter, Depends, HTTPException, status, Query
 from sqlalchemy.orm import Session
 from app.db.session import get_db
 from app.core.deps import get_current_user
+from app.core.rate_limit import rate_limit_ai
 from app.services.interaction_service import interaction_service
 from app.repositories.interaction_repo import interaction_repo
 from app.schemas.interaction import InteractionCreate, InteractionResponse, SummarizeResponse
@@ -42,7 +43,7 @@ def create_interaction(
 def summarize_interaction(
     id: str,
     db: Session = Depends(get_db),
-    current_user: User = Depends(get_current_user),
+    current_user: User = Depends(rate_limit_ai),
 ):
     """
     Module 5: Generate AI summary, extract key action items, and suggest follow-ups.

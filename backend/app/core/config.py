@@ -1,5 +1,6 @@
 import os
 from typing import List
+from pydantic import model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -33,11 +34,13 @@ class Settings(BaseSettings):
     # Google Gemini & ADK
     GOOGLE_API_KEY: str = ""
     GEMINI_MODEL: str = "gemini-3.1-flash-lite"
+    GEMINI_FALLBACK_MODEL: str = "gemini-flash-lite-latest"
     EMBEDDING_MODEL: str = "gemini-embedding-001"
     EMBEDDING_DIM: int = 768
 
     # Mock Mode for Deterministic CI & Offline Testing
     MOCK_LLM: bool = False
+    ALLOW_FAKE_EMBEDDINGS: bool = False
 
     @property
     def has_valid_gemini_key(self) -> bool:
@@ -75,6 +78,17 @@ class Settings(BaseSettings):
         env_file_encoding="utf-8",
         extra="ignore"
     )
+
+    @model_validator(mode="after")
+    def validate_jwt_secret_strength(self) -> "Settings":
+        """Enforce a non-placeholder, >=32-char JWT_SECRET in production."""
+        placeholder = "super_secret_jwt_key_replace_in_production_min_32_chars"
+        if self.ENVIRONMENT.lower() == "production":
+            if not self.JWT_SECRET or self.JWT_SECRET == placeholder or len(self.JWT_SECRET) < 32:
+                raise ValueError(
+                    "JWT_SECRET must be replaced with a random >=32-character secret in production."
+                )
+        return self
 
 
 settings = Settings()

@@ -9,7 +9,8 @@ from app.schemas.auth import LoginRequest, TokenResponse
 class AuthService:
     @staticmethod
     def authenticate_user(db: Session, login_data: LoginRequest) -> Optional[User]:
-        user = user_repo.get_by_email(db, login_data.email)
+        clean_email = (login_data.email or "").strip().lower()
+        user = user_repo.get_by_email(db, clean_email)
         if not user or not user.is_active:
             return None
         if not verify_password(login_data.password, user.password_hash):

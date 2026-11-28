@@ -531,7 +531,7 @@ export default function LeadsPage() {
                     <div
                       key={lead.id}
                       onClick={() => setSelectedLeadId(lead.id)}
-                      className={`p-3.5 cursor-pointer transition-all flex items-center justify-between gap-3 ${
+                      className={`p-3.5 cursor-pointer transition-[transform,opacity,background-color,box-shadow] duration-150 flex items-center justify-between gap-3 ${
                         isSelected
                           ? "crm-tile border-l-4 border-l-[#16181c] bg-white/80 pl-2.5"
                           : "hover:bg-white/40 border-l-4 border-transparent"
@@ -720,15 +720,29 @@ export default function LeadsPage() {
                       {Object.entries(getEffectiveFactors(selectedLead)).length === 0 ? (
                         <p className="text-[11px] text-slate-400 italic">No score factors generated yet.</p>
                       ) : (
-                        Object.entries(getEffectiveFactors(selectedLead)).map(([k, v]) => (
-                          <span
-                            key={k}
-                            className="inline-flex items-center gap-1 px-2 py-1 rounded-md text-[11px] font-mono bg-white/90 border border-black/10 text-slate-700"
-                          >
-                            <span className="font-semibold text-blue-600">{k}:</span>{" "}
-                            {typeof v === "object" ? JSON.stringify(v) : String(v)}
-                          </span>
-                        ))
+                        Object.entries(getEffectiveFactors(selectedLead)).map(([k, v]) => {
+                          const label = k.replace(/_/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
+                          const isObj = v !== null && typeof v === "object";
+                          const reasonText = isObj
+                            ? (v.reason || v.description || v.label || "")
+                            : String(v);
+                          const deltaVal = isObj && typeof v.delta === "number" ? v.delta : null;
+                          const deltaBadge =
+                            deltaVal !== null ? `${deltaVal >= 0 ? "+" : ""}${deltaVal} pts` : null;
+
+                          return (
+                            <span
+                              key={k}
+                              className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-[11px] bg-white/90 border border-black/10 text-slate-700"
+                            >
+                              <span className="font-semibold text-slate-900">{label}:</span>
+                              <span>{reasonText}</span>
+                              {deltaBadge && (
+                                <span className="font-medium text-emerald-700">({deltaBadge})</span>
+                              )}
+                            </span>
+                          );
+                        })
                       )}
                     </div>
                   </div>

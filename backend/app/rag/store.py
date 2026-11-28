@@ -22,6 +22,7 @@ def search_similar_chunks(
     db: Session,
     query_vector: List[float],
     customer_id: Optional[str] = None,
+    uploaded_by: Optional[str] = None,
     top_k: int = 4,
     min_similarity: float = 0.25,
 ) -> List[Tuple[DocumentChunk, Document, float]]:
@@ -34,6 +35,8 @@ def search_similar_chunks(
                 select(DocumentChunk, Document, (1.0 - DocumentChunk.embedding.cosine_distance(query_vector)).label("sim"))
                 .join(Document, DocumentChunk.document_id == Document.id)
             )
+            if uploaded_by:
+                stmt = stmt.where(Document.uploaded_by == uploaded_by)
             if customer_id:
                 stmt = stmt.where(or_(Document.customer_id == customer_id, Document.customer_id.is_(None)))
             stmt = stmt.order_by(DocumentChunk.embedding.cosine_distance(query_vector)).limit(top_k)
@@ -45,6 +48,8 @@ def search_similar_chunks(
 
     # In-memory evaluation fallback (for SQLite, testing, or mock mode)
     stmt = select(DocumentChunk, Document).join(Document, DocumentChunk.document_id == Document.id)
+    if uploaded_by:
+        stmt = stmt.where(Document.uploaded_by == uploaded_by)
     if customer_id:
         stmt = stmt.where(or_(Document.customer_id == customer_id, Document.customer_id.is_(None)))
     

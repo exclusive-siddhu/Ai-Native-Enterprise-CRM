@@ -3,9 +3,20 @@ from sqlalchemy.orm import Session
 from app.rag.qa import answer_knowledge_query
 
 
-def search_customer_documents(db: Session, query: str, customer_id: Optional[str] = None) -> Dict[str, Any]:
+def search_customer_documents(
+    db: Session,
+    query: str,
+    customer_id: Optional[str] = None,
+    uploaded_by: Optional[str] = None,
+) -> Dict[str, Any]:
     """Search customer uploaded knowledge documents using vector RAG."""
-    response = answer_knowledge_query(db, query=query, customer_id=customer_id, top_k=3)
+    response = answer_knowledge_query(
+        db,
+        query=query,
+        customer_id=customer_id,
+        uploaded_by=uploaded_by,
+        top_k=3,
+    )
     return {
         "answer": response.answer,
         "grounded": response.grounded,

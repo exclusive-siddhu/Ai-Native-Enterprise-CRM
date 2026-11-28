@@ -70,7 +70,11 @@ export default function FollowupsPage() {
   const handleToggleComplete = async (fup: Followup) => {
     const newStatus = fup.status === "completed" ? "pending" : "completed";
     try {
-      await api.patch(`/api/v1/followups/${fup.id}`, { status: newStatus });
+      if (newStatus === "completed") {
+        await api.post(`/api/v1/followups/${fup.id}/complete`, {});
+      } else {
+        await api.patch(`/api/v1/followups/${fup.id}`, { status: newStatus });
+      }
       fetchFollowups();
     } catch (err) {
       alert("Failed to update status: " + err);
@@ -144,7 +148,7 @@ export default function FollowupsPage() {
             return (
               <Card
                 key={fup.id}
-                className={`p-4 transition-all ${
+                className={`p-4 transition-[transform,opacity,background-color,box-shadow] duration-150 ${
                   isCompleted ? "opacity-60 bg-white/40" : "hover:border-black/20"
                 }`}
               >

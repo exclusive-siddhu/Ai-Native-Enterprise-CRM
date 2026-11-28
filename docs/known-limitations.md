@@ -16,8 +16,9 @@ This document presents a critical, transparent self-assessment of the current im
 ### 1.3 LLM Context Window Constraints
 - Customer interactions are summarized per-session or per-interaction. Extremely long multi-year account histories (e.g. 100+ lengthy meeting transcripts) require hierarchical map-reduce summarization or vector memory clustering to avoid context overflow.
 
-### 1.4 Single-Worker Approval Execution
+### 1.4 Single-Worker Approval Execution & Rate Limiting
 - The current row-locked approval executor handles concurrent requests safely using database locks. In a globally distributed multi-region cluster, an event-driven task queue (such as Celery or Temporal) would be preferable for asynchronous multi-step action orchestration.
+- **In-memory rate limiting**: The per-user AI endpoint rate limit (`backend/app/core/rate_limit.py`, 20 req/min) is stored in process memory, so it works only with one worker; multi-worker deployments require a shared store such as Redis.
 
 ---
 

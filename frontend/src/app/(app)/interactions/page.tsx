@@ -41,17 +41,23 @@ export default function InteractionsPage() {
   const [summarizing, setSummarizing] = useState(false);
   const [activeInteraction, setActiveInteraction] = useState<Interaction | null>(null);
   const [summaryResult, setSummaryResult] = useState<{
-    summary: string;
+    interaction_id: string;
+    ai_summary: string;
     action_items: string[];
     suggested_followups: string[];
-    source_type: any;
+    source_type: "llm" | "rule_based" | "statistical" | "ml_model";
   } | null>(null);
 
   const fetchInteractions = async () => {
-    try {
+    const cached = api.getCached<Interaction[]>("/api/v1/interactions");
+    if (cached) {
+      setInteractions(cached);
+      setLoading(false);
+    } else {
       setLoading(true);
-      const data = await api.get<Interaction[]>("/api/v1/interactions");
-      setInteractions(data);
+    }
+    try {
+      await api.getSWR<Interaction[]>("/api/v1/interactions", setInteractions);
     } catch (err) {
       console.error("Error loading interactions", err);
     } finally {
@@ -151,15 +157,14 @@ export default function InteractionsPage() {
                 <div className="flex flex-col md:flex-row md:items-start justify-between gap-3">
                   <div className="flex items-start gap-3">
                     <div className="p-2 rounded-xl bg-black/5 mt-1">
-                      {getChannelIcon(item.channel)}
+                      {getChannelIcon(item.type)}
                     </div>
                     <div>
                       <div className="flex items-center gap-2">
-                        <h3 className="text-sm font-semibold text-[#16181c]">{item.subject}</h3>
-                        <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-black/5 text-[#4a4f58]">
-                          {item.direction}
-                        </span>
-                        {item.source_type && <SourceBadge source={item.source_type} />}
+                        <h3 className="text-sm font-semibold text-[#16181c]">
+                          {`${item.type.toUpperCase()} Interaction`}
+                        </h3>
+                        <SourceBadge source={item.summary_source} />
                       </div>
                       <p className="text-[11px] text-[#717885] mt-0.5">
                         Logged on {formatDateTime(item.created_at)}
@@ -179,21 +184,21 @@ export default function InteractionsPage() {
                 </div>
 
                 {/* Content body */}
-                <div className="mt-3 text-xs text-[#16181c] crm-tile p-3 font-sans leading-relaxed">
-                  {item.content}
+                <div className="mt-3 text-xs text-[#16181c] crm-tile p-3 font-sans leading-relaxed whitespace-pre-wrap">
+                  {item.raw_notes}
                 </div>
 
                 {/* If already summarized */}
-                {item.summary && (
+                {item.ai_summary && (
                   <div className="mt-3 p-3 crm-tile space-y-2">
                     <div className="flex items-center justify-between">
                       <span className="text-xs font-semibold text-[#16181c] flex items-center gap-1">
                         <Sparkles className="w-3.5 h-3.5 text-blue-600" />
                         AI Summary:
                       </span>
-                      <SourceBadge source={item.source_type || "llm"} />
+                      <SourceBadge source={item.summary_source} />
                     </div>
-                    <p className="text-xs text-[#4a4f58]">{item.summary}</p>
+                    <p className="text-xs text-[#4a4f58]">{item.ai_summary}</p>
                     {item.action_items && item.action_items.length > 0 && (
                       <div className="mt-2 pt-2 border-t border-[var(--crm-line)]">
                         <p className="text-[11px] font-bold uppercase tracking-wider text-[#16181c] mb-1">
@@ -297,7 +302,7 @@ export default function InteractionsPage() {
               <div>
                 <h4 className="text-xs font-semibold text-[#16181c] mb-1">Executive Summary</h4>
                 <p className="text-xs text-[#16181c] crm-tile p-3 leading-relaxed">
-                  {summaryResult.summary}
+                  {summaryResult.ai_summary}
                 </p>
               </div>
 

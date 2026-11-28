@@ -34,14 +34,14 @@ def summarize_interaction_notes(raw_notes: str) -> Dict[str, Any]:
             pass
 
     try:
-        from google import genai
-        client = genai.Client(api_key=settings.GOOGLE_API_KEY)
-        response = client.models.generate_content(
-            model=settings.GEMINI_MODEL,
-            contents=[SUMMARIZE_SYSTEM_PROMPT, f"Raw interaction notes:\n{raw_notes}"],
-            config={"response_mime_type": "application/json"}
+        from app.ai.adk_client import run_adk_agent
+        raw_text = run_adk_agent(
+            prompt=f"Raw interaction notes:\n{raw_notes}",
+            system_instruction=SUMMARIZE_SYSTEM_PROMPT,
+            agent_name="interaction_summarizer",
+            response_mime_type="application/json",
         )
-        data = json.loads(response.text)
+        data = json.loads(raw_text)
         return {
             "summary": data.get("summary", ""),
             "action_items": data.get("action_items", []),
@@ -49,7 +49,7 @@ def summarize_interaction_notes(raw_notes: str) -> Dict[str, Any]:
             "source_type": "llm",
         }
     except Exception as exc:
-        logger.error("Gemini summarization failed, falling back to heuristic: %s", exc)
+        logger.error("ADK summarization failed, falling back to heuristic: %s", exc)
         return {
             "summary": f"Discussion notes recorded: {raw_notes[:100]}...",
             "action_items": ["Review discussion notes with account owner"],
