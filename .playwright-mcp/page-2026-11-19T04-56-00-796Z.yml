@@ -1,6 +1,0 @@
-- generic [active] [ref=e1]:
-  - generic [ref=e4]:
-    - generic [ref=e5]: AI
-    - heading "AI-Native Enterprise CRM" [level=1] [ref=e6]
-    - paragraph [ref=e7]: Sign in with Clerk Authentication
-  - alert [ref=e8]
