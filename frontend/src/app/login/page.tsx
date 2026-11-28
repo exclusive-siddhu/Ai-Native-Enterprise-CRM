@@ -39,13 +39,6 @@ function LoginForm() {
     }
   };
 
-  const setDemoAccount = (demoEmail: string) => {
-    setEmail(demoEmail);
-    if (demoEmail.startsWith("admin")) setPassword("AdminPass123!");
-    else if (demoEmail.startsWith("manager")) setPassword("ManagerPass123!");
-    else setPassword("RepPass123!");
-  };
-
   return (
     <main className="grid min-h-screen w-full place-items-center px-4 py-8 sm:px-6">
       {/* Systems Operational fixed top-right pill */}
@@ -87,7 +80,7 @@ function LoginForm() {
             <div className="flex items-center justify-between pb-3 border-b border-[var(--crm-line)]">
               <div>
                 <h2 className="text-[30px] font-bold tracking-tight text-[#16181c]">Sign In to Workspace</h2>
-                <p className="text-sm text-[#4a4f58] mt-1">Enter credentials or choose a pre-seeded demo role</p>
+                <p className="text-sm text-[#4a4f58] mt-1">Enter your corporate credentials to access the workspace</p>
               </div>
               <div className="p-2.5 rounded-2xl bg-[#1c1f24] text-white">
                 <ShieldCheck className="w-5 h-5" />
@@ -149,40 +142,6 @@ function LoginForm() {
           >
             Create an account
           </Link>
-
-          {/* Quick Demo Fill Buttons */}
-          <div className="pt-4 border-t border-[var(--crm-line)] mt-1">
-            <p className="text-[11px] font-semibold text-[#4a4f58] mb-2.5 flex items-center gap-1.5">
-              <Sparkles className="w-3.5 h-3.5 text-amber-600" />
-              1-Click Pre-Seeded Roles:
-            </p>
-            <div className="grid grid-cols-3 gap-2">
-              <button
-                type="button"
-                onClick={() => setDemoAccount("admin@crm.internal")}
-                className="rounded-xl crm-tile p-2.5 text-left hover:border-black/30 hover:bg-white transition group"
-              >
-                <p className="text-xs font-bold text-[#16181c] group-hover:text-blue-700 transition">Admin</p>
-                <p className="text-[10px] text-[#717885] mt-0.5">Full System</p>
-              </button>
-              <button
-                type="button"
-                onClick={() => setDemoAccount("manager@crm.internal")}
-                className="rounded-xl crm-tile p-2.5 text-left hover:border-black/30 hover:bg-white transition group"
-              >
-                <p className="text-xs font-bold text-[#16181c] group-hover:text-blue-700 transition">Manager</p>
-                <p className="text-[10px] text-[#717885] mt-0.5">Approvals</p>
-              </button>
-              <button
-                type="button"
-                onClick={() => setDemoAccount("rep@crm.internal")}
-                className="rounded-xl crm-tile p-2.5 text-left hover:border-black/30 hover:bg-white transition group"
-              >
-                <p className="text-xs font-bold text-[#16181c] group-hover:text-blue-700 transition">Sales Rep</p>
-                <p className="text-[10px] text-[#717885] mt-0.5">Pipeline</p>
-              </button>
-            </div>
-          </div>
         </div>
       </div>
     </main>
