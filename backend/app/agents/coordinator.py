@@ -754,6 +754,12 @@ class CRMCoordinatorAgent:
             if "draft" in res:
                 return {"agent_name": cls.name, "response": sanitize_plain_text(f"Prepared draft: {res['draft']['summary']}. Please click Confirm below."), "agents_used": [_agent_entry("crm_coordinator")], "action_drafts": [res["draft"]], "status": "completed", "source_type": "llm"}
             return {"agent_name": cls.name, "response": sanitize_plain_text(_missing_question("create_customer", res.get("missing_fields", ["name", "company", "email"]))), "agents_used": [_agent_entry("crm_coordinator")], "action_drafts": [], "status": "completed", "source_type": "llm"}
+        if any(w in p_lower for w in ("create", "add", "new", "make")) and any(w in p_lower for w in ("opportunity", "deal", "pipeline")):
+            flds = _extract_fields_heuristic("create_opportunity", prompt, [])
+            res = _create_draft_record(db, current_user, session_id, "create_opportunity", flds)
+            if "draft" in res:
+                return {"agent_name": cls.name, "response": sanitize_plain_text(f"Prepared draft: {res['draft']['summary']}. Please click Confirm below."), "agents_used": [_agent_entry("crm_coordinator")], "action_drafts": [res["draft"]], "status": "completed", "source_type": "llm"}
+            return {"agent_name": cls.name, "response": sanitize_plain_text(_missing_question("create_opportunity", res.get("missing_fields", ["title", "value"]))), "agents_used": [_agent_entry("crm_coordinator")], "action_drafts": [], "status": "completed", "source_type": "llm"}
         if "overdue" in p_lower and ("followup" in p_lower or "follow-up" in p_lower or "follow up" in p_lower):
             res = ACTION_REGISTRY["list_followups"].executor(db, current_user, {"overdue": True, "limit": 10})
             return {"agent_name": cls.name, "response": f"You have {res['total']} overdue follow-up(s).", "agents_used": [_agent_entry("crm_coordinator")], "action_drafts": [], "status": "completed", "source_type": "llm"}
